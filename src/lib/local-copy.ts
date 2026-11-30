@@ -209,6 +209,16 @@ const copy: Record<string, string> = {
   "germantown-oh:emergency-plumbing":
     "A Germantown emergency after a polar-vortex night is often a downtown crawlspace line or a long exposed run to a rural well tank that froze, then opened, or a hose bib / garage-wall split on a later subdivision lot. If a line is open or the house has no water, mark emergency on the form.",
 
+
+  "franklin-oh:plumbing":
+    "Franklin plumbing splits between older mill-town two-stories and cottages near the Great Miami River and downtown, mid-century houses on the central streets, and later subdivision lots toward Springboro. Duke Energy is typical. A crawlspace or unfinished-basement run on a river-adjacent house is a different job than a garage-wall run on a newer lot. We will not invent a Franklin-only price.",
+  "franklin-oh:drain-cleaning":
+    "On an older Franklin downtown or river-adjacent house, a slow kitchen or hall bath is often an original clay or cast-iron lateral under a river-adjacent lot. Later subdivision mains toward Springboro are usually newer plastic with shorter runs. We do not invent a Warren County drain price.",
+  "franklin-oh:water-heater":
+    "A Franklin tank in an older downtown or river-adjacent house usually sits in an unfinished basement or utility room; later subdivision tanks sit in a garage or utility alcove. Electric units sit on Duke Energy; gas needs a vent that still drafts. National ranges only.",
+  "franklin-oh:emergency-plumbing":
+    "A Franklin emergency after a polar-vortex night is often a downtown or river-adjacent basement or crawlspace line that froze, then opened, or a hose bib / garage-wall split on a later lot toward Springboro. If a line is open or the house has no water, mark emergency on the form.",
+
   "syracuse-ny:plumbing":
     "Syracuse plumbing splits between older Eastwood bungalows and Strathmore two-stories and later Onondaga County subdivision streets. National Grid is typical. Unfinished-basement galvanized or copper on an Eastwood lot is a different job than a later Cicero or Clay garage-wall run. We will not invent a Syracuse-only price.",
   "syracuse-ny:drain-cleaning":

@@ -238,6 +238,7 @@ export const cities: City[] = [
       "moraine-oh",
       "bellbrook-oh",
       "springboro-oh",
+      "franklin-oh",
     ],
     setting:
       "Centerville and the Washington Township overlap south of Dayton have 1960s–90s colonials on AES Ohio. More bathrooms and longer runs than a Kettering ranch. Ice-season slab and crawlspace leaks show up after a freeze-thaw week.",
@@ -307,6 +308,7 @@ export const cities: City[] = [
       "moraine-oh",
       "springboro-oh",
       "germantown-oh",
+      "franklin-oh",
     ],
     setting:
       "Miamisburg sits on the Great Miami River with hillside lots and a historic downtown. AES Ohio serves most homes. Older clay laterals and tight staging on hillsides matter. Exposed crawlspaces freeze on the bluff side of a lot.",
@@ -442,6 +444,7 @@ export const cities: City[] = [
       "moraine-oh",
       "springboro-oh",
       "germantown-oh",
+      "franklin-oh",
     ],
     setting:
       "West Carrollton sits on the Great Miami River immediately south of Dayton and north of Miamisburg, along the I-75 / Dixie Drive corridor. AES Ohio is typical. Postwar ranches sit next to older downtown stock on flatter river-valley lots than a Miamisburg hillside. Winter freeze hits garage-wall supply and river-adjacent crawlspaces first.",
@@ -580,6 +583,7 @@ export const cities: City[] = [
       "bellbrook-oh",
       "west-carrollton-oh",
       "germantown-oh",
+      "franklin-oh",
     ],
     setting:
       "Springboro is a southern Warren County suburb between Centerville/Miamisburg and Franklin on the I-75 / OH-73 corridor, on the Clearcreek Township side. AES Ohio is typical. Historic downtown houses along Main Street / OH-73 sit next to later subdivision stock toward Centerville and the Austin Road / I-75 interchange, not Bellbrook's Franklin Street / Little Sugar Creek Greene County village, not a Dixie Drive industrial mix, and not a West Carrollton river-valley ranch suburb. Winter freeze hits unfinished basements on the older village stock first, then hose bibs and unheated garage walls on later lots.",
@@ -665,6 +669,7 @@ export const cities: City[] = [
       "springboro-oh",
       "west-carrollton-oh",
       "dayton-oh",
+      "franklin-oh",
     ],
     setting:
       "Germantown is a small southwest Montgomery County city on Twin Creek along SR 4 and SR 725, west of Miamisburg and the I-75 corridor in the old German Township farm belt. AES Ohio is typical. A compact historic downtown sits next to later subdivision streets and rural-edge lots on well and septic out toward Farmersville and the Butler and Preble county lines, not Miamisburg's Great Miami River hillsides, not Springboro's OH-73 Warren County village, and not West Carrollton's Dixie Drive river-valley ranches. Winter freeze hits older downtown basements and crawlspaces first, then long rural service runs, hose bibs, and unheated garage walls on later lots.",
@@ -674,6 +679,28 @@ export const cities: City[] = [
       "Older downtown crawlspaces and long exposed runs to rural-edge farmhouses and well tanks freeze first after a Miami Valley polar-vortex night; later subdivision lots fail at hose bibs and unheated garage walls rather than a Miamisburg hillside, Springboro OH-73 village, or West Carrollton river-valley pattern.",
     utility: "AES Ohio",
   },
+  {
+    slug: "franklin-oh",
+    name: "Franklin",
+    state: "Ohio",
+    stateAbbr: "OH",
+    status: "live",
+    nearbySlugs: [
+      "springboro-oh",
+      "miamisburg-oh",
+      "germantown-oh",
+      "west-carrollton-oh",
+      "centerville-oh",
+    ],
+    setting:
+      "Franklin is a Warren County mill town on the Great Miami River, just west of I-75, south of Miamisburg and Springboro toward the Middletown and Carlisle side of the valley. Duke Energy is the typical electric utility. The City of Franklin electric aggregation page (https://www.franklinohio.org/residents/electric_aggregation.php) says residents receive a monthly bill from Duke Energy, which is a different utility than the AES Ohio cities immediately north. A compact older downtown and river-adjacent streets sit next to later subdivision edges toward Springboro, not Springboro's Main Street / OH-73 village core, not Miamisburg's hillside river town, and not Germantown's Twin Creek / German Township farm-edge pattern. Winter freeze hits older downtown and river-side basements and crawlspaces first, then hose bibs and unheated garage walls on later lots.",
+    housing:
+      "Older mill-town two-stories and cottages near the river and downtown, mid-century houses on the central streets, and later subdivision ranches and two-stories on the edges toward Springboro, unfinished basements or crawlspaces on the older stock, slabs and garage utility walls on newer streets.",
+    winter:
+      "Older downtown and river-adjacent basements and crawlspaces freeze first after a Miami Valley polar-vortex night; later subdivision lots toward Springboro fail at hose bibs and unheated garage walls rather than a Springboro OH-73 village, Miamisburg hillside, or Germantown Twin Creek farm-edge pattern.",
+    utility: "Duke Energy",
+  },
+
 ];
 
 export const liveCitySlugs = cities
