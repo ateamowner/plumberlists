@@ -3,6 +3,7 @@ import { Inter, Source_Serif_4 } from "next/font/google";
 import { MobileStickyCta } from "@/components/mobile-sticky-cta";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
+import { GaScript } from "@/components/ga-script";
 import { site } from "@/config/site";
 import "./globals.css";
 import { shareImage } from "@/lib/share-meta";
@@ -88,6 +89,7 @@ export default function RootLayout({
       </head>
       <body className="flex min-h-full flex-col overflow-x-hidden bg-background text-foreground">
         <style>{`:root { ${themeVars}; }`}</style>
+        <GaScript />
         <SiteHeader />
         <main className="min-w-0 flex-1 overflow-x-hidden">{children}</main>
         <SiteFooter />
