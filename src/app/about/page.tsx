@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <article className="mx-auto w-full max-w-3xl px-4 py-10 sm:px-6">
-      <h1 className="font-heading text-4xl font-semibold tracking-tight">About {site.name}</h1>
+      <h1 className="font-heading text-[44px] sm:text-[60px]">About {site.name}</h1>
       <Disclosure className="mt-4" />
       <p className="mt-4 leading-7">
         {site.name} ({site.domain}) is a directory of plumbers. We are not a plumber, and we do not perform plumbing work.
@@ -25,7 +25,7 @@ export default function AboutPage() {
         or city-specific prices.
       </p>
 
-      <h2 className="mt-8 font-heading text-2xl font-semibold">What this site is</h2>
+      <h2 className="mt-8 font-heading text-[30px] sm:text-[38px]">What this site is</h2>
       <p className="mt-3 leading-7">
         Companies appear only after we can cite a public source for the facts we publish. We do not invent company names, licenses, phones, URLs, years, or ratings. Standard listings are free. A company can buy a Featured spot ($99/month). Every Featured spot is labeled “Featured (paid placement)” and sits above standard listings. Featured is not exclusive and has no lead-count guarantee.
       </p>
@@ -37,12 +37,12 @@ export default function AboutPage() {
         .
       </p>
 
-      <h2 className="mt-8 font-heading text-2xl font-semibold">Quote requests</h2>
+      <h2 className="mt-8 font-heading text-[30px] sm:text-[38px]">Quote requests</h2>
       <p className="mt-3 leading-7">
         Homeowners use the quote form on a city or service page. The form posts to Formsubmit and is delivered to the directory inbox. We review every request. We only share a request with a local company we have checked. We do not take card numbers on the homeowner form.
       </p>
 
-      <h2 className="mt-8 font-heading text-2xl font-semibold">Contact</h2>
+      <h2 className="mt-8 font-heading text-[30px] sm:text-[38px]">Contact</h2>
       <p className="mt-3 leading-7">
         Questions about the directory: use the form on the{" "}
         <Link href="/contact/" className="underline underline-offset-2">

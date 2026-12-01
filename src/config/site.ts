@@ -1,10 +1,12 @@
 /**
  * PlumberLists site config, brand, domain, inbox, cities, and services.
- * Theme tokens live here so a rebrand is one file.
+ * Theme tokens (accent, logo, hero) live in src/theme/tokens.ts.
  *
  * This is a lead-gen directory for plumbers, like TreeList.
  * It is not A Team Contracting doing plumbing.
  */
+
+import { siteTheme } from "@/theme/tokens";
 
 export const site = {
   name: "PlumberLists",
@@ -42,22 +44,8 @@ export const site = {
       "We are still verifying companies for this page. Send a request and we will follow up.",
     followUp: "Usually follow up within one business day",
   },
-  theme: {
-    background: "#F5F1EA",
-    foreground: "#13202B",
-    card: "#FFFDF9",
-    primary: "#0B4F6C",
-    primaryForeground: "#FFFDF9",
-    muted: "#EDE6DA",
-    mutedForeground: "#5C5348",
-    accent: "#D4A24C",
-    accentForeground: "#3D2E0A",
-    border: "#D9D0C2",
-    featured: "#8A4B12",
-    ring: "#0B4F6C",
-    radius: "14px",
-    shadow: "0 12px 32px rgba(19,32,43,.10)",
-  },
+  /** Theme tokens moved to src/theme/tokens.ts (one file per site identity). */
+  theme: siteTheme,
 } as const;
 
 export type ListingTier = "standard" | "featured" | "exclusive";

@@ -2,8 +2,8 @@ import type { Faq } from "@/lib/content";
 
 export function FaqList({ faqs }: { faqs: Faq[] }) {
   return (
-    <section id="faq" className="mt-10">
-      <h2 className="font-heading text-xl font-semibold sm:text-2xl">
+    <section id="faq" className="mt-14">
+      <h2 className="font-heading text-[28px] sm:text-[34px]">
         Frequently asked questions
       </h2>
       <div className="mt-4 divide-y divide-border border-y border-border">

@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 export default function ForProsPage() {
   return (
     <article className="mx-auto w-full max-w-3xl px-4 py-10 sm:px-6">
-      <h1 className="font-heading text-4xl font-semibold tracking-tight">
+      <h1 className="font-heading text-[44px] sm:text-[60px]">
         For plumbing companies
       </h1>
       <Disclosure className="mt-4" />
@@ -29,7 +29,7 @@ export default function ForProsPage() {
         already use to request a callback.
       </p>
 
-      <h2 className="mt-10 font-heading text-2xl font-semibold">
+      <h2 className="mt-10 font-heading text-[30px] sm:text-[38px]">
         What you can buy
       </h2>
       <div className="mt-4 rounded-lg border border-border bg-card p-4">
@@ -45,13 +45,13 @@ export default function ForProsPage() {
         </p>
         <a
           href={site.featuredCheckoutUrl}
-          className="mt-3 inline-flex h-11 items-center justify-center rounded-lg bg-primary px-4 text-base font-medium text-primary-foreground hover:bg-primary/90"
+          className="type-button mt-3 inline-flex h-11 items-center justify-center rounded-full bg-primary px-5 text-primary-foreground hover:bg-accent-soft"
         >
           Subscribe, $99/month
         </a>
       </div>
 
-      <h2 className="mt-10 font-heading text-2xl font-semibold">
+      <h2 className="mt-10 font-heading text-[30px] sm:text-[38px]">
         How leads work
       </h2>
       <p className="mt-3 leading-7">
@@ -68,7 +68,7 @@ export default function ForProsPage() {
         page, and we never send a lead to a company we have not checked.
       </p>
 
-      <h2 className="mt-10 font-heading text-2xl font-semibold">Pricing</h2>
+      <h2 className="mt-10 font-heading text-[30px] sm:text-[38px]">Pricing</h2>
       <p className="mt-3 leading-7">
         Featured (paid placement) is $99/month, self-serve.{" "}
         <a href={site.featuredCheckoutUrl} className="underline underline-offset-2">
@@ -82,7 +82,7 @@ export default function ForProsPage() {
         Do not send card numbers to the homeowner form.
       </p>
 
-      <h2 className="mt-10 font-heading text-2xl font-semibold">Live URLs</h2>
+      <h2 className="mt-10 font-heading text-[30px] sm:text-[38px]">Live URLs</h2>
       <ul className="mt-3 space-y-2">
         {liveCitySlugs.map((slug) => (
           <li key={slug}>

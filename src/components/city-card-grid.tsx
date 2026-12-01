@@ -21,7 +21,7 @@ export function CityCardGrid({ cities }: { cities: CityCardItem[] }) {
 
   return (
     <div className="mt-6">
-      <label htmlFor="city-search" className="type-label mb-1.5 block font-medium">
+      <label htmlFor="city-search" className="type-label mb-2 block font-medium text-muted-foreground">
         Search cities
       </label>
       <input
@@ -31,7 +31,7 @@ export function CityCardGrid({ cities }: { cities: CityCardItem[] }) {
         onChange={(event) => setQuery(event.target.value)}
         placeholder="Filter by city name"
         autoComplete="off"
-        className="h-11 w-full max-w-md rounded-[14px] border border-input bg-card px-3 text-base outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 md:text-sm"
+        className="h-11 w-full max-w-md rounded-full border border-input bg-card px-4 text-base outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 md:text-sm"
       />
 
       {filtered.length === 0 ? (
@@ -44,17 +44,17 @@ export function CityCardGrid({ cities }: { cities: CityCardItem[] }) {
             <li key={city.slug}>
               <Link
                 href={city.href}
-                className="group flex min-h-[8.5rem] flex-col rounded-[14px] border border-border bg-card p-5 shadow-card transition-transform hover:-translate-y-[2px] active:-translate-y-[2px]"
+                className="group relative flex min-h-[9rem] flex-col overflow-hidden rounded-card border border-border bg-card p-5 transition-[transform,border-color] hover:-translate-y-[2px] hover:border-primary active:-translate-y-[2px]"
               >
-                <h3 className="font-heading text-xl font-semibold tracking-tight">
+                <h3 className="font-heading text-[26px]">
                   {city.name}, {city.stateAbbr}
                 </h3>
                 <p className="mt-3">
-                  <span className="rounded-full border border-border bg-background px-3 py-1 type-label font-medium">
+                  <span className="rounded-full border border-border px-3 py-1 type-label font-medium text-muted-foreground">
                     Plumbing
                   </span>
                 </p>
-                <span className="mt-auto pt-4 text-sm font-medium text-primary">
+                <span className="type-label mt-auto pt-4 font-medium text-primary">
                   View city
                   <span aria-hidden="true" className="ml-1">
                     →

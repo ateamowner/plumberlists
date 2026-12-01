@@ -22,7 +22,7 @@ export function NearbyCityLinks({
 
   return (
     <section className="mt-10">
-      <h2 className="font-heading text-xl font-semibold">Nearby cities</h2>
+      <h2 className="font-heading text-[26px] sm:text-[30px]">Nearby cities</h2>
       <p className="mt-2 text-sm text-muted-foreground">
         Each link is a real page with its own quote form.
       </p>
@@ -55,7 +55,7 @@ export function RelatedServiceLinks({
 
   return (
     <section className="mt-10">
-      <h2 className="font-heading text-xl font-semibold">
+      <h2 className="font-heading text-[26px] sm:text-[30px]">
         {`Related services in ${city.name}`}
       </h2>
       <ul className="mt-3 grid gap-2 sm:grid-cols-2">

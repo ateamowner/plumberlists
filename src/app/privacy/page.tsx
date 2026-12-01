@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 export default function PrivacyPage() {
   return (
     <article className="mx-auto w-full max-w-3xl px-4 py-10 sm:px-6">
-      <h1 className="font-heading text-4xl font-semibold tracking-tight">
+      <h1 className="font-heading text-[44px] sm:text-[60px]">
         Privacy
       </h1>
       <p className="mt-4 text-sm text-muted-foreground">Effective {site.year}.</p>
@@ -29,7 +29,7 @@ export default function PrivacyPage() {
         help. We are not a plumber.
       </p>
 
-      <h2 className="mt-8 font-heading text-2xl font-semibold">What we collect</h2>
+      <h2 className="mt-8 font-heading text-[30px] sm:text-[38px]">What we collect</h2>
       <p className="mt-3 leading-7">
         From the quote form: required phone, email, ZIP, service type, timing,
         SMS consent, and privacy consent. Optional name, property type, and
@@ -38,7 +38,7 @@ export default function PrivacyPage() {
         utm_campaign.
       </p>
 
-      <h2 className="mt-8 font-heading text-2xl font-semibold">How we use it</h2>
+      <h2 className="mt-8 font-heading text-[30px] sm:text-[38px]">How we use it</h2>
       <p className="mt-3 leading-7">
         The static form posts to Formsubmit, which delivers the request to
         the {site.name} inbox. We review every request. We only share a request with a local company
@@ -46,14 +46,14 @@ export default function PrivacyPage() {
         not sell your information.
       </p>
 
-      <h2 className="mt-8 font-heading text-2xl font-semibold">SMS</h2>
+      <h2 className="mt-8 font-heading text-[30px] sm:text-[38px]">SMS</h2>
       <p className="mt-3 leading-7">
         SMS consent is required to submit the form. If you check it, the company
         that eventually receives your request may text you about that job.
       </p>
 
 
-      <h2 className="mt-8 font-heading text-2xl font-semibold">Cookies and analytics</h2>
+      <h2 className="mt-8 font-heading text-[30px] sm:text-[38px]">Cookies and analytics</h2>
       <p className="mt-3 leading-7">
         When a Google Analytics measurement ID is configured for this site, we
         use Google Analytics 4 to count page views and directory lead events
@@ -65,7 +65,7 @@ export default function PrivacyPage() {
         Google Analytics.
       </p>
 
-      <h2 className="mt-8 font-heading text-2xl font-semibold">What we do not do</h2>
+      <h2 className="mt-8 font-heading text-[30px] sm:text-[38px]">What we do not do</h2>
       <ul className="mt-3 list-disc space-y-2 pl-5 leading-7">
         <li>We do not take card numbers on this site.</li>
         <li>We do not sell a public people-search list of form submitters.</li>
@@ -73,7 +73,7 @@ export default function PrivacyPage() {
         <li>We do not invent a contractor to fill an empty listing.</li>
       </ul>
 
-      <h2 className="mt-8 font-heading text-2xl font-semibold">Cookies and ads</h2>
+      <h2 className="mt-8 font-heading text-[30px] sm:text-[38px]">Cookies and ads</h2>
       <p className="mt-3 leading-7">
         This site may use cookies and similar storage for basic functions, such
         as the quote form. When ads are shown, third-party vendors, including
@@ -104,7 +104,7 @@ export default function PrivacyPage() {
         .
       </p>
 
-      <h2 className="mt-8 font-heading text-2xl font-semibold">Contact</h2>
+      <h2 className="mt-8 font-heading text-[30px] sm:text-[38px]">Contact</h2>
       <p className="mt-3 leading-7">
         Questions: use the{" "}
         <Link href="/contact/" className="underline underline-offset-2">

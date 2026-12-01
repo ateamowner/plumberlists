@@ -16,7 +16,7 @@ import {
 } from "@/lib/tracking";
 
 const fieldClassName =
-  "h-11 w-full rounded-[14px] border border-input bg-card px-2.5 text-base outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 md:text-sm";
+  "h-11 w-full rounded-card border border-input bg-background px-3 text-base outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 md:text-sm";
 
 const FORM_STEPS = ["Contact", "Job", "Confirm"] as const;
 
@@ -150,9 +150,9 @@ export function QuoteForm({ city, service, listingId, compact }: QuoteFormProps)
           }
         }, 50);
       }}
-      className="scroll-mt-24 rounded-[14px] border border-border bg-card p-5 shadow-card"
+      className="scroll-mt-24 rounded-card border border-border border-t-2 border-t-primary bg-card p-5 shadow-card sm:p-6"
     >
-      <h2 className="font-heading text-lg font-semibold sm:text-xl">
+      <h2 className="font-heading text-[24px] sm:text-[26px]">
         Request a callback
       </h2>
       <p className="mt-1 text-sm text-muted-foreground">
@@ -280,7 +280,7 @@ export function QuoteForm({ city, service, listingId, compact }: QuoteFormProps)
         </div>
       </fieldset>
 
-      <details className="mt-4 rounded-[14px] border border-border bg-muted/40 px-3 py-2">
+      <details className="mt-4 rounded-card border border-border bg-muted/40 px-3 py-2">
         <summary className="cursor-pointer text-sm font-medium">
           More details
         </summary>
@@ -324,7 +324,7 @@ export function QuoteForm({ city, service, listingId, compact }: QuoteFormProps)
             id="message"
             name="message"
             rows={4}
-            className="min-h-24 w-full rounded-[14px] border border-input bg-card px-2.5 py-2 text-base outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 md:text-sm"
+            className="min-h-24 w-full rounded-card border border-input bg-background px-3 py-2 text-base outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 md:text-sm"
             placeholder="What needs work, access notes, or a photo description."
             value={draft.message}
             onChange={(event) => onTextChange("message", event.target.value)}
@@ -406,7 +406,7 @@ export function QuoteForm({ city, service, listingId, compact }: QuoteFormProps)
 
       <button
         type="submit"
-        className="type-button mt-4 inline-flex h-11 w-full items-center justify-center rounded-[14px] bg-primary text-primary-foreground hover:bg-primary/90"
+        className="type-button mt-4 inline-flex h-11 w-full items-center justify-center rounded-full bg-primary text-primary-foreground hover:bg-accent-soft"
       >
         Send request
       </button>

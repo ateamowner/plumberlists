@@ -5,7 +5,7 @@ type Content = ReturnType<typeof howToChoose>;
 export function HowToChoose({ content }: { content: Content }) {
   return (
     <section id="how-to-choose" className="mt-10">
-      <h2 className="font-heading text-xl font-semibold sm:text-2xl">
+      <h2 className="font-heading text-[28px] sm:text-[34px]">
         How to choose
       </h2>
       <p className="mt-2 text-base leading-7">{content.lead}</p>
