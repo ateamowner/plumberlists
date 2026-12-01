@@ -236,6 +236,15 @@ const copy: Record<string, string> = {
     "A Toledo tank in the Old West End usually sits in an unfinished basement; later suburban tanks sit in a garage or utility alcove. Getting a tank in or out of a Victorian two-story is tighter access than a later ranch. Electric units sit on Toledo Edison; gas needs a vent that still drafts. National ranges only.",
   "toledo-oh:emergency-plumbing":
     "A Toledo emergency after a northwest-Ohio polar-vortex night is often an Old West End basement line that froze, then opened, or a hose bib / garage-wall split on a later Sylvania- or Perrysburg-facing lot. River-adjacent crawlspaces fail in a different corner. If a line is open or the house has no water, mark emergency on the form.",
+
+  "columbus-oh:plumbing":
+    "Columbus plumbing splits between older in-town two-stories and cottages in neighborhoods such as German Village, Victorian Village, Italian Village, Clintonville, and Franklinton, and later annexed subdivision streets toward the edges of the city. AEP Ohio is typical, though some addresses are on the City of Columbus Division of Power. An unfinished-basement run on a German Village or Clintonville lot is a different job than a garage-wall run on a later annexed street. We will not invent a Columbus-only price.",
+  "columbus-oh:drain-cleaning":
+    "On an older German Village, Victorian Village, or Clintonville street, a slow kitchen or hall bath is often an original lateral under a tight city lot. Later annexed subdivision mains toward the edges of the city are usually newer plastic with shorter runs. Roots and freeze-thaw still clog both. We do not invent a Franklin County drain price.",
+  "columbus-oh:water-heater":
+    "A Columbus tank in German Village, Clintonville, or Franklinton usually sits in an unfinished basement; later annexed subdivision tanks sit in a garage or utility alcove. Getting a tank in or out of an older two-story is tighter access than a later ranch. Electric units sit on AEP Ohio or, on some streets, the City of Columbus Division of Power; gas needs a vent that still drafts. National ranges only.",
+  "columbus-oh:emergency-plumbing":
+    "A Columbus emergency after a central-Ohio polar-vortex night is often a German Village, Clintonville, or Franklinton basement line that froze, then opened, or a hose bib / garage-wall split on a later annexed lot. The two housing stocks fail in different corners. If a line is open or the house has no water, mark emergency on the form.",
 };
 
 export function uniqueLocalCopy(city: City, service: Service): string {

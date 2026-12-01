@@ -688,6 +688,21 @@ export const cities: City[] = [
       "Older downtown and river-adjacent basements and crawlspaces freeze first after a Miami Valley polar-vortex night; later subdivision lots toward Springboro fail at hose bibs and unheated garage walls rather than a Springboro OH-73 village, Miamisburg hillside, or Germantown Twin Creek farm-edge pattern.",
     utility: "Duke Energy",
   },
+  {
+    slug: "columbus-oh",
+    name: "Columbus",
+    state: "Ohio",
+    stateAbbr: "OH",
+    status: "live",
+    nearbySlugs: [],
+    setting:
+      "Columbus is Ohio's capital, on the Scioto and Olentangy rivers in Franklin County. AEP Ohio (Ohio Power) is the typical investor-owned electric utility; the City of Columbus Division of Power also serves some addresses. The city's Power FAQs (https://www.columbus.gov/Services/Public-Utilities/About-Public-Utilities/Division-of-Power/Power-FAQs) say that in many areas customers can be served by AEP or the Division of Power, which is a different setup than a single-utility Dayton / Miami Valley AES Ohio city. Older in-town neighborhoods such as German Village, Victorian Village, Italian Village, Clintonville, and Franklinton sit on tighter city lots with unfinished basements, next to later annexed subdivision streets toward the edges of the city, not a Dublin or Hilliard suburban pattern. Winter freeze hits those older basements first, then hose bibs and unheated garage walls on later lots.",
+    housing:
+      "Older city two-stories and cottages in German Village, Victorian Village, Italian Village, Clintonville, and Franklinton typically have unfinished basements or short crawlspaces; later annexed subdivision ranches and two-stories toward the edges of the city often sit on slabs or short crawlspaces with garage utility walls.",
+    winter:
+      "Older in-town basements and crawlspaces freeze after a central-Ohio polar-vortex night; later annexed lots fail at hose bibs and unheated garage walls rather than a German Village or Clintonville cellar pattern.",
+    utility: "AEP Ohio",
+  },
 
 ];
 
