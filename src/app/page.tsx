@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { AdSlot } from "@/components/ad-slot";
 import { CityCardGrid } from "@/components/city-card-grid";
 import { FaqList } from "@/components/faq-list";
 import { ForProsBand } from "@/components/for-pros-band";
@@ -115,6 +116,7 @@ export default function HomePage() {
           ))}
         </ul>
       </section>
+      <AdSlot />
     </div>
   );
 }
