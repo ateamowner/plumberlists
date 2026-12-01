@@ -6261,5 +6261,550 @@
       }
     ],
     "checked": "2026-11-26"
+  },
+  {
+    "slug": "swoosh-plumbing-services-dayton-oh",
+    "name": "Swoosh Plumbing Services",
+    "legal_name": "Swoosh Plumbing Services LLC",
+    "also_known_as": [
+      "Swoosh Plumbing",
+      "Swoosh Plumbing Services LLC",
+      "SWOOSH Plumbing",
+      "Swoosh Plumbing Dayton"
+    ],
+    "listing_names": [],
+    "schema_type": "Plumber",
+    "title": "Swoosh Plumbing Services, Dayton: License PL.23973 & Hours",
+    "meta_description": "Swoosh Plumbing Services, 843 E Franklin St, Dayton: Ohio license PL.23973, Dayton reg. 1743, weekday hours, 24/7 emergency, drains, sewer, backflow.",
+    "headline": "Swoosh Plumbing Services: master-plumber-owned residential and commercial plumbing on E Franklin St in south Dayton",
+    "base_location": "Dayton, OH",
+    "summary": [
+      "Swoosh Plumbing Services is a residential and commercial plumbing company at 843 E. Franklin St. in the Dayton 45459 ZIP code, the south-suburban area that takes in Centerville and Washington Township. The company was founded by master plumber Brad Mason (Bradley E. Mason II). Its about page says it was founded in 2007 and has grown from a one-man shop into a team that includes journeyman plumbers and backflow-certified technicians. Besides repairs, it does drain and sewer work, excavation, and kitchen and bath remodeling for both homes and businesses.",
+      "The Ohio OCILB roster we downloaded on December 1, 2026 lists plumbing contractor license PL.23973, held by Bradley E Mason II for Swoosh Plumbing Services LLC, active through June 30, 2027. The City of Dayton registered plumbing contractor list (active as of June 4, 2026) carries Swoosh Plumbing Services at 843 E Franklin St under registration 1743. The website lists weekday office hours of 8:00 am to 4:00 pm with 24/7 emergency service, and says written estimates go out within 48 hours of the estimate visit."
+    ],
+    "address": {
+      "street": "843 E Franklin St",
+      "locality": "Dayton",
+      "region": "OH",
+      "postal_code": "45459",
+      "source": "https://swooshplumbing.com/contact/"
+    },
+    "phone": {
+      "number": "(937) 260-4442",
+      "source": "https://swooshplumbing.com/contact/"
+    },
+    "website": "https://swooshplumbing.com/",
+    "facts": [
+      {
+        "label": "Hours",
+        "value": "Monday to Friday, 8:00 am to 4:00 pm, with 24/7 emergency service (contact page and site footer). BBB lists the same weekday hours and shows Saturday and Sunday as closed. Ask about after-hours rates before an emergency visit.",
+        "source": "https://swooshplumbing.com/contact/"
+      },
+      {
+        "label": "Email",
+        "value": "service@swooshplumbing.com (site header and contact page).",
+        "source": "https://swooshplumbing.com/contact/"
+      },
+      {
+        "label": "Founded",
+        "value": "The about page says Brad Mason founded Swoosh in 2007, and BBB records a business start of January 1, 2007 and LLC incorporation on November 12, 2007. The home page instead says Brad \"launched Swoosh in 2010 after a decade\" of training. We show 2007, which two sources agree on.",
+        "source": "https://swooshplumbing.com/about/"
+      },
+      {
+        "label": "Owner",
+        "value": "Bradley E. Mason II (Brad Mason), master plumber and owner. He holds the state plumbing contractor license and is listed by BBB as owner and principal contact. The about page says he started as an apprentice plumber to help pay for college.",
+        "source": "https://www.bbb.org/us/oh/dayton/profile/plumber/swoosh-plumbing-services-llc-0322-11936"
+      },
+      {
+        "label": "Team",
+        "value": "The about page describes a licensed team that includes several journeyman plumbers and backflow-certified technicians. It does not publish a headcount.",
+        "source": "https://swooshplumbing.com/about/"
+      },
+      {
+        "label": "Other addresses",
+        "value": "The state license roster lists the license at 3864 Kettering Blvd, Suite 210, Moraine, OH 45439. BBB also lists 94 Westpark Rd, Suite D, in the same 45459 ZIP. The website, the City of Dayton list and BBB's main record all use 843 E Franklin St.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "How estimates work",
+        "value": "Per the home page: call or use the web form, Swoosh schedules a visit, and a written estimate with proposed fixes and pricing follows within 48 hours. Work is then scheduled at an agreed time, and the company follows up after the job.",
+        "source": "https://swooshplumbing.com/"
+      },
+      {
+        "label": "Fixtures and warranty",
+        "value": "The about page says Swoosh installs fixtures from brands such as Delta and Moen and that many of its installations carry a lifetime warranty. Ask which warranty applies to your specific job and get it in writing.",
+        "source": "https://swooshplumbing.com/about/"
+      },
+      {
+        "label": "BBB",
+        "value": "BBB lists Swoosh Plumbing Services LLC as an accredited business since March 31, 2013 (BBB file opened February 2, 2009). Open the BBB profile for its current rating and complaint details; we link to it rather than copy them.",
+        "source": "https://www.bbb.org/us/oh/dayton/profile/plumber/swoosh-plumbing-services-llc-0322-11936"
+      }
+    ],
+    "licenses": [
+      {
+        "authority": "Ohio OCILB",
+        "credential": "Plumbing contractor license",
+        "number": "PL.23973",
+        "holder": "Bradley E Mason II, for Swoosh Plumbing Services LLC (3864 Kettering Blvd, Suite 210, Moraine)",
+        "status": "Active (OCILB roster, Dec 1, 2026)",
+        "expires": "2027-06-30",
+        "note": "The roster shows the current term started July 1, 2024. The website does not print the license number. No OCILB HVAC (HV) license was found under the Swoosh name, so furnace and air conditioning work is outside what the state records show for this company.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "authority": "City of Dayton",
+        "credential": "Registered plumbing contractor",
+        "number": "1743",
+        "holder": "Swoosh Plumbing Services, 843 E Franklin St, Dayton 45459",
+        "status": "Active as of 6/4/2026 (latest city list)",
+        "source": "https://www.daytonohio.gov/DocumentCenter/View/256/Registered-Plumbing-Contractors-PDF"
+      }
+    ],
+    "services": [
+      "24/7 emergency plumbing",
+      "Plumbing repairs and maintenance",
+      "Leak detection and repair",
+      "Pipe repair and replacement",
+      "Water heater installation and repair, including tankless",
+      "Kitchen and bathroom drain cleaning",
+      "Sewer and main line cleaning",
+      "Hydro jetting",
+      "Sewer camera inspection",
+      "Slab, basement and crawl space sewer repair",
+      "Sewer line repair and replacement (excavation)",
+      "Water line installation and repair",
+      "Drainage system installation",
+      "Foundation and site preparation digging",
+      "Fixture installation: faucets, sinks, toilets, garbage disposals",
+      "Shower faucet service",
+      "Gas line and gas appliance repair",
+      "Appliance hookups: gas stoves, dishwashers, refrigerator water lines",
+      "Whole-home plumbing upgrades and repiping",
+      "Bathroom remodeling",
+      "Kitchen remodeling",
+      "Commercial plumbing and maintenance plans",
+      "Commercial water heaters",
+      "Backflow prevention, installation and certified testing",
+      "Commercial kitchen, restroom and breakroom remodels",
+      "New construction plumbing"
+    ],
+    "services_source": "https://swooshplumbing.com/residential-plumbing-services/",
+    "areas_served": [
+      "Dayton",
+      "Cincinnati",
+      "Columbus",
+      "Surrounding areas (no town list published)"
+    ],
+    "areas_source": "https://swooshplumbing.com/about/",
+    "related_links": [
+      {
+        "href": "/centerville-oh/plumbing/",
+        "label": "Plumbers in Centerville, OH",
+        "why": "Swoosh's E Franklin St shop is in the 45459 ZIP that covers Centerville and Washington Township"
+      },
+      {
+        "href": "/dayton-oh/drain-cleaning/",
+        "label": "Drain cleaning in Dayton, OH",
+        "why": "drain cleaning, hydro jetting and camera inspection are core Swoosh services, and it is City of Dayton registered"
+      },
+      {
+        "href": "/dayton-oh/emergency-plumbing/",
+        "label": "Emergency plumbers in Dayton, OH",
+        "why": "Swoosh advertises 24/7 emergency service alongside weekday office hours"
+      },
+      {
+        "href": "/kettering-oh/water-heater/",
+        "label": "Water heater service in Kettering, OH",
+        "why": "Swoosh installs and repairs tank and tankless water heaters a few minutes from Kettering"
+      },
+      {
+        "href": "/moraine-oh/plumbing/",
+        "label": "Plumbers in Moraine, OH",
+        "why": "the state license record lists a Kettering Blvd address in Moraine"
+      },
+      {
+        "href": "/oakwood-oh/plumbing/",
+        "label": "Plumbers in Oakwood, OH",
+        "why": "older Oakwood homes often need the repiping and sewer work Swoosh lists"
+      }
+    ],
+    "notes": [
+      {
+        "title": "License checks out",
+        "body": "PL.23973 is an active Ohio plumbing contractor license held by owner Bradley E Mason II for Swoosh Plumbing Services LLC, and the business is on the City of Dayton registered plumbing list. The license is a plumbing license only; we found no state HVAC license for Swoosh."
+      },
+      {
+        "title": "Weekday office, 24/7 emergencies",
+        "body": "Regular appointments run Monday to Friday, 8:00 am to 4:00 pm. Nights and weekends are emergency calls, so ask what the after-hours rate is before the plumber is dispatched."
+      },
+      {
+        "title": "Best fit",
+        "body": "South Dayton, Centerville, Kettering and Washington Township homes and businesses that want one plumber for repairs, sewer and drain work, digging, and kitchen or bath remodels. Backflow testing makes it a fit for small commercial buildings too. For sewer excavation or a remodel, get the written estimate Swoosh promises and compare it with at least one other licensed plumber."
+      },
+      {
+        "title": "What this page is not",
+        "body": "PlumberLists has not hired this company and does not publish star ratings or review counts. Quote requests from this page go to PlumberLists, not to Swoosh. To reach the company directly, call (937) 260-4442."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Swoosh Plumbing licensed in Ohio?",
+        "answer": "Yes. The OCILB roster we downloaded on December 1, 2026 lists plumbing contractor license PL.23973, held by Bradley E Mason II for Swoosh Plumbing Services LLC, active through June 30, 2027."
+      },
+      {
+        "question": "Is Swoosh Plumbing registered with the City of Dayton?",
+        "answer": "Yes. The City of Dayton registered plumbing contractor list active as of June 4, 2026 includes Swoosh Plumbing Services at 843 E Franklin St, Dayton 45459, with registration 1743."
+      },
+      {
+        "question": "Where is Swoosh Plumbing located?",
+        "answer": "The website, BBB and the City of Dayton list use 843 E. Franklin St., Dayton, OH 45459, in the Centerville and Washington Township area. The state license record uses 3864 Kettering Blvd, Suite 210, Moraine, and BBB also lists 94 Westpark Rd, Suite D, Dayton 45459."
+      },
+      {
+        "question": "What are Swoosh Plumbing's hours?",
+        "answer": "Monday to Friday, 8:00 am to 4:00 pm, with 24/7 emergency service, per its website. BBB lists the same weekday hours and shows weekends as closed except for emergencies."
+      },
+      {
+        "question": "What is Swoosh Plumbing's phone number?",
+        "answer": "(937) 260-4442, on the website, BBB, the state license roster and the City of Dayton list. The email on the site is service@swooshplumbing.com."
+      },
+      {
+        "question": "Who owns Swoosh Plumbing?",
+        "answer": "Master plumber Bradley E. Mason II (Brad Mason). He holds the state license and BBB lists him as owner."
+      },
+      {
+        "question": "How long has Swoosh Plumbing been in business?",
+        "answer": "Its about page and BBB both point to 2007: BBB shows a business start of January 1, 2007 and incorporation on November 12, 2007. The site's home page says 2010, so the dates on the company's own pages do not match."
+      },
+      {
+        "question": "Does Swoosh Plumbing do sewer line replacement and excavation?",
+        "answer": "Yes. Its excavation page lists sewer line repair and replacement, water line installation and repair, drainage system installation and site preparation. Its drain pages list sewer and main line cleaning, hydro jetting and camera inspection, and its residential page lists slab, basement and crawl space sewer repair."
+      },
+      {
+        "question": "Does Swoosh Plumbing do backflow testing?",
+        "answer": "Yes. Its commercial pages list backflow prevention, installation, maintenance and certified testing, and the about page says the team includes backflow-certified technicians."
+      },
+      {
+        "question": "Does Swoosh Plumbing do kitchen and bathroom remodels?",
+        "answer": "Yes. It lists residential bathroom and kitchen remodeling and whole-home plumbing upgrades, plus commercial restroom, kitchen and breakroom remodels."
+      },
+      {
+        "question": "Does Swoosh Plumbing do heating and air conditioning?",
+        "answer": "Not according to state records. We found only a plumbing contractor license for Swoosh and no Ohio HVAC license, and its site covers plumbing, drains, excavation and remodeling. For furnace or AC work, compare licensed HVAC contractors."
+      },
+      {
+        "question": "Is PlumberLists affiliated with Swoosh Plumbing?",
+        "answer": "No. PlumberLists is an independent directory. This profile was compiled from public records and the company's own site, and the company did not write or pay for it."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Swoosh Plumbing Services home page (services, estimate process, founder)",
+        "url": "https://swooshplumbing.com/"
+      },
+      {
+        "label": "Swoosh Plumbing: about (founded 2007, team, brands, service area)",
+        "url": "https://swooshplumbing.com/about/"
+      },
+      {
+        "label": "Swoosh Plumbing: contact (address, phone, email, hours)",
+        "url": "https://swooshplumbing.com/contact/"
+      },
+      {
+        "label": "Swoosh Plumbing: residential plumbing services",
+        "url": "https://swooshplumbing.com/residential-plumbing-services/"
+      },
+      {
+        "label": "Swoosh Plumbing: residential remodel services",
+        "url": "https://swooshplumbing.com/residential-remodel-services/"
+      },
+      {
+        "label": "Swoosh Plumbing: drain cleaning",
+        "url": "https://swooshplumbing.com/drain-cleaning/"
+      },
+      {
+        "label": "Swoosh Plumbing: excavation services",
+        "url": "https://swooshplumbing.com/excavation-services/"
+      },
+      {
+        "label": "Swoosh Plumbing: commercial overview",
+        "url": "https://swooshplumbing.com/commercial/"
+      },
+      {
+        "label": "Swoosh Plumbing: commercial plumbing services (backflow testing)",
+        "url": "https://swooshplumbing.com/commercial-plumbing-services/"
+      },
+      {
+        "label": "Swoosh Plumbing: commercial remodel services",
+        "url": "https://swooshplumbing.com/commercial-remodel-services/"
+      },
+      {
+        "label": "BBB profile: Swoosh Plumbing Services LLC",
+        "url": "https://www.bbb.org/us/oh/dayton/profile/plumber/swoosh-plumbing-services-llc-0322-11936"
+      },
+      {
+        "label": "City of Dayton Registered Plumbing Contractors list (active as of 6/4/2026)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/256/Registered-Plumbing-Contractors-PDF"
+      },
+      {
+        "label": "Ohio OCILB license lookup (plumbing 23973)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Ohio OCILB HVAC and plumbing contractor roster download (generated Dec 1, 2026)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/GenerateRoster.aspx"
+      }
+    ],
+    "checked": "2026-12-01"
+  },
+  {
+    "slug": "deaton-plumbing-company-waynesville-oh",
+    "name": "Deaton Plumbing Company",
+    "legal_name": "Deaton Plumbing Company LLC",
+    "also_known_as": [
+      "Deaton Plumbing",
+      "Deaton Plumbing Company LLC",
+      "Deaton Plumbing Waynesville"
+    ],
+    "listing_names": [],
+    "schema_type": "Plumber",
+    "title": "Deaton Plumbing Company, Waynesville OH: License & Contacts",
+    "meta_description": "Deaton Plumbing Company, Waynesville: Ohio license PL.45395, Dayton reg. 010431, master plumber owner since 2019, serving Warren and nearby counties.",
+    "headline": "Deaton Plumbing Company: family-run master plumber in Waynesville serving Warren County and the counties around it",
+    "base_location": "Waynesville, OH",
+    "summary": [
+      "Deaton Plumbing Company is a small family plumbing business in Waynesville, in Warren County between Dayton and Lebanon. Its website says owner and master plumber Brandon Deaton started plumbing at 16 under his grandfather, J.C. Mitchell, earned master plumber credentials in Ohio, Kentucky and West Virginia, and bought his first truck to start the company in fall 2019 (the team page says September 2019). His wife Katie handles the back office. The Waynesville Area Chamber of Commerce lists the company for residential and commercial work, including new construction, water heaters, drain cleaning, and service and repair.",
+      "The Ohio OCILB roster we downloaded on December 1, 2026 lists plumbing contractor license PL.45395 for Deaton Plumbing Company LLC at 9695 Ferry Rd, Waynesville, active through July 28, 2027. The chamber listing cites the same number. The City of Dayton registered plumbing contractor list (active as of June 4, 2026) carries the company under registration 010431. The chamber says Deaton is registered to work in Warren, Montgomery, Greene, Clinton and Butler counties."
+    ],
+    "address": {
+      "street": "165 Miami St",
+      "locality": "Waynesville",
+      "region": "OH",
+      "postal_code": "45068",
+      "source": "https://www.deatonplumbingcompany.com/contact"
+    },
+    "phone": {
+      "number": "(937) 886-8064",
+      "source": "https://www.deatonplumbingcompany.com/contact"
+    },
+    "website": "https://www.deatonplumbingcompany.com/",
+    "facts": [
+      {
+        "label": "Hours",
+        "value": "The Waynesville chamber listing gives Monday to Friday, 8:00 am to 5:00 pm. The company website does not publish hours, so confirm when you call.",
+        "source": "https://www.waynesvilleohio.com/directory/listing/772/"
+      },
+      {
+        "label": "Email",
+        "value": "deatonplumbingcompany@gmail.com (website and chamber listing). The chamber listing also gives a mailing address of PO Box 495.",
+        "source": "https://www.waynesvilleohio.com/directory/listing/772/"
+      },
+      {
+        "label": "Address note",
+        "value": "The website and chamber use 165 Miami Street, Waynesville. The state license roster and the City of Dayton list use 9695 Ferry Rd, Waynesville 45068.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Phone note",
+        "value": "(937) 886-8064 appears on the website, the chamber listing and the City of Dayton list. The state license roster shows (937) 545-5774 for the license record.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Owner and license holder",
+        "value": "The website names Brandon Deaton as founder, owner and master plumber, and the chamber lists Brandon and Katie Deaton as contacts. The OCILB roster records the PL.45395 license holder as Kurt B Deaton. We could not confirm from public records whether these are the same person, so ask who the license holder is if that matters for your job.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Other licenses (company-stated)",
+        "value": "The team page says Brandon holds a backflow license and a private water systems license in addition to his state plumbing license, with 20+ years of experience. We did not find a public registry entry to confirm those two credentials.",
+        "source": "https://www.deatonplumbingcompany.com/meet-the-team"
+      },
+      {
+        "label": "Started",
+        "value": "Fall 2019, per the about page; the team page says September 2019.",
+        "source": "https://www.deatonplumbingcompany.com/blank-page"
+      },
+      {
+        "label": "Counties",
+        "value": "Registered to operate in Warren, Montgomery, Greene, Clinton and Butler counties plus local municipalities, per the chamber listing. The website says it serves Warren County and the surrounding counties.",
+        "source": "https://www.waynesvilleohio.com/directory/listing/772/"
+      },
+      {
+        "label": "Not the same company as",
+        "value": "Deaton Plumbing and Heating Inc of Union City, Ohio (a separate OCILB license, PL.29314) and Oscar Deaton Plumbing of Hurst, Texas, which uses the deatonplumbing.com domain. Both turn up in searches for \"Deaton Plumbing.\"",
+        "source": "https://elicense4.com.ohio.gov/Lookup/GenerateRoster.aspx"
+      }
+    ],
+    "licenses": [
+      {
+        "authority": "Ohio OCILB",
+        "credential": "Plumbing contractor license",
+        "number": "PL.45395",
+        "holder": "Kurt B Deaton, for Deaton Plumbing Company LLC (9695 Ferry Rd, Waynesville)",
+        "status": "Active (OCILB roster, Dec 1, 2026)",
+        "expires": "2027-07-28",
+        "note": "Matches \"PL45395\" in the Waynesville Area Chamber of Commerce listing. The roster shows the current one-year term started July 29, 2026. No OCILB HVAC (HV) license was found under the Deaton Plumbing Company name.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "authority": "City of Dayton",
+        "credential": "Registered plumbing contractor",
+        "number": "010431",
+        "holder": "Deaton Plumbing Company LLC, 9695 Ferry Rd, Waynesville",
+        "status": "Active as of 6/4/2026 (latest city list)",
+        "source": "https://www.daytonohio.gov/DocumentCenter/View/256/Registered-Plumbing-Contractors-PDF"
+      }
+    ],
+    "services": [
+      "Residential plumbing service and repair",
+      "Commercial plumbing",
+      "New construction plumbing",
+      "Water heaters",
+      "Drain cleaning",
+      "Water and sewer service",
+      "Well and private water system work (owner states a private water systems license)",
+      "Backflow work (owner states a backflow license)"
+    ],
+    "services_source": "https://www.waynesvilleohio.com/directory/listing/772/",
+    "areas_served": [
+      "Waynesville",
+      "Warren County",
+      "Montgomery County",
+      "Greene County",
+      "Clinton County",
+      "Butler County"
+    ],
+    "areas_source": "https://www.waynesvilleohio.com/directory/listing/772/",
+    "related_links": [
+      {
+        "href": "/springboro-oh/plumbing/",
+        "label": "Plumbers in Springboro, OH",
+        "why": "Springboro is the Warren County city closest to Deaton's home county base"
+      },
+      {
+        "href": "/xenia-oh/plumbing/",
+        "label": "Plumbers in Xenia, OH",
+        "why": "Greene County, one of the five counties Deaton says it is registered in"
+      },
+      {
+        "href": "/bellbrook-oh/plumbing/",
+        "label": "Plumbers in Bellbrook, OH",
+        "why": "a Greene County town a short drive north of Waynesville"
+      },
+      {
+        "href": "/centerville-oh/plumbing/",
+        "label": "Plumbers in Centerville, OH",
+        "why": "south Montgomery County, also on Deaton's county list"
+      },
+      {
+        "href": "/miamisburg-oh/water-heater/",
+        "label": "Water heater service in Miamisburg, OH",
+        "why": "water heaters are one of the services in Deaton's chamber listing"
+      },
+      {
+        "href": "/dayton-oh/drain-cleaning/",
+        "label": "Drain cleaning in Dayton, OH",
+        "why": "Deaton is on the City of Dayton registered plumbing list and does drain cleaning"
+      }
+    ],
+    "notes": [
+      {
+        "title": "License checks out",
+        "body": "PL.45395 is an active Ohio plumbing contractor license for Deaton Plumbing Company LLC, the chamber listing cites the same number, and the company is on the City of Dayton registered plumbing list."
+      },
+      {
+        "title": "Small shop, thin website",
+        "body": "The company website is short and does not list hours, prices or a full service list. Most details here come from the state roster, the City of Dayton list and the Waynesville chamber. Ask on the phone about trip fees, scheduling and whether they cover your town."
+      },
+      {
+        "title": "Best fit",
+        "body": "Waynesville and other Warren County homes, plus nearby Greene and south Montgomery County, that want a local family plumber for repairs, water heaters, drains, water and sewer lines or new construction. Rural homes on wells may want to ask about the private water systems work the owner says he is licensed for."
+      },
+      {
+        "title": "What this page is not",
+        "body": "PlumberLists has not hired this company and does not publish star ratings or review counts. Quote requests from this page go to PlumberLists, not to Deaton Plumbing. To reach the company directly, call (937) 886-8064."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Deaton Plumbing licensed in Ohio?",
+        "answer": "Yes. The OCILB roster we downloaded on December 1, 2026 lists plumbing contractor license PL.45395 for Deaton Plumbing Company LLC, 9695 Ferry Rd, Waynesville, active through July 28, 2027. The Waynesville chamber listing cites the same license number."
+      },
+      {
+        "question": "Is Deaton Plumbing registered with the City of Dayton?",
+        "answer": "Yes. The City of Dayton registered plumbing contractor list active as of June 4, 2026 includes Deaton Plumbing Company LLC with registration 010431."
+      },
+      {
+        "question": "Where is Deaton Plumbing located?",
+        "answer": "Waynesville, Ohio. The website and chamber listing use 165 Miami Street, Waynesville 45068, and the state and city records use 9695 Ferry Rd, Waynesville 45068."
+      },
+      {
+        "question": "What is Deaton Plumbing's phone number?",
+        "answer": "(937) 886-8064, on the website, chamber listing and City of Dayton list. The state license roster shows (937) 545-5774."
+      },
+      {
+        "question": "What are Deaton Plumbing's hours?",
+        "answer": "The Waynesville Area Chamber of Commerce lists Monday to Friday, 8:00 am to 5:00 pm. The company website does not post hours."
+      },
+      {
+        "question": "Who owns Deaton Plumbing Company?",
+        "answer": "The website names Brandon Deaton as founder, owner and master plumber, with his wife Katie on the business side. The state roster lists the license holder as Kurt B Deaton; public records do not say whether that is the same person."
+      },
+      {
+        "question": "When did Deaton Plumbing start?",
+        "answer": "In fall 2019, according to its about page; the team page says September 2019. The owner says he has been plumbing since age 16 and has more than 20 years of experience."
+      },
+      {
+        "question": "What areas does Deaton Plumbing serve?",
+        "answer": "Warren County and the surrounding counties. The chamber listing says it is registered in Warren, Montgomery, Greene, Clinton and Butler counties plus local municipalities."
+      },
+      {
+        "question": "What services does Deaton Plumbing offer?",
+        "answer": "The chamber listing names residential and commercial work, new construction, water heaters, drain cleaning, and service and repair. The website highlights water and sewer service, and the owner says he holds backflow and private water systems licenses."
+      },
+      {
+        "question": "Is Deaton Plumbing the same as Deaton Plumbing and Heating?",
+        "answer": "No. Deaton Plumbing and Heating Inc in Union City, Ohio holds a separate state license (PL.29314), and deatonplumbing.com belongs to a Texas company. This profile covers Deaton Plumbing Company LLC of Waynesville."
+      },
+      {
+        "question": "Is PlumberLists affiliated with Deaton Plumbing?",
+        "answer": "No. PlumberLists is an independent directory. This profile was compiled from public records, the chamber listing and the company's own site, and the company did not write or pay for it."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Deaton Plumbing Company home page (master plumber, bonded, insured, Warren County)",
+        "url": "https://www.deatonplumbingcompany.com/"
+      },
+      {
+        "label": "Deaton Plumbing Company: about (Brandon Deaton, started fall 2019)",
+        "url": "https://www.deatonplumbingcompany.com/blank-page"
+      },
+      {
+        "label": "Deaton Plumbing Company: meet the team (licenses, September 2019)",
+        "url": "https://www.deatonplumbingcompany.com/meet-the-team"
+      },
+      {
+        "label": "Deaton Plumbing Company: contact (address, phone, email)",
+        "url": "https://www.deatonplumbingcompany.com/contact"
+      },
+      {
+        "label": "Waynesville Area Chamber of Commerce listing: Deaton Plumbing Company (PL45395, hours, counties)",
+        "url": "https://www.waynesvilleohio.com/directory/listing/772/"
+      },
+      {
+        "label": "City of Dayton Registered Plumbing Contractors list (active as of 6/4/2026)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/256/Registered-Plumbing-Contractors-PDF"
+      },
+      {
+        "label": "Ohio OCILB license lookup (plumbing 45395)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Ohio OCILB HVAC and plumbing contractor roster download (generated Dec 1, 2026)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/GenerateRoster.aspx"
+      }
+    ],
+    "checked": "2026-12-01"
   }
 ]
