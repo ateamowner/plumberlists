@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import type { City, Service } from "@/config/site";
 import type { Faq } from "@/lib/content";
 import * as waterHeaterWinter202611 from "./water-heater-winter-2026-11";
+import * as frozenPipes202611 from "./frozen-pipes-2026-11";
 import { seasonalRegistry } from "./registry";
 
 /** A seasonal block: optional extra cost-guide lines, section, and FAQ edits. */
@@ -13,6 +14,7 @@ export type SeasonalBlock = {
 
 const blocks: Record<string, SeasonalBlock> = {
   "water-heater-winter-2026-11": waterHeaterWinter202611,
+  "frozen-pipes-2026-11": frozenPipes202611,
 };
 
 function blockFor(city: City, service: Service): SeasonalBlock | undefined {
