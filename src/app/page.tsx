@@ -6,6 +6,7 @@ import { ForProsBand } from "@/components/for-pros-band";
 import { JsonLd } from "@/components/json-ld";
 import { QuoteFormLoader } from "@/components/quote-form-loader";
 import { TrustStrip } from "@/components/trust-strip";
+import { HeroArt } from "@/theme/hero-art";
 import {
   cities,
   cityPath,
@@ -37,7 +38,7 @@ export default function HomePage() {
   const questions = homeFaqs();
 
   return (
-    <div className="mx-auto w-full max-w-6xl px-4 py-10 sm:px-6">
+    <div className="w-full">
       <JsonLd
         data={[
           websiteSchema(),
@@ -45,23 +46,35 @@ export default function HomePage() {
           faqPageSchema(questions),
         ]}
       />
-      <section id="hero" className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_22rem]">
-        <div>
-          <p className="type-label font-medium text-primary">{site.tagline}</p>
-          <h1 className="type-h1 mt-2 font-heading font-semibold tracking-tight sm:text-balance">
-            {site.hero.h1}
-          </h1>
-          <p className="mt-4 max-w-2xl">{site.hero.subline}</p>
+      <section
+        id="hero"
+        className="relative isolate overflow-hidden"
+      >
+        <HeroArt />
+        <div className="relative mx-auto grid w-full max-w-6xl grid-cols-[minmax(0,1fr)] items-center gap-10 px-4 py-12 sm:px-6 sm:py-16 lg:grid-cols-[minmax(0,1fr)_23rem] lg:py-24">
+          <div>
+            <p className="type-label flex items-center gap-2 text-muted-foreground">
+              <span aria-hidden="true" className="size-1.5 rounded-full bg-primary" />
+              {site.tagline}
+            </p>
+            <h1 className="type-h1 mt-5 font-heading sm:text-balance">
+              {site.hero.h1}
+            </h1>
+            <p className="type-serif mt-6 max-w-xl text-[22px] leading-[1.25] text-foreground/90 sm:text-[28px]">
+              {site.hero.subline}
+            </p>
+          </div>
+          <QuoteFormLoader />
         </div>
-        <QuoteFormLoader />
       </section>
 
+      <div className="mx-auto w-full max-w-6xl px-4 pb-12 sm:px-6">
       <div className="mt-10">
         <TrustStrip />
       </div>
 
-      <section id="cities" className="mt-14">
-        <h2 className="font-heading text-2xl font-semibold">Live cities</h2>
+      <section id="cities" className="mt-16">
+        <h2 className="font-heading text-[30px] sm:text-[38px]">Live cities</h2>
         <p className="mt-2 max-w-2xl text-base text-muted-foreground">
           Dayton / Miami Valley first. Every city below is a real page so
           internal links do not 404.
@@ -83,7 +96,7 @@ export default function HomePage() {
       <FaqList faqs={questions} />
 
       <section className="mt-14">
-        <h2 className="font-heading text-2xl font-semibold">
+        <h2 className="font-heading text-[30px] sm:text-[38px]">
           What is on a city page
         </h2>
         <ol className="mt-4 grid gap-3 md:grid-cols-2">
@@ -97,7 +110,7 @@ export default function HomePage() {
           ].map((item) => (
             <li
               key={item}
-              className="rounded-[14px] border border-border bg-card px-4 py-3 text-sm leading-6"
+              className="rounded-card border border-border bg-card px-4 py-3.5 text-sm leading-6"
             >
               {item}
             </li>
@@ -106,7 +119,7 @@ export default function HomePage() {
       </section>
 
       <section className="mt-14">
-        <h2 className="font-heading text-2xl font-semibold">Services we index</h2>
+        <h2 className="font-heading text-[30px] sm:text-[38px]">Services we index</h2>
         <ul className="mt-4 grid gap-2 sm:grid-cols-2">
           {services.map((service) => (
             <li key={service.slug}>
@@ -117,6 +130,7 @@ export default function HomePage() {
         </ul>
       </section>
       <AdSlot />
+      </div>
     </div>
   );
 }

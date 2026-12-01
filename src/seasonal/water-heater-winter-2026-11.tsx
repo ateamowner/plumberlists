@@ -60,7 +60,7 @@ export function CostLines() {
 export function Section() {
   return (
     <div id="water-heater-winter" className="mt-6">
-      <h3 className="font-heading text-lg font-semibold">
+      <h3 className="font-heading text-[22px] tracking-[0.02em]">
         Federal water heater tax credit: ended after 2025
       </h3>
       <p className="mt-2 text-base leading-7">
@@ -78,7 +78,7 @@ export function Section() {
         credit applies to you.
       </p>
 
-      <h3 className="mt-6 font-heading text-lg font-semibold">
+      <h3 className="mt-6 font-heading text-[22px] tracking-[0.02em]">
         Repair or replace? Winter checklist
       </h3>
       <ul className="mt-2 list-disc space-y-1 pl-5 text-base leading-7">

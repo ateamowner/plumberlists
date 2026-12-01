@@ -36,7 +36,7 @@ export function AdSlot() {
       className="mt-10 border-t border-border pt-8"
       aria-label="Advertisement"
     >
-      <p className="mb-3 text-xs uppercase tracking-wide text-muted-foreground">
+      <p className="type-eyebrow mb-3 text-[10px]">
         Advertisement
       </p>
       <ins

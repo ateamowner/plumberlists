@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 export default function TermsPage() {
   return (
     <article className="mx-auto w-full max-w-3xl px-4 py-10 sm:px-6">
-      <h1 className="font-heading text-4xl font-semibold tracking-tight">Terms of use</h1>
+      <h1 className="font-heading text-[44px] sm:text-[60px]">Terms of use</h1>
       <p className="mt-4 text-sm text-muted-foreground">Effective {site.year}.</p>
       <Disclosure className="mt-4" />
       <p className="mt-4 leading-7">
@@ -25,7 +25,7 @@ export default function TermsPage() {
         By using this site you agree to these terms.
       </p>
 
-      <h2 className="mt-8 font-heading text-2xl font-semibold">The directory, not the contractor</h2>
+      <h2 className="mt-8 font-heading text-[30px] sm:text-[38px]">The directory, not the contractor</h2>
       <p className="mt-3 leading-7">
         A quote or estimate request on this site is a request for follow-up,
         not a contract for plumbing work. We do not guarantee that a company
@@ -34,7 +34,7 @@ export default function TermsPage() {
         own work, licenses, and insurance.
       </p>
 
-      <h2 className="mt-8 font-heading text-2xl font-semibold">Listings and Featured spots</h2>
+      <h2 className="mt-8 font-heading text-[30px] sm:text-[38px]">Listings and Featured spots</h2>
       <p className="mt-3 leading-7">
         We publish facts we can cite. We do not invent company names, licenses,
         phones, URLs, years, star ratings, or city-specific prices. Standard
@@ -42,7 +42,7 @@ export default function TermsPage() {
         on the page, and are not exclusive. There is no lead-count guarantee.
       </p>
 
-      <h2 className="mt-8 font-heading text-2xl font-semibold">Forms</h2>
+      <h2 className="mt-8 font-heading text-[30px] sm:text-[38px]">Forms</h2>
       <p className="mt-3 leading-7">
         Form submissions go to the directory inbox through Formsubmit and are
         reviewed. We may share a request with a checked local company so that
@@ -54,7 +54,7 @@ export default function TermsPage() {
         for what we collect.
       </p>
 
-      <h2 className="mt-8 font-heading text-2xl font-semibold">Accuracy</h2>
+      <h2 className="mt-8 font-heading text-[30px] sm:text-[38px]">Accuracy</h2>
       <p className="mt-3 leading-7">
         Public records and company profiles can change. If something on a
         listing is wrong, send a correction through the{" "}
@@ -65,7 +65,7 @@ export default function TermsPage() {
         again and correct or remove the listing.
       </p>
 
-      <h2 className="mt-8 font-heading text-2xl font-semibold">Contact</h2>
+      <h2 className="mt-8 font-heading text-[30px] sm:text-[38px]">Contact</h2>
       <p className="mt-3 leading-7">
         Questions: use the{" "}
         <Link href="/contact/" className="underline underline-offset-2">

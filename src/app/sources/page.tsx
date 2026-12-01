@@ -46,7 +46,7 @@ export default function SourcesPage() {
           { href: PATH, label: "Sources" },
         ]}
       />
-      <h1 className="mt-4 font-heading text-4xl font-semibold tracking-tight">
+      <h1 className="mt-4 font-heading text-[44px] sm:text-[60px]">
         Sources
       </h1>
       <p className="mt-4 text-base leading-7">

@@ -33,7 +33,7 @@ function directoryProfile(listing: Listing): { url: string; label: string } | nu
 export function ListingsBlock({ listings }: { listings: Listing[] }) {
   return (
     <section id="listings" className="mt-10">
-      <h2 className="font-heading text-xl font-semibold sm:text-2xl">
+      <h2 className="font-heading text-[28px] sm:text-[34px]">
         Listings on this URL
       </h2>
       <p className="mt-2 text-sm text-muted-foreground">
@@ -54,7 +54,7 @@ export function ListingsBlock({ listings }: { listings: Listing[] }) {
             return (
             <li
               key={`${listing.tier}-${listing.name}`}
-              className="rounded-[14px] border border-border bg-card p-4 shadow-card"
+              className="rounded-card border border-border bg-card p-4 shadow-card"
             >
               <div className="flex flex-wrap items-center gap-2">
                 {listing.tier !== "standard" ? (
@@ -73,7 +73,7 @@ export function ListingsBlock({ listings }: { listings: Listing[] }) {
                   </span>
                 )}
               </div>
-              <h3 className="mt-2 font-heading text-lg font-semibold">
+              <h3 className="mt-2 font-heading text-[22px] tracking-[0.02em]">
                 {profile ? (
                   <a
                     href={profile.url}

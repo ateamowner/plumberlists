@@ -101,7 +101,11 @@ export default async function ServicePage({
   const listings = getListings(city.slug, service.slug);
 
   return (
-    <article className="mx-auto w-full max-w-6xl px-4 py-8 sm:px-6 sm:py-10">
+    <article className="relative isolate mx-auto w-full max-w-6xl px-4 py-8 sm:px-6 sm:py-10">
+      <div
+        aria-hidden="true"
+        className="hero-glow pointer-events-none absolute left-1/2 top-0 -z-10 h-[520px] w-screen -translate-x-1/2 opacity-80"
+      />
       <JsonLd
         data={[
           publisherLocalBusiness(city),
@@ -119,15 +123,15 @@ export default async function ServicePage({
         ]}
       />
 
-      <div className="mt-4 grid gap-8 lg:grid-cols-[minmax(0,1fr)_22rem] lg:grid-rows-[auto_1fr]">
+      <div className="mt-4 grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,1fr)_22rem] lg:grid-rows-[auto_1fr]">
         <header id="hero" className="lg:col-start-1">
-          <p className="text-sm font-medium text-primary">
+          <p className="type-label font-medium text-primary">
             {city.name}, {city.stateAbbr}
           </p>
-          <h1 className="type-h1 mt-2 font-heading font-semibold tracking-tight sm:text-balance">
+          <h1 className="type-h1 mt-4 font-heading sm:text-balance">
             {heading}
           </h1>
-          <p className="mt-3 rounded-md border border-border bg-muted/60 px-3 py-2 text-sm">
+          <p className="mt-5 rounded-r-card border-l-2 border-primary bg-muted/60 px-4 py-2.5 text-sm">
             {site.name} is a directory, not a plumber. Paid spots are labeled.
           </p>
           {intro.map((paragraph) => (

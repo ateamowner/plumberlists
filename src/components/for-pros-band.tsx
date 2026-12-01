@@ -5,12 +5,13 @@ export function ForProsBand() {
   return (
     <section
       aria-labelledby="for-pros-band-heading"
-      className="rounded-[16px] border border-border bg-card p-6 shadow-md"
+      className="relative isolate overflow-hidden rounded-card border border-border bg-card p-6 sm:p-10"
     >
-      <p className="text-sm font-medium text-primary">For plumbing companies</p>
+      <div aria-hidden="true" className="hero-glow pointer-events-none absolute inset-0 -z-10 opacity-70" />
+      <p className="type-label font-medium text-primary">For plumbing companies</p>
       <h2
         id="for-pros-band-heading"
-        className="mt-1 font-heading text-2xl font-semibold"
+        className="mt-3 font-heading text-[30px] sm:text-[38px]"
       >
         Featured is a labeled paid spot
       </h2>
@@ -22,13 +23,13 @@ export function ForProsBand() {
       <div className="mt-5 flex flex-wrap items-center gap-3">
         <a
           href={site.featuredCheckoutUrl}
-          className="type-button inline-flex h-11 items-center justify-center rounded-lg bg-primary px-4 text-primary-foreground hover:bg-primary/90"
+          className="type-button inline-flex h-11 items-center justify-center rounded-full bg-primary px-4 text-primary-foreground hover:bg-accent-soft"
         >
           Featured ($99/month)
         </a>
         <Link
           href="/for-pros/"
-          className="type-button inline-flex h-11 items-center justify-center rounded-lg border border-border px-4 hover:bg-muted"
+          className="type-button inline-flex h-11 items-center justify-center rounded-full border border-foreground/35 px-5 hover:border-primary hover:bg-primary hover:text-primary-foreground"
         >
           For pros
         </Link>

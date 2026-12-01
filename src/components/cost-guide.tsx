@@ -13,7 +13,7 @@ export function CostGuide({
 }) {
   return (
     <section id="cost" className="mt-10">
-      <h2 className="font-heading text-xl font-semibold sm:text-2xl">
+      <h2 className="font-heading text-[28px] sm:text-[34px]">
         {content.heading}
       </h2>
       <p className="mt-3 text-base leading-7">

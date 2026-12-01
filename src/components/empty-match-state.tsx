@@ -5,8 +5,8 @@ export function EmptyMatchState({ compact = false }: { compact?: boolean }) {
     <div
       className={
         compact
-          ? "mt-4 rounded-[14px] border border-border bg-card p-4 shadow-card"
-          : "mt-4 rounded-[14px] border border-border bg-card px-5 py-8 text-center shadow-card"
+          ? "mt-4 rounded-card border border-border bg-card p-4 shadow-card"
+          : "mt-4 rounded-card border border-border bg-card px-5 py-8 text-center shadow-card"
       }
     >
       <div
@@ -22,8 +22,8 @@ export function EmptyMatchState({ compact = false }: { compact?: boolean }) {
       <h3
         className={
           compact
-            ? "mt-3 font-heading text-base font-semibold tracking-tight"
-            : "mt-4 font-heading text-xl font-semibold tracking-tight text-balance"
+            ? "mt-3 font-heading text-[19px]"
+            : "mt-4 font-heading text-[26px] text-balance"
         }
       >
         {site.emptyMatch.headline}
@@ -34,7 +34,7 @@ export function EmptyMatchState({ compact = false }: { compact?: boolean }) {
       <p className={compact ? "mt-3" : "mt-5"}>
         <a
           href="#quote"
-          className="type-button inline-flex h-11 items-center justify-center rounded-[14px] bg-primary px-4 text-primary-foreground hover:bg-primary/90"
+          className="type-button inline-flex h-11 items-center justify-center rounded-full bg-primary px-4 text-primary-foreground hover:bg-accent-soft"
         >
           Request a callback
         </a>

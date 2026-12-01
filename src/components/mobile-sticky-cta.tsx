@@ -71,7 +71,7 @@ export function MobileStickyCta() {
       <div className="fixed inset-x-0 bottom-0 z-40 border-t border-border bg-card p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] md:hidden">
         <a
           href="#quote"
-          className="inline-flex h-11 w-full items-center justify-center rounded-lg bg-primary text-base font-medium text-primary-foreground hover:bg-primary/90"
+          className="type-button inline-flex h-11 w-full items-center justify-center rounded-full bg-primary text-primary-foreground hover:bg-accent-soft"
         >
           Get a quote
         </a>

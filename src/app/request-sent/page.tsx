@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 export default function RequestSentPage() {
   return (
     <article className="mx-auto w-full max-w-xl px-4 py-16 sm:px-6">
-      <h1 className="font-heading text-3xl font-semibold tracking-tight">
+      <h1 className="font-heading text-[40px] sm:text-[52px]">
         Request sent. We will follow up, usually within one business day.
       </h1>
       <p className="mt-4 leading-7 text-muted-foreground">

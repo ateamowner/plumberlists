@@ -75,7 +75,7 @@ export default function HowWeListPage() {
           { href: PATH, label: "How we list companies" },
         ]}
       />
-      <h1 className="mt-4 font-heading text-4xl font-semibold tracking-tight">
+      <h1 className="mt-4 font-heading text-[44px] sm:text-[60px]">
         How we list plumbers
       </h1>
       <p className="mt-4 leading-7">
@@ -86,7 +86,7 @@ export default function HowWeListPage() {
         ordered, and what we will not do.
       </p>
 
-      <h2 className="mt-8 font-heading text-2xl font-semibold">
+      <h2 className="mt-8 font-heading text-[30px] sm:text-[38px]">
         What a company needs to be listed
       </h2>
       <ul className="mt-3 list-disc space-y-2 pl-5 leading-7">
@@ -108,7 +108,7 @@ export default function HowWeListPage() {
         </li>
       </ul>
 
-      <h2 className="mt-8 font-heading text-2xl font-semibold">
+      <h2 className="mt-8 font-heading text-[30px] sm:text-[38px]">
         How each list is ordered
       </h2>
       <p className="mt-3 leading-7">
@@ -117,7 +117,7 @@ export default function HowWeListPage() {
         company that cannot be checked against a public source is left off.
       </p>
 
-      <h2 className="mt-8 font-heading text-2xl font-semibold">
+      <h2 className="mt-8 font-heading text-[30px] sm:text-[38px]">
         What we will not do
       </h2>
       <ul className="mt-3 list-disc space-y-2 pl-5 leading-7">
@@ -130,7 +130,7 @@ export default function HowWeListPage() {
         <li>Hide that a Featured spot is paid.</li>
       </ul>
 
-      <h2 className="mt-8 font-heading text-2xl font-semibold">
+      <h2 className="mt-8 font-heading text-[30px] sm:text-[38px]">
         Before you hire anyone
       </h2>
       <p className="mt-3 leading-7">
@@ -139,7 +139,7 @@ export default function HowWeListPage() {
         written quote, and check whether the job needs a permit in your city.
       </p>
 
-      <h2 className="mt-8 font-heading text-2xl font-semibold">
+      <h2 className="mt-8 font-heading text-[30px] sm:text-[38px]">
         Corrections
       </h2>
       <p className="mt-3 leading-7">
@@ -149,7 +149,7 @@ export default function HowWeListPage() {
         page.
       </p>
 
-      <h2 className="mt-8 font-heading text-2xl font-semibold">
+      <h2 className="mt-8 font-heading text-[30px] sm:text-[38px]">
         Common questions
       </h2>
       <FaqList faqs={faqs} />

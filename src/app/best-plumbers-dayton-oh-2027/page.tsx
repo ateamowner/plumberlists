@@ -146,7 +146,7 @@ export default function BestPlumbersDayton2027() {
           { href: PATH, label: "Best plumbers 2027" },
         ]}
       />
-      <h1 className="type-h1 mt-4 font-heading font-semibold tracking-tight">
+      <h1 className="type-h1 mt-4 font-heading">
         Best plumbers in Dayton, OH for 2027
       </h1>
       <p className="mt-4 text-base leading-7">
@@ -160,7 +160,7 @@ export default function BestPlumbersDayton2027() {
           : `${paidCount} paid spot(s) on this page are labeled Featured (paid placement). Paying does not skip verification.`}
       </p>
 
-      <h2 className="mt-10 font-heading text-2xl font-semibold">
+      <h2 className="mt-10 font-heading text-[30px] sm:text-[38px]">
         What &quot;best&quot; means on this page
       </h2>
       <ul className="mt-3 list-disc space-y-2 pl-5 leading-7">
@@ -176,21 +176,21 @@ export default function BestPlumbersDayton2027() {
         </li>
       </ul>
 
-      <h2 className="mt-10 font-heading text-2xl font-semibold">
+      <h2 className="mt-10 font-heading text-[30px] sm:text-[38px]">
         The {companies.length} companies (A to Z)
       </h2>
       <ol className="mt-4 space-y-4">
         {companies.map((c) => (
           <li
             key={c.name}
-            className="rounded-[14px] border border-border bg-card p-4 shadow-card"
+            className="rounded-card border border-border bg-card p-4 shadow-card"
           >
             {c.tiers.some((t) => t !== "standard") ? (
               <span className="rounded-full bg-accent px-2 py-0.5 text-xs font-semibold text-accent-foreground">
                 Featured (paid placement)
               </span>
             ) : null}
-            <h3 className="mt-1 font-heading text-lg font-semibold">
+            <h3 className="mt-1 font-heading text-[22px] tracking-[0.02em]">
               <a
                 href={
                   isCompanyWebsite(c.url)
@@ -254,7 +254,7 @@ export default function BestPlumbersDayton2027() {
         ))}
       </ol>
 
-      <h2 className="mt-10 font-heading text-2xl font-semibold">
+      <h2 className="mt-10 font-heading text-[30px] sm:text-[38px]">
         How to pick one
       </h2>
       <ol className="mt-3 list-decimal space-y-2 pl-5 leading-7">
@@ -264,7 +264,7 @@ export default function BestPlumbersDayton2027() {
         <li>For a burst pipe, shut off the main water valve first, then call.</li>
       </ol>
 
-      <h2 className="mt-10 font-heading text-2xl font-semibold">Questions</h2>
+      <h2 className="mt-10 font-heading text-[30px] sm:text-[38px]">Questions</h2>
       <dl className="mt-3 space-y-4">
         {faqs.map((f) => (
           <div key={f.question}>
