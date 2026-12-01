@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, Source_Serif_4 } from "next/font/google";
 import { MobileStickyCta } from "@/components/mobile-sticky-cta";
+import { AdSenseLoader } from "@/components/adsense-loader";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { site } from "@/config/site";
@@ -87,6 +88,7 @@ export default function RootLayout({
         */}
       </head>
       <body className="flex min-h-full flex-col overflow-x-hidden bg-background text-foreground">
+        <AdSenseLoader />
         <style>{`:root { ${themeVars}; }`}</style>
         <SiteHeader />
         <main className="min-w-0 flex-1 overflow-x-hidden">{children}</main>
