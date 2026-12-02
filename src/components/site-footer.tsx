@@ -39,6 +39,11 @@ export function SiteFooter() {
           <p className="type-eyebrow">Site</p>
           <ul className="mt-4 space-y-1.5 text-sm">
             <li>
+              <Link href="/companies/" className="hover:text-primary hover:underline">
+                Company profiles
+              </Link>
+            </li>
+            <li>
               <Link href="/for-pros/" className="hover:text-primary hover:underline">
                 For plumbing companies
               </Link>
