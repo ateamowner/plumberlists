@@ -4,7 +4,7 @@ import { Disclosure } from "@/components/disclosure";
 import { site } from "@/config/site";
 import { shareMeta } from "@/lib/share-meta";
 
-const title = `About ${site.name}`;
+const title = `About ${site.name}: A Plumber Directory for Ohio Homeowners`;
 const description = `What ${site.name} is: a plumber directory, not a plumber. How listings and Featured spots work.`;
 
 export const metadata: Metadata = {

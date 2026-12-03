@@ -5,7 +5,7 @@ import { site } from "@/config/site";
 import { shareMeta } from "@/lib/share-meta";
 
 const PATH = "/sources/";
-const title = `Sources, ${site.name}`;
+const title = `Plumbing Cost and Water Heater Credit Sources | ${site.name}`;
 const description =
   "Named sources PlumberLists cites for national cost ranges and the federal water heater tax credit. We do not invent city-specific prices.";
 
