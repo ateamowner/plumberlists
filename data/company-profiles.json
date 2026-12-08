@@ -7594,5 +7594,513 @@
       }
     ],
     "checked": "2026-12-03"
+  },
+  {
+    "slug": "r-r-service-plumbing-beavercreek-oh",
+    "name": "R & R Service Plumbing",
+    "legal_name": "R & R Service Plumbing Inc",
+    "also_known_as": [
+      "R&R Service Plumbing",
+      "R and R Service Plumbing",
+      "R and R Plumbing",
+      "R & R Plumbing Beavercreek",
+      "R & R Service Plumbing, Heating, and Air"
+    ],
+    "listing_names": [],
+    "schema_type": "Plumber",
+    "title": "R & R Service Plumbing, Beavercreek OH: Licenses & Hours",
+    "meta_description": "R & R Service Plumbing, Beavercreek: veteran-owned since 1980, Ohio licenses PL.26495 and HV.26495, Mon-Fri 7:30-4, water heaters, well pumps, gas lines.",
+    "headline": "R & R Service Plumbing: veteran-owned Beavercreek plumbing and heating shop since 1980",
+    "base_location": "Beavercreek, OH",
+    "summary": [
+      "R & R Service Plumbing is a veteran-owned plumbing and HVAC company at 1156 Richfield Ctr in Beavercreek, in western Greene County. Its website says it was established in 1980 and has 46 years in the trade. It does residential plumbing (leaks, fixture replacement, pipe repairs), light commercial plumbing including drinking water systems and gas lines, heating and air system repairs on all makes and models, tank and tankless water heaters, well pump maintenance, repair and new installs, water softener and conditioning equipment, and gas line installation and repair. The site offers free estimates and same-day availability, and lists 13 Greater Dayton communities besides Beavercreek.",
+      "The Ohio OCILB roster we downloaded on December 8, 2026 lists two active licenses for R & R Service Plumbing Inc, both held by Robert M Rodriguez and active through June 30, 2027: plumbing contractor license PL.26495 and HVAC contractor license HV.26495. That matches the \"HVAC License: HV.26495 | Plumbing License: PL.26495\" line on the company website. We did not find the company on the City of Dayton registered plumbing or heating contractor lists (active as of June 4, 2026), which matters only for permits inside Dayton city limits."
+    ],
+    "address": {
+      "street": "1156 Richfield Ctr",
+      "locality": "Beavercreek",
+      "region": "OH",
+      "postal_code": "45434",
+      "source": "https://www.rrserviceplumbing.com/contact-local-plumber"
+    },
+    "phone": {
+      "number": "(937) 434-2447",
+      "source": "https://www.rrserviceplumbing.com/"
+    },
+    "website": "https://www.rrserviceplumbing.com/",
+    "facts": [
+      {
+        "label": "Hours",
+        "value": "Monday to Friday, 7:30 am to 4:00 pm; Saturday and Sunday closed, per the website. The site says same-day availability is offered. It does not advertise 24/7 emergency service.",
+        "source": "https://www.rrserviceplumbing.com/contact-local-plumber"
+      },
+      {
+        "label": "Email",
+        "value": "randrserviceplumbing@gmail.com (website).",
+        "source": "https://www.rrserviceplumbing.com/"
+      },
+      {
+        "label": "Phone note",
+        "value": "The website uses (937) 434-2447. The OCILB license records list 937-426-8686 for the company. Call the website number first.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Address note",
+        "value": "The website uses 1156 Richfield Ctr, Beavercreek 45434. Both OCILB license records use 1142 Richfield Ctr, Beavercreek 45430.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Started",
+        "value": "Established in 1980, per the website, which also says the company is veteran-owned.",
+        "source": "https://www.rrserviceplumbing.com/"
+      },
+      {
+        "label": "Estimates",
+        "value": "Free estimates on plumbing and HVAC work, including commercial projects, per the website. No prices are posted.",
+        "source": "https://www.rrserviceplumbing.com/plumbing-hvac-service-area"
+      },
+      {
+        "label": "Licenses vs. Dayton lists",
+        "value": "State plumbing and HVAC licenses are active, but we did not find the company on the City of Dayton registered plumbing or heating contractor lists. If your home is inside Dayton city limits, ask how the permit will be pulled.",
+        "source": "https://www.daytonohio.gov/DocumentCenter/View/256/Registered-Plumbing-Contractors-PDF"
+      },
+      {
+        "label": "BBB",
+        "value": "R & R Service Plumbing has a BBB business profile in Beavercreek. We link it so you can check it yourself and do not repeat its rating here.",
+        "source": "https://www.bbb.org/us/oh/beavercreek/profile/plumber/r-r-service-plumbing-heating-and-air-inc-0322-7004236"
+      }
+    ],
+    "licenses": [
+      {
+        "authority": "Ohio OCILB",
+        "credential": "Plumbing contractor license",
+        "number": "PL.26495",
+        "holder": "Robert M Rodriguez, for R & R Service Plumbing Inc (1142 Richfield Ctr, Beavercreek)",
+        "status": "Active (OCILB roster, Dec 8, 2026)",
+        "expires": "2027-06-30",
+        "note": "Current term started July 1, 2026. Matches the plumbing license number on the company website.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "authority": "Ohio OCILB",
+        "credential": "HVAC contractor license",
+        "number": "HV.26495",
+        "holder": "Robert M Rodriguez, for R & R Service Plumbing Inc (1142 Richfield Ctr, Beavercreek)",
+        "status": "Active (OCILB roster, Dec 8, 2026)",
+        "expires": "2027-06-30",
+        "note": "Same holder and number as the plumbing license, so the company can take heating and air repairs as well as plumbing.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      }
+    ],
+    "services": [
+      "Residential plumbing: leaks, fixture replacement and pipe repairs",
+      "Light commercial plumbing, including drinking water systems",
+      "Tank and tankless water heater service and replacement",
+      "Well pump maintenance, repair and new installation",
+      "Water softener and water conditioning equipment service",
+      "Gas line installation and repair",
+      "Heating and air system repairs for homes and businesses (all makes and models)"
+    ],
+    "services_source": "https://www.rrserviceplumbing.com/",
+    "areas_served": [
+      "Beavercreek",
+      "Dayton",
+      "Fairborn",
+      "Xenia",
+      "Kettering",
+      "Centerville",
+      "Bellbrook",
+      "Springboro",
+      "Riverside",
+      "Oakwood",
+      "Huber Heights",
+      "Miamisburg",
+      "Trotwood",
+      "Vandalia"
+    ],
+    "areas_source": "https://www.rrserviceplumbing.com/plumbing-hvac-service-area",
+    "related_links": [
+      {
+        "href": "/beavercreek-oh/plumbing/",
+        "label": "Plumbers in Beavercreek, OH",
+        "why": "R & R's Richfield Ctr office and both state license addresses are in Beavercreek"
+      },
+      {
+        "href": "/beavercreek-oh/water-heater/",
+        "label": "Water heater service in Beavercreek, OH",
+        "why": "R & R services and replaces tank and tankless water heaters"
+      },
+      {
+        "href": "/xenia-oh/plumbing/",
+        "label": "Plumbers in Xenia, OH",
+        "why": "Xenia is on R & R's published service area list"
+      },
+      {
+        "href": "/fairborn-oh/plumbing/",
+        "label": "Plumbers in Fairborn, OH",
+        "why": "Fairborn is on R & R's service area list, just north of Beavercreek"
+      },
+      {
+        "href": "/kettering-oh/plumbing/",
+        "label": "Plumbers in Kettering, OH",
+        "why": "Kettering is on R & R's service area list"
+      },
+      {
+        "href": "/bellbrook-oh/plumbing/",
+        "label": "Plumbers in Bellbrook, OH",
+        "why": "Bellbrook is on R & R's service area list, and some Bellbrook-area homes run on wells, which R & R services"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Licenses check out",
+        "body": "PL.26495 and HV.26495 are active Ohio plumbing and HVAC contractor licenses for R & R Service Plumbing Inc, and they match the numbers on the website. The company is not on the City of Dayton registered plumbing or heating lists, so for work inside Dayton city limits ask how permits are handled."
+      },
+      {
+        "title": "Plumbing plus well pumps and heating",
+        "body": "Few Greater Dayton plumbers list well pump service, water conditioning and furnace or AC repair together. R & R does all three, which suits rural Greene County homes on wells and older homes where the water heater, softener and furnace sit side by side."
+      },
+      {
+        "title": "Best fit",
+        "body": "Beavercreek, Fairborn, Xenia, Kettering and Bellbrook homeowners or small businesses that want a long-established, veteran-owned shop for repairs, water heaters, well pumps or gas lines during weekday hours. The office closes at 4:00 pm and on weekends, and no 24/7 service is advertised."
+      },
+      {
+        "title": "What this page is not",
+        "body": "PlumberLists has not hired this company and does not publish star ratings or review counts. Quote requests from this page go to PlumberLists, not to R & R Service Plumbing. To reach the company directly, call (937) 434-2447."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is R & R Service Plumbing licensed in Ohio?",
+        "answer": "Yes. The OCILB roster we downloaded on December 8, 2026 lists plumbing contractor license PL.26495 and HVAC contractor license HV.26495 for R & R Service Plumbing Inc, both held by Robert M Rodriguez and active through June 30, 2027."
+      },
+      {
+        "question": "Does R & R Service Plumbing do heating and air conditioning?",
+        "answer": "Yes. It holds an Ohio HVAC contractor license (HV.26495) and the website lists heating and air system repairs for homes and businesses, on all makes and models."
+      },
+      {
+        "question": "Is R & R Service Plumbing registered with the City of Dayton?",
+        "answer": "We did not find it on the City of Dayton registered plumbing or heating contractor lists active as of June 4, 2026. City registration matters for permits inside Dayton city limits; ask the company how it handles a Dayton permit."
+      },
+      {
+        "question": "Where is R & R Service Plumbing located?",
+        "answer": "1156 Richfield Ctr, Beavercreek, Ohio 45434, per the website. The state license records use 1142 Richfield Ctr, Beavercreek 45430."
+      },
+      {
+        "question": "What is R & R Service Plumbing's phone number?",
+        "answer": "(937) 434-2447, per the website. The OCILB license records list 937-426-8686."
+      },
+      {
+        "question": "What are R & R Service Plumbing's hours?",
+        "answer": "Monday to Friday, 7:30 am to 4:00 pm, closed Saturday and Sunday, per the website. Same-day availability is offered. The company does not advertise 24/7 emergency service."
+      },
+      {
+        "question": "How long has R & R Service Plumbing been in business?",
+        "answer": "Since 1980, per the website, which also says the company is veteran-owned and has 46 years of industry experience."
+      },
+      {
+        "question": "What areas does R & R Service Plumbing serve?",
+        "answer": "Beavercreek plus Dayton, Fairborn, Xenia, Kettering, Centerville, Bellbrook, Springboro, Riverside, Oakwood, Huber Heights, Miamisburg, Trotwood and Vandalia, per the service area page."
+      },
+      {
+        "question": "Does R & R Service Plumbing work on well pumps?",
+        "answer": "Yes. The website lists well pump maintenance, repair and new installations, along with water softener and conditioning equipment service."
+      },
+      {
+        "question": "Does R & R Service Plumbing give free estimates?",
+        "answer": "Yes. The website offers free estimates on plumbing and HVAC work, including commercial projects. No prices are posted."
+      },
+      {
+        "question": "Does R & R Service Plumbing do commercial work?",
+        "answer": "Light commercial work, yes. The website names restaurants, offices, property managers and small commercial buildings, including drinking water systems and gas lines."
+      },
+      {
+        "question": "Is PlumberLists affiliated with R & R Service Plumbing?",
+        "answer": "No. PlumberLists is an independent directory. This profile was compiled from public records and the company's own website, and the company did not write or pay for it."
+      }
+    ],
+    "sources": [
+      {
+        "label": "R & R Service Plumbing home page (services, licenses, 1980 start, veteran-owned, hours)",
+        "url": "https://www.rrserviceplumbing.com/"
+      },
+      {
+        "label": "R & R Service Plumbing: contact (address, phone, office hours)",
+        "url": "https://www.rrserviceplumbing.com/contact-local-plumber"
+      },
+      {
+        "label": "R & R Service Plumbing: service area (14 communities, free estimates, light commercial)",
+        "url": "https://www.rrserviceplumbing.com/plumbing-hvac-service-area"
+      },
+      {
+        "label": "BBB business profile: R & R Service Plumbing, Heating, and Air, Inc. (linked, rating not repeated)",
+        "url": "https://www.bbb.org/us/oh/beavercreek/profile/plumber/r-r-service-plumbing-heating-and-air-inc-0322-7004236"
+      },
+      {
+        "label": "City of Dayton Registered Plumbing Contractors list (active as of 6/4/2026; company not found)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/256/Registered-Plumbing-Contractors-PDF"
+      },
+      {
+        "label": "City of Dayton Registered Heating Contractors list (active as of 6/4/2026; company not found)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF"
+      },
+      {
+        "label": "Ohio OCILB license lookup (plumbing and HVAC 26495)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Ohio OCILB HVAC and plumbing contractor roster download (generated Dec 8, 2026)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/GenerateRoster.aspx"
+      }
+    ],
+    "checked": "2026-12-08"
+  },
+  {
+    "slug": "pro-tech-plumbing-drains-dayton-oh",
+    "name": "Pro Tech Plumbing & Drains",
+    "legal_name": "Pro Tech Plumbing & Drains LLC",
+    "also_known_as": [
+      "PRO TECH Plumbing & Drains",
+      "Pro Tech Plumbing and Drains",
+      "Pro Tech Plumbing Dayton",
+      "PRO TECH Plumbing, Excavation & Drains",
+      "Pro Tech Plumbing and Drains LLC"
+    ],
+    "listing_names": [
+      "Pro Tech Plumbing & Drains LLC"
+    ],
+    "schema_type": "Plumber",
+    "title": "Pro Tech Plumbing & Drains, Dayton OH: License & Warranties",
+    "meta_description": "Pro Tech Plumbing & Drains, Dayton: Ohio license PL.50314, Dayton reg. 011193, sewer and drain excavation, hydro jetting, trenchless lining, Mon-Fri 8-5.",
+    "headline": "Pro Tech Plumbing & Drains: Dayton sewer, drain and excavation specialist with written warranties",
+    "base_location": "Dayton, OH",
+    "summary": [
+      "Pro Tech Plumbing & Drains is a residential and commercial plumbing company in Dayton that specializes in restoring, repairing and replacing sanitary sewers, interior drain lines and stormwater drainage. Its website lists hydro jetting, cast iron descaling, cable cleaning, video inspection and locating, trenchless pipe lining, point repair lining and excavation, plus general plumbing: water service and gas line repair or replacement, water heaters, sump pumps and pits, backwater valves, leak detection, water softening, grease traps, well pumps and bathroom remodeling. The site names founders Mark Allen, with 28+ years of experience including more than a decade at a large national plumbing company, and Mike Stage, in the plumbing business since 1985. It gives free on-site estimates and no quotes over the phone.",
+      "The Ohio OCILB roster we downloaded on December 8, 2026 lists plumbing contractor license PL.50314 for Pro Tech Plumbing and Drains LLC, held by Mark A Allen and active through September 22, 2027, which matches \"OH LIC #50314\" in the website footer. The City of Dayton registered plumbing contractor list (active as of June 4, 2026) carries Pro Tech Plumbing & Drains LLC at 641 Bowen St under registration 011193. We found no state HVAC license under the company name."
+    ],
+    "address": {
+      "street": "641 Bowen St",
+      "locality": "Dayton",
+      "region": "OH",
+      "postal_code": "45410",
+      "source": "https://www.daytonohio.gov/DocumentCenter/View/256/Registered-Plumbing-Contractors-PDF"
+    },
+    "phone": {
+      "number": "(937) 344-3989",
+      "source": "https://www.protechplumbingdrains.com/"
+    },
+    "website": "https://www.protechplumbingdrains.com/",
+    "facts": [
+      {
+        "label": "Hours",
+        "value": "Monday to Friday, 8:00 am to 5:00 pm; Saturday and Sunday by appointment only, per the website. It does not advertise 24/7 emergency service.",
+        "source": "https://www.protechplumbingdrains.com/contact"
+      },
+      {
+        "label": "Phone",
+        "value": "(937) 344-3989. The same number appears on the website, the OCILB roster and the City of Dayton list.",
+        "source": "https://www.protechplumbingdrains.com/"
+      },
+      {
+        "label": "Address note",
+        "value": "The website lists a mailing address, P.O. Box 325, Dayton 45409. The OCILB license record and the City of Dayton list use 641 Bowen St, Dayton 45410.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Warranties",
+        "value": "1-year warranty on plumbing repairs, 5-year warranty on excavation repairs and replacements, and 25-year warranty on trenchless pipe lining, per the website (\"no fine print\"). Ask for the terms in writing with your estimate.",
+        "source": "https://www.protechplumbingdrains.com/"
+      },
+      {
+        "label": "Estimates",
+        "value": "Free, no-obligation on-site estimates. The company does not quote over the phone, per the about page. No prices are posted.",
+        "source": "https://www.protechplumbingdrains.com/about"
+      },
+      {
+        "label": "Financing",
+        "value": "The website has a financing page, but when we checked it did not name a lender or terms. Ask when you book.",
+        "source": "https://www.protechplumbingdrains.com/financing"
+      },
+      {
+        "label": "Founders",
+        "value": "Mark Allen and Mike Stage, per the about page, which says both are plumbing contractors licensed by the State of Ohio. The OCILB roster shows Mark A Allen's license (PL.50314) under the company name; we did not find an active roster entry for Mike Stage.",
+        "source": "https://www.protechplumbingdrains.com/about"
+      },
+      {
+        "label": "BBB",
+        "value": "Pro Tech Plumbing & Drains LLC has a BBB business profile in Dayton, linked from its own website. We link it so you can check it yourself and do not repeat its rating here.",
+        "source": "https://www.bbb.org/us/oh/dayton/profile/plumber/pro-tech-plumbing-drains-llc-0322-1440106714"
+      }
+    ],
+    "licenses": [
+      {
+        "authority": "Ohio OCILB",
+        "credential": "Plumbing contractor license",
+        "number": "PL.50314",
+        "holder": "Mark A Allen, for Pro Tech Plumbing and Drains LLC (641 Bowen St, Dayton)",
+        "status": "Active (OCILB roster, Dec 8, 2026)",
+        "expires": "2027-09-22",
+        "note": "Current one-year term started September 23, 2026. Matches \"OH LIC #50314\" on the website, and the roster phone matches. No OCILB HVAC (HV) license was found under the company name.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "authority": "City of Dayton",
+        "credential": "Registered plumbing contractor",
+        "number": "011193",
+        "holder": "Pro Tech Plumbing & Drains LLC, 641 Bowen St, Dayton",
+        "status": "Active as of 6/4/2026 (latest city list)",
+        "source": "https://www.daytonohio.gov/DocumentCenter/View/256/Registered-Plumbing-Contractors-PDF"
+      }
+    ],
+    "services": [
+      "Sewer and drain restoration: hydro jetting, cast iron descaling and cable cleaning",
+      "Video inspection and line locating",
+      "Trenchless pipe lining and point repair lining",
+      "Excavation for drain and sewer repair, replacement and new installation",
+      "Backwater valves and sewage backup prevention",
+      "Leak detection",
+      "Water service line repair and replacement",
+      "Gas line repair and replacement",
+      "Water heater repair and replacement",
+      "Sump pump and pit installation",
+      "Water softening and conditioning",
+      "Grease trap replacement",
+      "Well pump replacement",
+      "Bathroom remodeling"
+    ],
+    "services_source": "https://www.protechplumbingdrains.com/services",
+    "areas_served": [
+      "Dayton"
+    ],
+    "areas_source": "https://www.protechplumbingdrains.com/",
+    "related_links": [
+      {
+        "href": "/dayton-oh/plumbing/",
+        "label": "Plumbers in Dayton, OH",
+        "why": "Pro Tech is City of Dayton registered and based on Bowen St in Dayton"
+      },
+      {
+        "href": "/dayton-oh/water-heater/",
+        "label": "Water heater service in Dayton, OH",
+        "why": "Pro Tech repairs and replaces water heaters alongside its drain work"
+      },
+      {
+        "href": "/oakwood-oh/drain-cleaning/",
+        "label": "Drain cleaning in Oakwood, OH",
+        "why": "Oakwood borders Pro Tech's south Dayton base; its site only says it serves Dayton, so ask about your address"
+      },
+      {
+        "href": "/kettering-oh/drain-cleaning/",
+        "label": "Drain cleaning in Kettering, OH",
+        "why": "Kettering is next to south Dayton; compare drain and sewer specialists there"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Licenses check out",
+        "body": "PL.50314 is an active Ohio plumbing contractor license for Pro Tech Plumbing and Drains LLC, held by Mark A Allen, and it matches the number on the website. The company is also on the City of Dayton registered plumbing list (011193), which matters for permits inside the city."
+      },
+      {
+        "title": "Underground work is the specialty",
+        "body": "Pro Tech's site centers on sewer laterals, cast iron drains, water lines and gas lines, with hydro jetting, descaling, camera inspection, trenchless lining and excavation. That suits older Dayton homes with clay or cast iron sewer lines, root intrusion or repeat backups. The 25-year trenchless lining and 5-year excavation warranties are stated on the site."
+      },
+      {
+        "title": "Best fit",
+        "body": "Dayton homeowners, landlords and general contractors with a slow or backing-up main line, a failing sewer lateral, a water service leak or a gas line repair, who want someone to look at the job in person before pricing it. Weekend work is by appointment only, and no 24/7 service is advertised."
+      },
+      {
+        "title": "What this page is not",
+        "body": "PlumberLists has not hired this company and does not publish star ratings or review counts. Quote requests from this page go to PlumberLists, not to Pro Tech Plumbing & Drains. To reach the company directly, call (937) 344-3989."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Pro Tech Plumbing & Drains licensed in Ohio?",
+        "answer": "Yes. The OCILB roster we downloaded on December 8, 2026 lists plumbing contractor license PL.50314 for Pro Tech Plumbing and Drains LLC, held by Mark A Allen and active through September 22, 2027. It matches \"OH LIC #50314\" on the website."
+      },
+      {
+        "question": "Is Pro Tech Plumbing & Drains registered with the City of Dayton?",
+        "answer": "Yes. The City of Dayton registered plumbing contractor list active as of June 4, 2026 includes Pro Tech Plumbing & Drains LLC, 641 Bowen St, Dayton, with registration 011193."
+      },
+      {
+        "question": "Where is Pro Tech Plumbing & Drains located?",
+        "answer": "The state license record and the City of Dayton list use 641 Bowen St, Dayton, Ohio 45410. The website lists a mailing address of P.O. Box 325, Dayton 45409."
+      },
+      {
+        "question": "What is Pro Tech Plumbing & Drains' phone number?",
+        "answer": "(937) 344-3989. The website, the OCILB roster and the City of Dayton list all show this number."
+      },
+      {
+        "question": "What are Pro Tech Plumbing & Drains' hours?",
+        "answer": "Monday to Friday, 8:00 am to 5:00 pm, with Saturday and Sunday by appointment only, per the website."
+      },
+      {
+        "question": "What warranty does Pro Tech Plumbing & Drains offer?",
+        "answer": "The website lists a 1-year warranty on plumbing repairs, a 5-year warranty on excavation repairs and replacements, and a 25-year warranty on trenchless pipe lining. Ask for the terms in writing."
+      },
+      {
+        "question": "Does Pro Tech Plumbing & Drains do trenchless sewer repair?",
+        "answer": "Yes. The website lists trenchless pipe lining and point repair lining, along with excavation when a line has to be dug up and replaced."
+      },
+      {
+        "question": "Does Pro Tech Plumbing & Drains give quotes over the phone?",
+        "answer": "No. The about page says the company does not quote over the phone and instead gives free, no-obligation estimates after an on-site visit."
+      },
+      {
+        "question": "Who owns Pro Tech Plumbing & Drains?",
+        "answer": "The website names founders Mark Allen, with 28+ years of experience, and Mike Stage, in the plumbing business since 1985. The state license under the company name is held by Mark A Allen."
+      },
+      {
+        "question": "What areas does Pro Tech Plumbing & Drains serve?",
+        "answer": "The website says it serves Dayton, Ohio, and does not publish a list of other towns. Call to ask whether your address is covered."
+      },
+      {
+        "question": "Does Pro Tech Plumbing & Drains do HVAC work?",
+        "answer": "We found no Ohio HVAC contractor license under the company name, and the website does not list heating or cooling service. It does work on gas lines and water heaters."
+      },
+      {
+        "question": "Is PlumberLists affiliated with Pro Tech Plumbing & Drains?",
+        "answer": "No. PlumberLists is an independent directory. This profile was compiled from public records and the company's own website, and the company did not write or pay for it."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Pro Tech Plumbing & Drains home page (drain specialties, warranties, license footer, hours)",
+        "url": "https://www.protechplumbingdrains.com/"
+      },
+      {
+        "label": "Pro Tech Plumbing & Drains: services",
+        "url": "https://www.protechplumbingdrains.com/services"
+      },
+      {
+        "label": "Pro Tech Plumbing & Drains: about (founders, on-site estimates, no phone quotes)",
+        "url": "https://www.protechplumbingdrains.com/about"
+      },
+      {
+        "label": "Pro Tech Plumbing & Drains: contact (estimates, hours)",
+        "url": "https://www.protechplumbingdrains.com/contact"
+      },
+      {
+        "label": "Pro Tech Plumbing & Drains: financing page (no lender named when checked)",
+        "url": "https://www.protechplumbingdrains.com/financing"
+      },
+      {
+        "label": "BBB business profile: Pro Tech Plumbing & Drains LLC (linked, rating not repeated)",
+        "url": "https://www.bbb.org/us/oh/dayton/profile/plumber/pro-tech-plumbing-drains-llc-0322-1440106714"
+      },
+      {
+        "label": "City of Dayton Registered Plumbing Contractors list (active as of 6/4/2026)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/256/Registered-Plumbing-Contractors-PDF"
+      },
+      {
+        "label": "Ohio OCILB license lookup (plumbing 50314)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Ohio OCILB HVAC and plumbing contractor roster download (generated Dec 8, 2026)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/GenerateRoster.aspx"
+      }
+    ],
+    "checked": "2026-12-08"
   }
 ]
