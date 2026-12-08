@@ -6808,6 +6808,794 @@
     "checked": "2026-12-01"
   },
   {
+    "slug": "b-e-plumbing-springboro-oh",
+    "name": "B&E Plumbing",
+    "legal_name": "B & E Plumbing, LLC",
+    "also_known_as": [
+      "B & E Plumbing",
+      "B and E Plumbing",
+      "B&E Plumbing LLC",
+      "B and E Plumbing Springboro"
+    ],
+    "listing_names": [],
+    "schema_type": "Plumber",
+    "title": "B&E Plumbing, Springboro OH: Licenses, Hours & Services",
+    "meta_description": "B&E Plumbing, Springboro: Ohio licenses PL.48304 and PL.51790, Dayton reg. 010419, master plumber led, Mon-Fri 8-5, drains, water heaters, gas lines.",
+    "headline": "B&E Plumbing: family-owned, master plumber led shop in Springboro serving Dayton and northern Cincinnati",
+    "base_location": "Springboro, OH",
+    "summary": [
+      "B&E Plumbing is a family-owned plumbing company at 465 Victory Dr in Springboro, in Warren County between Dayton and Cincinnati. Its website says the company was established in 2019 and is led by a Certified Master Plumber with more than 30 years of experience. It does residential and commercial work: fixtures, drains and sewer lines, re-piping and trenchless repairs, tank and tankless water heaters, boilers and radiators, gas lines, backflow testing, water treatment, sump pumps, directional boring and hydrovac excavation. The site says trucks arrive fully stocked, estimates are given on site with no pressure, and work carries a one-year parts and labor warranty.",
+      "The Ohio OCILB roster we downloaded on December 3, 2026 lists two active plumbing contractor licenses under the B & E Plumbing name: PL.48304, held by Benjamin J Hood (active through June 12, 2027), and PL.51790, held by Austin R Gautreaux (active through July 9, 2027). The City of Dayton registered plumbing contractor list (active as of June 4, 2026) carries B & E Plumbing at 465 Victory Dr under registration 010419. We found no state HVAC (HV) license under the company name."
+    ],
+    "address": {
+      "street": "465 Victory Dr",
+      "locality": "Springboro",
+      "region": "OH",
+      "postal_code": "45066",
+      "source": "https://www.bandeplumbingllc.com/"
+    },
+    "phone": {
+      "number": "(937) 608-3374",
+      "source": "https://www.bandeplumbingllc.com/"
+    },
+    "website": "https://www.bandeplumbingllc.com/",
+    "facts": [
+      {
+        "label": "Hours",
+        "value": "Monday to Friday, 8:00 am to 5:00 pm, per the website. The site says emergency calls are accommodated whenever possible; it does not advertise 24/7 service.",
+        "source": "https://www.bandeplumbingllc.com/"
+      },
+      {
+        "label": "Email",
+        "value": "info@bandeplumbingllc.com (website).",
+        "source": "https://www.bandeplumbingllc.com/"
+      },
+      {
+        "label": "Phone",
+        "value": "(937) 608-3374 for calls or texts. The same number appears on the website, the state license roster, the City of Dayton list and the company's BBB listing.",
+        "source": "https://www.bandeplumbingllc.com/"
+      },
+      {
+        "label": "Address note",
+        "value": "The website and the City of Dayton list use 465 Victory Dr, Springboro 45066. Both OCILB license records use 165 Sycamore Springs Dr, Springboro 45066.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Started",
+        "value": "Established in 2019, per the website. The 30+ years figure on the site describes the lead master plumber's experience, not the company's age.",
+        "source": "https://www.bandeplumbingllc.com/"
+      },
+      {
+        "label": "Payment",
+        "value": "Cash, Visa, Mastercard, American Express, Discover, invoice and personal check, per the website.",
+        "source": "https://www.bandeplumbingllc.com/"
+      },
+      {
+        "label": "Warranty",
+        "value": "One-year parts and labor warranty, per the website. Ask for the terms in writing with your estimate.",
+        "source": "https://www.bandeplumbingllc.com/"
+      },
+      {
+        "label": "Estimates",
+        "value": "Onsite estimates before work, per the website. The site does not post prices or a trip fee, so ask when you book.",
+        "source": "https://www.bandeplumbingllc.com/"
+      },
+      {
+        "label": "BBB",
+        "value": "B & E Plumbing, LLC has a BBB business profile in Springboro. We link it so you can check it yourself and do not repeat its rating here.",
+        "source": "https://www.bbb.org/us/oh/springboro/profile/plumber/b-e-plumbing-llc-0322-51516"
+      },
+      {
+        "label": "Not the same company as",
+        "value": "B&E Plumbing Inc of San Diego (bandeplumbing.com), B & E Plumbing Services of Lawton, Oklahoma, a B and E Plumbing in Mount Vernon, Illinois, or Beginning and End Plumbing. All of them show up in searches for \"B and E Plumbing.\"",
+        "source": "https://www.bandeplumbingllc.com/"
+      }
+    ],
+    "licenses": [
+      {
+        "authority": "Ohio OCILB",
+        "credential": "Plumbing contractor license",
+        "number": "PL.48304",
+        "holder": "Benjamin J Hood, for B & E Plumbing (165 Sycamore Springs Dr, Springboro)",
+        "status": "Active (OCILB roster, Dec 3, 2026)",
+        "expires": "2027-06-12",
+        "note": "Current one-year term started June 13, 2026. The roster phone (937) 608-3374 matches the company website.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "authority": "Ohio OCILB",
+        "credential": "Plumbing contractor license",
+        "number": "PL.51790",
+        "holder": "Austin R Gautreaux, for B & E Plumbing (165 Sycamore Springs Dr, Springboro)",
+        "status": "Active (OCILB roster, Dec 3, 2026)",
+        "expires": "2027-07-09",
+        "note": "A second contractor license under the same company name and phone. No OCILB HVAC (HV) license was found under the B & E Plumbing name.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "authority": "City of Dayton",
+        "credential": "Registered plumbing contractor",
+        "number": "010419",
+        "holder": "B & E Plumbing, 465 Victory Dr, Springboro",
+        "status": "Active as of 6/4/2026 (latest city list)",
+        "source": "https://www.daytonohio.gov/DocumentCenter/View/256/Registered-Plumbing-Contractors-PDF"
+      }
+    ],
+    "services": [
+      "Faucets, sinks, toilets, showers, dishwashers and garbage disposals",
+      "Drain cleaning and sewer lines",
+      "Pipe replacement, re-piping, burst pipes and trenchless repairs",
+      "Tank and tankless water heater installation and repair",
+      "Boilers, radiators and hydronic heating",
+      "Gas line installation and repair",
+      "Backflow testing",
+      "Water treatment and sump pumps",
+      "Directional boring and hydrovac excavation",
+      "Plumbing inspections",
+      "Commercial plumbing, commercial boilers and water heaters"
+    ],
+    "services_source": "https://www.bandeplumbingllc.com/",
+    "areas_served": [
+      "Springboro",
+      "Dayton",
+      "Centerville",
+      "Kettering",
+      "Beavercreek",
+      "Fairborn",
+      "Middletown",
+      "Lebanon",
+      "Mason",
+      "West Chester",
+      "Northern Cincinnati"
+    ],
+    "areas_source": "https://www.bandeplumbingllc.com/",
+    "related_links": [
+      {
+        "href": "/springboro-oh/plumbing/",
+        "label": "Plumbers in Springboro, OH",
+        "why": "B&E's Victory Dr shop and both state license addresses are in Springboro"
+      },
+      {
+        "href": "/centerville-oh/plumbing/",
+        "label": "Plumbers in Centerville, OH",
+        "why": "Centerville is on B&E's published service area list, just north of Springboro"
+      },
+      {
+        "href": "/kettering-oh/water-heater/",
+        "label": "Water heater service in Kettering, OH",
+        "why": "B&E installs tank and tankless water heaters and lists Kettering as a service area"
+      },
+      {
+        "href": "/dayton-oh/drain-cleaning/",
+        "label": "Drain cleaning in Dayton, OH",
+        "why": "B&E is City of Dayton registered and lists drains and sewer lines as core work"
+      },
+      {
+        "href": "/beavercreek-oh/plumbing/",
+        "label": "Plumbers in Beavercreek, OH",
+        "why": "Beavercreek is on B&E's service area list"
+      },
+      {
+        "href": "/fairborn-oh/plumbing/",
+        "label": "Plumbers in Fairborn, OH",
+        "why": "Fairborn is the farthest north town B&E names on its service area list"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Licenses check out",
+        "body": "Two active Ohio plumbing contractor licenses (PL.48304 and PL.51790) are filed under the B & E Plumbing name with the same phone the website uses, and the company is on the City of Dayton registered plumbing list. These are plumbing licenses; we found no state HVAC license, so boiler work is plumbing-side hydronic work, not furnace or AC service."
+      },
+      {
+        "title": "Young company, experienced lead",
+        "body": "The business itself dates to 2019, while the master plumber leading it has 30+ years in the trade, per the website. The site does not name that master plumber. The state roster lists Benjamin J Hood and Austin R Gautreaux as the license holders."
+      },
+      {
+        "title": "Best fit",
+        "body": "Springboro, Centerville, Kettering and south Dayton homes or small businesses that want a master plumber for repairs, water heaters, drains, gas lines or boiler and radiator systems, plus jobs that need digging, such as sewer lines, boring or hydrovac excavation. Weekday scheduling is the norm; after-hours help is offered when possible, not guaranteed."
+      },
+      {
+        "title": "What this page is not",
+        "body": "PlumberLists has not hired this company and does not publish star ratings or review counts. Quote requests from this page go to PlumberLists, not to B&E Plumbing. To reach the company directly, call (937) 608-3374."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is B&E Plumbing licensed in Ohio?",
+        "answer": "Yes. The OCILB roster we downloaded on December 3, 2026 lists two active plumbing contractor licenses for B & E Plumbing in Springboro: PL.48304 (Benjamin J Hood, through June 12, 2027) and PL.51790 (Austin R Gautreaux, through July 9, 2027)."
+      },
+      {
+        "question": "Is B&E Plumbing registered with the City of Dayton?",
+        "answer": "Yes. The City of Dayton registered plumbing contractor list active as of June 4, 2026 includes B & E Plumbing, 465 Victory Dr, Springboro, with registration 010419."
+      },
+      {
+        "question": "Where is B&E Plumbing located?",
+        "answer": "465 Victory Dr, Springboro, Ohio 45066, per the website and the City of Dayton list. The state license records use 165 Sycamore Springs Dr, Springboro."
+      },
+      {
+        "question": "What is B&E Plumbing's phone number?",
+        "answer": "(937) 608-3374, for calls or texts. The website, the OCILB roster, the City of Dayton list and BBB all show this number."
+      },
+      {
+        "question": "What are B&E Plumbing's hours?",
+        "answer": "Monday to Friday, 8:00 am to 5:00 pm, per the website. Emergency calls are accommodated whenever possible, but the company does not advertise round-the-clock service."
+      },
+      {
+        "question": "When did B&E Plumbing start?",
+        "answer": "In 2019, per the website. The site also says the company is led by a Certified Master Plumber with more than 30 years of experience."
+      },
+      {
+        "question": "What areas does B&E Plumbing serve?",
+        "answer": "Springboro, Dayton and northern Cincinnati. The website names Springboro, Dayton, Centerville, Kettering, Beavercreek, Fairborn, Middletown, Lebanon, Mason and West Chester."
+      },
+      {
+        "question": "What services does B&E Plumbing offer?",
+        "answer": "Fixture repair and installation, drain cleaning, sewer lines, re-piping and trenchless repairs, tank and tankless water heaters, boilers and radiators, gas lines, backflow testing, water treatment, sump pumps, directional boring, hydrovac excavation and inspections, for homes and businesses."
+      },
+      {
+        "question": "Does B&E Plumbing give free estimates?",
+        "answer": "The website says it gives onsite estimates with no pressure. It does not say whether there is a trip fee or post prices, so ask when you book."
+      },
+      {
+        "question": "Does B&E Plumbing offer a warranty?",
+        "answer": "The website mentions a one-year parts and labor warranty. Ask for the warranty terms in writing with your estimate."
+      },
+      {
+        "question": "What payment does B&E Plumbing accept?",
+        "answer": "Cash, Visa, Mastercard, American Express, Discover, invoice and personal check, per the website."
+      },
+      {
+        "question": "Is PlumberLists affiliated with B&E Plumbing?",
+        "answer": "No. PlumberLists is an independent directory. This profile was compiled from public records and the company's own website, and the company did not write or pay for it."
+      }
+    ],
+    "sources": [
+      {
+        "label": "B&E Plumbing website (address, phone, hours, services, service area, payments, 2019 start)",
+        "url": "https://www.bandeplumbingllc.com/"
+      },
+      {
+        "label": "BBB business profile: B & E Plumbing, LLC (linked, rating not repeated)",
+        "url": "https://www.bbb.org/us/oh/springboro/profile/plumber/b-e-plumbing-llc-0322-51516"
+      },
+      {
+        "label": "City of Dayton Registered Plumbing Contractors list (active as of 6/4/2026)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/256/Registered-Plumbing-Contractors-PDF"
+      },
+      {
+        "label": "Ohio OCILB license lookup (plumbing 48304 and 51790)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Ohio OCILB HVAC and plumbing contractor roster download (generated Dec 3, 2026)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/GenerateRoster.aspx"
+      }
+    ],
+    "checked": "2026-12-03"
+  },
+  {
+    "slug": "a-l-plumbing-tipp-city-oh",
+    "name": "A & L Plumbing",
+    "legal_name": "A & L Plumbing",
+    "also_known_as": [
+      "A and L Plumbing",
+      "A&L Plumbing",
+      "A & L Plumbing Tipp City",
+      "A&L Plumbing Dayton"
+    ],
+    "listing_names": [],
+    "schema_type": "Plumber",
+    "title": "A & L Plumbing, Tipp City OH: License, Hours & Services",
+    "meta_description": "A & L Plumbing, Tipp City: family plumber since 1969, Ohio license 12602, Dayton reg. 009852, Mon-Fri 8-5, drains, water heaters, backflow, gas lines.",
+    "headline": "A & L Plumbing: family-owned Tipp City plumber serving the Miami Valley since 1969",
+    "base_location": "Tipp City, OH",
+    "summary": [
+      "A & L Plumbing is a family-owned plumbing company at 7245 Studebaker Rd in Tipp City, in southern Miami County just north of Huber Heights. Its website says it has served the Miami Valley since 1969 and covers Tipp City, Huber Heights, Troy, Springfield, Clayton and Dayton, plus all of Miami, Clark, Montgomery and Greene counties. Services include pipe repairs, drain cleaning, backflow prevention and repair, gas lines, water heater installation and maintenance, water purity filtering systems, fixture installs and emergency plumbing, for homes and businesses. The site advertises same-day service when available and posts two standing coupons.",
+      "The Ohio OCILB roster we downloaded on December 3, 2026 lists plumbing contractor license PL.12602 for A & L Plumbing at 7245 Studebaker Rd, Tipp City, held by Richard Longshore and active through March 31, 2028, which matches the \"State of OH Lic# 12602\" on the company's contact page. The same holder also has an active HVAC contractor license under the same number, HV.12602, though the website markets plumbing only. The City of Dayton registered plumbing contractor list (active as of June 4, 2026) carries A & L Plumbing under registration 009852."
+    ],
+    "address": {
+      "street": "7245 Studebaker Rd",
+      "locality": "Tipp City",
+      "region": "OH",
+      "postal_code": "45371",
+      "source": "https://aandlplumbingdayton.com/contact-us/"
+    },
+    "phone": {
+      "number": "(937) 236-5455",
+      "source": "https://aandlplumbingdayton.com/contact-us/"
+    },
+    "website": "https://aandlplumbingdayton.com/",
+    "facts": [
+      {
+        "label": "Hours",
+        "value": "Monday to Friday, 8:00 am to 5:00 pm; closed Sunday, per the website. Saturday is not listed. The about page mentions emergency plumbing response, so ask about after-hours availability and rates when you call.",
+        "source": "https://aandlplumbingdayton.com/contact-us/"
+      },
+      {
+        "label": "Phone note",
+        "value": "(937) 236-5455 is on every page of the website and on the City of Dayton list. Search results for the company's Facebook page show (937) 845-9549; we did not confirm that number on the website.",
+        "source": "https://aandlplumbingdayton.com/contact-us/"
+      },
+      {
+        "label": "Address note",
+        "value": "The website and the state license roster use 7245 Studebaker Rd, Tipp City 45371. The City of Dayton list uses a mailing address, PO Box 24818, Dayton 45424.",
+        "source": "https://www.daytonohio.gov/DocumentCenter/View/256/Registered-Plumbing-Contractors-PDF"
+      },
+      {
+        "label": "Started",
+        "value": "1969, per the website (\"Since 1969\" and \"over 50 years\").",
+        "source": "https://aandlplumbingdayton.com/"
+      },
+      {
+        "label": "Backflow certification (company-stated)",
+        "value": "The contact page lists \"State of Ohio Backflow Certification # 1023.\" We did not find a public registry entry to confirm it, so ask for the certificate if your water purveyor needs a test report.",
+        "source": "https://aandlplumbingdayton.com/contact-us/"
+      },
+      {
+        "label": "HVAC license",
+        "value": "OCILB also lists HVAC contractor license HV.12602 (Richard Longshore, active through March 31, 2028). The website does not advertise furnace or AC service, so ask before booking heating or cooling work.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Coupons",
+        "value": "$15 off any plumbing service estimated over $150, and $30 off a water heater purchased through A & L. Mention the coupon when you request service.",
+        "source": "https://aandlplumbingdayton.com/"
+      },
+      {
+        "label": "Brands",
+        "value": "State, A.O. Smith, Bradford White and Rheem water heaters; Mansfield, American Standard, Delta and Moen fixtures, per the website.",
+        "source": "https://aandlplumbingdayton.com/about/"
+      },
+      {
+        "label": "BBB",
+        "value": "A & L Plumbing has a BBB business profile in Tipp City. We link it so you can check it yourself and do not repeat its rating here.",
+        "source": "https://www.bbb.org/us/oh/tipp-city/profile/plumber/a-l-plumbing-0322-35"
+      },
+      {
+        "label": "Not the same company as",
+        "value": "A and L Plumbing & Piping (aandlplumbingandpiping.com) or A & L Plumbing of Cookeville, Tennessee (aandlplumbing.net). Both turn up in searches for \"A and L Plumbing.\"",
+        "source": "https://aandlplumbingdayton.com/"
+      }
+    ],
+    "licenses": [
+      {
+        "authority": "Ohio OCILB",
+        "credential": "Plumbing contractor license",
+        "number": "PL.12602",
+        "holder": "Richard Longshore, for A & L Plumbing (7245 Studebaker Rd, Tipp City)",
+        "status": "Active (OCILB roster, Dec 3, 2026)",
+        "expires": "2028-03-31",
+        "note": "Matches \"State of OH Lic# 12602\" on the company's contact page. Current term started April 1, 2025.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "authority": "Ohio OCILB",
+        "credential": "HVAC contractor license",
+        "number": "HV.12602",
+        "holder": "Richard Longshore, for A & L Plumbing (7245 Studebaker Rd, Tipp City)",
+        "status": "Active (OCILB roster, Dec 3, 2026)",
+        "expires": "2028-03-31",
+        "note": "The website markets plumbing services only; ask before booking heating or cooling work.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "authority": "City of Dayton",
+        "credential": "Registered plumbing contractor",
+        "number": "009852",
+        "holder": "A & L Plumbing, PO Box 24818, Dayton",
+        "status": "Active as of 6/4/2026 (latest city list)",
+        "source": "https://www.daytonohio.gov/DocumentCenter/View/256/Registered-Plumbing-Contractors-PDF"
+      }
+    ],
+    "services": [
+      "General plumbing repair and installation",
+      "Pipe repairs and leak repair",
+      "Drain cleaning and drain repairs",
+      "Backflow prevention and repair",
+      "Gas line repair and maintenance",
+      "Water heater installation and maintenance",
+      "Water purity filtering systems",
+      "Toilet, faucet and fixture work",
+      "Emergency plumbing",
+      "Commercial plumbing"
+    ],
+    "services_source": "https://aandlplumbingdayton.com/about/",
+    "areas_served": [
+      "Tipp City",
+      "Huber Heights",
+      "Troy",
+      "Springfield",
+      "Clayton",
+      "Dayton",
+      "Miami County",
+      "Clark County",
+      "Montgomery County",
+      "Greene County"
+    ],
+    "areas_source": "https://aandlplumbingdayton.com/about/",
+    "related_links": [
+      {
+        "href": "/tipp-city-oh/plumbing/",
+        "label": "Plumbers in Tipp City, OH",
+        "why": "A & L's Studebaker Rd shop and state license address are in Tipp City"
+      },
+      {
+        "href": "/tipp-city-oh/water-heater/",
+        "label": "Water heater service in Tipp City, OH",
+        "why": "water heater installs and maintenance are a main A & L service, with a standing $30 coupon"
+      },
+      {
+        "href": "/huber-heights-oh/plumbing/",
+        "label": "Plumbers in Huber Heights, OH",
+        "why": "Huber Heights is the next city south and is named on A & L's service list"
+      },
+      {
+        "href": "/troy-oh/plumbing/",
+        "label": "Plumbers in Troy, OH",
+        "why": "Troy, the Miami County seat, is on A & L's service list"
+      },
+      {
+        "href": "/springfield-oh/plumbing/",
+        "label": "Plumbers in Springfield, OH",
+        "why": "A & L names Springfield and all of Clark County as service area"
+      },
+      {
+        "href": "/clayton-oh/plumbing/",
+        "label": "Plumbers in Clayton, OH",
+        "why": "the about page says A & L's service runs from Springfield to Clayton"
+      }
+    ],
+    "notes": [
+      {
+        "title": "License checks out",
+        "body": "PL.12602 is an active Ohio plumbing contractor license for A & L Plumbing at its Tipp City address, and it matches the number on the company's contact page. The company is also on the City of Dayton registered plumbing list. The holder has an HVAC license under the same number, but the website only markets plumbing."
+      },
+      {
+        "title": "Long local track record",
+        "body": "A & L says it has been in business since 1969, which makes it one of the older family plumbing shops in Miami County. The website does not name the owners or the license holder; the state roster lists Richard Longshore."
+      },
+      {
+        "title": "Best fit",
+        "body": "Tipp City, Huber Heights, Troy and north Dayton homes that want an established local plumber for leaks, drains, water heaters, gas lines, backflow testing or water filtration. Ask about same-day availability, which the site advertises when the schedule allows."
+      },
+      {
+        "title": "What this page is not",
+        "body": "PlumberLists has not hired this company and does not publish star ratings or review counts. Quote requests from this page go to PlumberLists, not to A & L Plumbing. To reach the company directly, call (937) 236-5455."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is A & L Plumbing licensed in Ohio?",
+        "answer": "Yes. The OCILB roster we downloaded on December 3, 2026 lists plumbing contractor license PL.12602 for A & L Plumbing, 7245 Studebaker Rd, Tipp City, held by Richard Longshore and active through March 31, 2028. The company's contact page shows the same number."
+      },
+      {
+        "question": "Is A & L Plumbing registered with the City of Dayton?",
+        "answer": "Yes. The City of Dayton registered plumbing contractor list active as of June 4, 2026 includes A & L Plumbing with registration 009852."
+      },
+      {
+        "question": "Does A & L Plumbing do heating and air conditioning?",
+        "answer": "The license holder also has an active Ohio HVAC contractor license, HV.12602, but the A & L website only advertises plumbing services. Ask before booking furnace or AC work."
+      },
+      {
+        "question": "Where is A & L Plumbing located?",
+        "answer": "7245 Studebaker Rd, Tipp City, Ohio 45371, per the website and the state license roster. The City of Dayton list uses PO Box 24818, Dayton 45424 as a mailing address."
+      },
+      {
+        "question": "What is A & L Plumbing's phone number?",
+        "answer": "(937) 236-5455, on the website and the City of Dayton list. Search results for its Facebook page show (937) 845-9549, which we did not confirm on the website."
+      },
+      {
+        "question": "What are A & L Plumbing's hours?",
+        "answer": "Monday to Friday, 8:00 am to 5:00 pm, and closed Sunday, per the website. Saturday hours are not listed."
+      },
+      {
+        "question": "How long has A & L Plumbing been in business?",
+        "answer": "Since 1969, according to its website, which describes it as family-owned and locally operated."
+      },
+      {
+        "question": "What areas does A & L Plumbing serve?",
+        "answer": "The Miami Valley, including Tipp City, Huber Heights, Troy, Springfield, Clayton and Dayton, and all of Miami, Clark, Montgomery and Greene counties, per its about page."
+      },
+      {
+        "question": "What services does A & L Plumbing offer?",
+        "answer": "Pipe repairs, drain cleaning, backflow prevention and repair, gas lines, water heater installation and maintenance, water purity filtering systems, fixture work and emergency plumbing, for homes and businesses."
+      },
+      {
+        "question": "Does A & L Plumbing test backflow preventers?",
+        "answer": "Yes, backflow prevention and repair is one of its listed services, and the contact page cites State of Ohio Backflow Certification # 1023. We could not confirm that certificate in a public registry."
+      },
+      {
+        "question": "Does A & L Plumbing have coupons?",
+        "answer": "The website lists $15 off any plumbing service estimated over $150 and $30 off a water heater bought through A & L. Mention the coupon when you request service."
+      },
+      {
+        "question": "Is PlumberLists affiliated with A & L Plumbing?",
+        "answer": "No. PlumberLists is an independent directory. This profile was compiled from public records and the company's own website, and the company did not write or pay for it."
+      }
+    ],
+    "sources": [
+      {
+        "label": "A & L Plumbing home page (since 1969, services, coupons, hours)",
+        "url": "https://aandlplumbingdayton.com/"
+      },
+      {
+        "label": "A & L Plumbing: about (service area, counties, brands)",
+        "url": "https://aandlplumbingdayton.com/about/"
+      },
+      {
+        "label": "A & L Plumbing: contact (address, phone, hours, license 12602, backflow certification)",
+        "url": "https://aandlplumbingdayton.com/contact-us/"
+      },
+      {
+        "label": "BBB business profile: A & L Plumbing, Tipp City (linked, rating not repeated)",
+        "url": "https://www.bbb.org/us/oh/tipp-city/profile/plumber/a-l-plumbing-0322-35"
+      },
+      {
+        "label": "City of Dayton Registered Plumbing Contractors list (active as of 6/4/2026)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/256/Registered-Plumbing-Contractors-PDF"
+      },
+      {
+        "label": "Ohio OCILB license lookup (plumbing and HVAC 12602)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Ohio OCILB HVAC and plumbing contractor roster download (generated Dec 3, 2026)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/GenerateRoster.aspx"
+      }
+    ],
+    "checked": "2026-12-03"
+  },
+  {
+    "slug": "lemco-plumbing-miamisburg-oh",
+    "name": "Lemco Plumbing",
+    "legal_name": "Lemco Plumbing Inc.",
+    "also_known_as": [
+      "Lemco Plumbing Inc",
+      "Lemco Plumbing Co",
+      "Lemco Plumbing Miamisburg"
+    ],
+    "listing_names": [],
+    "schema_type": "Plumber",
+    "title": "Lemco Plumbing, Miamisburg OH: License, Phone & Services",
+    "meta_description": "Lemco Plumbing, Miamisburg: family plumber est. 1978, Ohio license PL.24935, Dayton reg. 009926, water heaters, waterlines, backflow, free estimates.",
+    "headline": "Lemco Plumbing: third-generation family plumber in Miamisburg for homes and commercial buildings",
+    "base_location": "Miamisburg, OH",
+    "summary": [
+      "Lemco Plumbing is a family-owned, third-generation plumbing company at 583 S Riverview Ave in Miamisburg, south of Dayton along the Great Miami River. Its website says it was established in 1978, is licensed, bonded and insured, and serves the Greater Dayton and Miami Valley areas. Residential work includes leak detection and repair, water softeners, appliance hookups, kitchen and bath installs, gas, electric and tankless water heaters, and gas lines. Commercial work covers waterline installation and replacement, breakroom and restroom plumbing, water fountains and backflow preventers for restaurants, offices and industrial buildings. The site offers free estimates.",
+      "The Ohio OCILB roster we downloaded on December 3, 2026 lists plumbing contractor license PL.24935 for Lemco Plumbing Inc., held by Jon P Lemanski and active through March 31, 2028, which matches the \"License number: 24935\" on the company's contact page. The City of Dayton registered plumbing contractor list (active as of June 4, 2026) carries Lemco Plumbing at 583 S Riverview Ave under registration 009926. We found no state HVAC (HV) license under the company name."
+    ],
+    "address": {
+      "street": "583 S Riverview Ave",
+      "locality": "Miamisburg",
+      "region": "OH",
+      "postal_code": "45342",
+      "source": "https://www.lemcoplumbing.com/contact-us/4737242"
+    },
+    "phone": {
+      "number": "(937) 866-0070",
+      "source": "https://www.lemcoplumbing.com/contact-us/4737242"
+    },
+    "website": "https://www.lemcoplumbing.com/",
+    "facts": [
+      {
+        "label": "Hours",
+        "value": "The website does not publish hours. Call to confirm when the office is open.",
+        "source": "https://www.lemcoplumbing.com/contact-us/4737242"
+      },
+      {
+        "label": "Other numbers",
+        "value": "The contact page lists (937) 859-7114 as an alternative phone and also as the fax number.",
+        "source": "https://www.lemcoplumbing.com/contact-us/4737242"
+      },
+      {
+        "label": "Address note",
+        "value": "The website and the City of Dayton list use 583 S Riverview Ave, Miamisburg 45342. The state license roster uses 4785 Crains Run Rd, Miamisburg 45342.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Started",
+        "value": "The home and commercial pages say Lemco was established in 1978 and is a third-generation business. The residential page says the family business has been operating for 38 years, which would point to the late 1980s. We show both; the 1978 date appears twice on the site.",
+        "source": "https://www.lemcoplumbing.com/commercial-plumbing/4737239"
+      },
+      {
+        "label": "Estimates",
+        "value": "Free estimates, per the website. No prices are posted.",
+        "source": "https://www.lemcoplumbing.com/"
+      },
+      {
+        "label": "Licensed, bonded, insured",
+        "value": "The website says Lemco is licensed, bonded and insured. The license is confirmed on the state roster; we did not see bond or insurance certificates, so ask for them on commercial jobs.",
+        "source": "https://www.lemcoplumbing.com/contact-us/4737242"
+      },
+      {
+        "label": "Backflow",
+        "value": "Backflow preventer installation, repair and recertification for homes and businesses, per the residential and commercial pages.",
+        "source": "https://www.lemcoplumbing.com/residential-plumbing/4737238"
+      },
+      {
+        "label": "BBB",
+        "value": "Lemco Plumbing, Inc. has a BBB business profile in Miamisburg. We link it so you can check it yourself and do not repeat its rating here.",
+        "source": "https://www.bbb.org/us/oh/miamisburg/profile/plumber/lemco-plumbing-inc-0322-6000329"
+      },
+      {
+        "label": "Not the same company as",
+        "value": "Lemke Plumbing LLC of Loveland, Ohio, which can show up in searches for Lemco.",
+        "source": "https://www.lemcoplumbing.com/"
+      }
+    ],
+    "licenses": [
+      {
+        "authority": "Ohio OCILB",
+        "credential": "Plumbing contractor license",
+        "number": "PL.24935",
+        "holder": "Jon P Lemanski, for Lemco Plumbing Inc. (4785 Crains Run Rd, Miamisburg)",
+        "status": "Active (OCILB roster, Dec 3, 2026)",
+        "expires": "2028-03-31",
+        "note": "Matches \"License number: 24935\" on the company's contact page. Roster phone (937) 866-0070 matches the website. Current term started April 1, 2025. No OCILB HVAC (HV) license was found under the Lemco name.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "authority": "City of Dayton",
+        "credential": "Registered plumbing contractor",
+        "number": "009926",
+        "holder": "Lemco Plumbing, 583 S Riverview Ave, Miamisburg",
+        "status": "Active as of 6/4/2026 (latest city list)",
+        "source": "https://www.daytonohio.gov/DocumentCenter/View/256/Registered-Plumbing-Contractors-PDF"
+      }
+    ],
+    "services": [
+      "Leak detection and leak repair",
+      "Gas, electric and tankless water heater installation",
+      "Gas line installation",
+      "Water softener installation",
+      "Waterline installation and replacement",
+      "Appliance hookup and installation",
+      "Kitchen and bathroom plumbing installation and bathroom remodeling",
+      "Backflow preventer installation, repair and recertification",
+      "Commercial breakroom and restroom plumbing and water fountains",
+      "Restaurant, office and industrial building plumbing"
+    ],
+    "services_source": "https://www.lemcoplumbing.com/residential-plumbing/4737238",
+    "areas_served": [
+      "Miamisburg",
+      "Dayton",
+      "Greater Dayton area",
+      "Miami Valley"
+    ],
+    "areas_source": "https://www.lemcoplumbing.com/",
+    "related_links": [
+      {
+        "href": "/miamisburg-oh/plumbing/",
+        "label": "Plumbers in Miamisburg, OH",
+        "why": "Lemco's Riverview Ave shop and its state license address are both in Miamisburg"
+      },
+      {
+        "href": "/miamisburg-oh/water-heater/",
+        "label": "Water heater service in Miamisburg, OH",
+        "why": "Lemco installs gas, electric and tankless water heaters"
+      },
+      {
+        "href": "/west-carrollton-oh/plumbing/",
+        "label": "Plumbers in West Carrollton, OH",
+        "why": "West Carrollton borders Miamisburg on the north along the river"
+      },
+      {
+        "href": "/germantown-oh/plumbing/",
+        "label": "Plumbers in Germantown, OH",
+        "why": "Germantown is a short drive west of Lemco's Miamisburg base"
+      },
+      {
+        "href": "/springboro-oh/plumbing/",
+        "label": "Plumbers in Springboro, OH",
+        "why": "Springboro sits just south of Miamisburg in the Greater Dayton area Lemco serves"
+      },
+      {
+        "href": "/dayton-oh/plumbing/",
+        "label": "Plumbers in Dayton, OH",
+        "why": "Lemco is on the City of Dayton registered plumbing list and serves Dayton"
+      }
+    ],
+    "notes": [
+      {
+        "title": "License checks out",
+        "body": "PL.24935 is an active Ohio plumbing contractor license for Lemco Plumbing Inc., held by Jon P Lemanski, and it matches the number on the company's contact page. The company is also on the City of Dayton registered plumbing list. We found no state HVAC license."
+      },
+      {
+        "title": "Small site, long history",
+        "body": "Lemco's website is four pages and has no hours, prices or town list. Most details here come from the state roster, the City of Dayton list and the site's service pages. Ask on the phone about scheduling and whether they cover your town."
+      },
+      {
+        "title": "Best fit",
+        "body": "Miamisburg, West Carrollton, Germantown and south Dayton homes that want a long-running family plumber for water heaters, leaks, softeners, gas lines or waterlines, and small commercial buildings that need restroom, breakroom, fountain or backflow work."
+      },
+      {
+        "title": "What this page is not",
+        "body": "PlumberLists has not hired this company and does not publish star ratings or review counts. Quote requests from this page go to PlumberLists, not to Lemco Plumbing. To reach the company directly, call (937) 866-0070."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Lemco Plumbing licensed in Ohio?",
+        "answer": "Yes. The OCILB roster we downloaded on December 3, 2026 lists plumbing contractor license PL.24935 for Lemco Plumbing Inc., held by Jon P Lemanski and active through March 31, 2028. The company's contact page shows the same number."
+      },
+      {
+        "question": "Is Lemco Plumbing registered with the City of Dayton?",
+        "answer": "Yes. The City of Dayton registered plumbing contractor list active as of June 4, 2026 includes Lemco Plumbing, 583 S Riverview Ave, Miamisburg, with registration 009926."
+      },
+      {
+        "question": "Where is Lemco Plumbing located?",
+        "answer": "583 S Riverview Ave, Miamisburg, Ohio 45342, per the website and the City of Dayton list. The state license roster uses 4785 Crains Run Rd, Miamisburg."
+      },
+      {
+        "question": "What is Lemco Plumbing's phone number?",
+        "answer": "(937) 866-0070, on the website, the state roster and the City of Dayton list. The contact page also lists (937) 859-7114 as an alternative phone and fax."
+      },
+      {
+        "question": "What are Lemco Plumbing's hours?",
+        "answer": "The website does not post hours. Call (937) 866-0070 to check availability."
+      },
+      {
+        "question": "How long has Lemco Plumbing been in business?",
+        "answer": "The website says it was established in 1978 and is a third-generation family business. One page says 38 years in business instead, so the exact start year is not consistent on the site."
+      },
+      {
+        "question": "What areas does Lemco Plumbing serve?",
+        "answer": "The Greater Dayton and Miami Valley areas, per the website, from its base in Miamisburg. It does not publish a town list."
+      },
+      {
+        "question": "What services does Lemco Plumbing offer?",
+        "answer": "Leak detection and repair, water heaters (gas, electric and tankless), gas lines, water softeners, waterline installation and replacement, appliance hookups, kitchen and bath installs, bathroom remodeling and backflow preventers, plus commercial restroom, breakroom and water fountain plumbing."
+      },
+      {
+        "question": "Does Lemco Plumbing do commercial work?",
+        "answer": "Yes. The commercial page lists restaurants, office buildings and industrial buildings, with waterline, breakroom, bathroom, water fountain and backflow preventer work."
+      },
+      {
+        "question": "Does Lemco Plumbing give free estimates?",
+        "answer": "Yes, the website offers a free estimate on its services. No prices are posted."
+      },
+      {
+        "question": "Is PlumberLists affiliated with Lemco Plumbing?",
+        "answer": "No. PlumberLists is an independent directory. This profile was compiled from public records and the company's own website, and the company did not write or pay for it."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Lemco Plumbing home page (established 1978, services, service area)",
+        "url": "https://www.lemcoplumbing.com/"
+      },
+      {
+        "label": "Lemco Plumbing: residential plumbing (services, 38 years)",
+        "url": "https://www.lemcoplumbing.com/residential-plumbing/4737238"
+      },
+      {
+        "label": "Lemco Plumbing: commercial plumbing (services, third generation, 1978)",
+        "url": "https://www.lemcoplumbing.com/commercial-plumbing/4737239"
+      },
+      {
+        "label": "Lemco Plumbing: contact (address, phones, license 24935)",
+        "url": "https://www.lemcoplumbing.com/contact-us/4737242"
+      },
+      {
+        "label": "BBB business profile: Lemco Plumbing, Inc. (linked, rating not repeated)",
+        "url": "https://www.bbb.org/us/oh/miamisburg/profile/plumber/lemco-plumbing-inc-0322-6000329"
+      },
+      {
+        "label": "City of Dayton Registered Plumbing Contractors list (active as of 6/4/2026)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/256/Registered-Plumbing-Contractors-PDF"
+      },
+      {
+        "label": "Ohio OCILB license lookup (plumbing 24935)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Ohio OCILB HVAC and plumbing contractor roster download (generated Dec 3, 2026)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/GenerateRoster.aspx"
+      }
+    ],
+    "checked": "2026-12-03"
+  },
+  {
     "slug": "r-r-service-plumbing-beavercreek-oh",
     "name": "R & R Service Plumbing",
     "legal_name": "R & R Service Plumbing Inc",
