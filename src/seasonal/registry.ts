@@ -53,4 +53,13 @@ export const seasonalRegistry: Record<string, string> = {
   "brookville-oh:emergency-plumbing": "frozen-pipes-2026-11",
   "germantown-oh:emergency-plumbing": "frozen-pipes-2026-11",
   "columbus-oh:emergency-plumbing": "frozen-pipes-2026-11",
+  "miamisburg-oh:plumbing": "emergency-24-7-2026-12",
+  "englewood-oh:plumbing": "emergency-24-7-2026-12",
+  "tipp-city-oh:plumbing": "emergency-24-7-2026-12",
+  "troy-oh:plumbing": "emergency-24-7-2026-12",
+  "huber-heights-oh:plumbing": "emergency-24-7-2026-12",
+  "vandalia-oh:plumbing": "emergency-24-7-2026-12",
+  "xenia-oh:plumbing": "plumbing-lift-2026-12",
+  "kettering-oh:plumbing": "plumbing-lift-2026-12",
+  "centerville-oh:plumbing": "plumbing-lift-2026-12",
 };
