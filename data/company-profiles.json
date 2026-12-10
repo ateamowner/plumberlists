@@ -8102,5 +8102,546 @@
       }
     ],
     "checked": "2026-12-08"
+  },
+  {
+    "slug": "mclean-plumbing-spring-valley-oh",
+    "name": "McLean Plumbing",
+    "legal_name": "McLean Plumbing LLC",
+    "also_known_as": [
+      "McLean Plumbing LLC",
+      "Mclean Plumbing",
+      "McLean Plumbing Xenia",
+      "McLean Plumbing Kettering",
+      "McLean Plumbing Dayton"
+    ],
+    "listing_names": [],
+    "schema_type": "Plumber",
+    "title": "McLean Plumbing, Spring Valley OH: Licenses & Areas",
+    "meta_description": "McLean Plumbing: Ohio licenses PL.27179 and HV.27179, Dayton registration 1726, water heaters, water lines, drains and backflow across 20 Miami Valley towns.",
+    "headline": "McLean Plumbing: Greene County plumbing contractor serving 20 Dayton-area towns",
+    "base_location": "Spring Valley, OH",
+    "summary": [
+      "McLean Plumbing is a residential and commercial plumbing company whose website lists an office at 114 W Main Street in Spring Valley, in southern Greene County, and a service area of 20 towns from Huber Heights and Dayton down to Lebanon, Springboro, Wilmington and Washington Court House. The site says the company has more than two decades of local service. Its pages list water heater installs and repairs (gas, electric and tankless), water softeners, new and replacement water lines, clogged drains with camera inspection, fixture and toilet repair, kitchen and bath plumbing, sump pumps and gas piping. Its commercial page adds leak detection, sewer line inspection and repair, and backflow prevention testing and installation.",
+      "The Ohio OCILB roster we downloaded on December 10, 2026 lists two active licenses for McLean Plumbing LLC, both held by Gregory J McLean and active through June 30, 2027: plumbing contractor license PL.27179 and HVAC contractor license HV.27179. The City of Dayton registered plumbing contractor list (active as of June 4, 2026) includes McLean Plumbing, LLC with registration 1726. The company's records do not agree on an address: the website uses two different ones, the state roster uses a third in Kettering, and the Dayton list uses a Xenia PO box. We show all of them below."
+    ],
+    "address": {
+      "street": "114 W Main Street",
+      "locality": "Spring Valley",
+      "region": "OH",
+      "postal_code": "45370",
+      "source": "https://mclean-plumbing.com/residential-plumbing-kettering-oh"
+    },
+    "phone": {
+      "number": "(937) 604-0206",
+      "source": "https://mclean-plumbing.com/"
+    },
+    "website": "https://mclean-plumbing.com/",
+    "facts": [
+      {
+        "label": "Hours",
+        "value": "The website does not publish office hours or advertise 24/7 service. Its residential page mentions fast response for urgent issues. Call to confirm availability.",
+        "source": "https://mclean-plumbing.com/residential-plumbing-kettering-oh"
+      },
+      {
+        "label": "Email",
+        "value": "abolka@mcleanplumbingllc.com (website footer).",
+        "source": "https://mclean-plumbing.com/"
+      },
+      {
+        "label": "Phone",
+        "value": "(937) 604-0206 is the same on the website, the OCILB license records and the City of Dayton list (where it is marked mobile).",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Address note",
+        "value": "The home and contact pages use 114 W Main Street, Spring Valley, with ZIP 45385. The residential page uses the same street with ZIP 45370. The water line and pipe repair pages use 154 Richland Rd, Xenia 45385. Both OCILB licenses use 717 Hadley Ave, Kettering 45419. The City of Dayton list uses PO Box 116, Xenia 45385. Ask which office will handle your job.",
+        "source": "https://mclean-plumbing.com/contact-mclean"
+      },
+      {
+        "label": "Started",
+        "value": "The website says the company has more than two decades of local service. It does not give a founding year.",
+        "source": "https://mclean-plumbing.com/"
+      },
+      {
+        "label": "Pricing",
+        "value": "No prices are posted. The commercial page says every job gets a careful estimate, upfront pricing and a clear timeline, and the water line and pipe repair pages advertise free quotes.",
+        "source": "https://mclean-plumbing.com/commercial-plumbing-contractor-beavercreek-oh"
+      },
+      {
+        "label": "HVAC license",
+        "value": "McLean holds an active Ohio HVAC contractor license (HV.27179), but its website lists only plumbing services. Ask before booking heating or cooling work.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "BBB",
+        "value": "McLean Plumbing has a BBB business profile in Xenia. We link it so you can check it yourself and do not repeat its rating here.",
+        "source": "https://www.bbb.org/us/oh/xenia/profile/plumber/mclean-plumbing-0322-5505"
+      }
+    ],
+    "licenses": [
+      {
+        "authority": "Ohio OCILB",
+        "credential": "Plumbing contractor license",
+        "number": "PL.27179",
+        "holder": "Gregory J McLean, for McLean Plumbing LLC (717 Hadley Ave, Kettering)",
+        "status": "Active (OCILB roster, Dec 10, 2026)",
+        "expires": "2027-06-30",
+        "note": "Current term started July 1, 2026. The website does not print a license number.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "authority": "Ohio OCILB",
+        "credential": "HVAC contractor license",
+        "number": "HV.27179",
+        "holder": "Gregory J McLean, for McLean Plumbing LLC (717 Hadley Ave, Kettering)",
+        "status": "Active (OCILB roster, Dec 10, 2026)",
+        "expires": "2027-06-30",
+        "note": "Same holder and number as the plumbing license. The website does not list HVAC services.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "authority": "City of Dayton",
+        "credential": "Registered plumbing contractor",
+        "number": "1726",
+        "holder": "McLean Plumbing, LLC (PO Box 116, Xenia)",
+        "status": "Active as of 6/4/2026 (latest city list)",
+        "source": "https://www.daytonohio.gov/DocumentCenter/View/256/Registered-Plumbing-Contractors-PDF"
+      }
+    ],
+    "services": [
+      "Water heater installation and repair: gas, electric and tankless",
+      "Water softener replacement and repair",
+      "New water lines, water line repair and water pressure problems",
+      "Clogged drain clearing with camera inspection",
+      "Fixture, faucet, toilet, sink and bathtub repair and replacement",
+      "Kitchen and bathroom plumbing",
+      "Sump pumps and gas piping",
+      "Commercial plumbing: pipe replacement, leak detection, sewer line inspection and repair",
+      "Backflow prevention testing and installation"
+    ],
+    "services_source": "https://mclean-plumbing.com/",
+    "areas_served": [
+      "Spring Valley",
+      "Dayton",
+      "Fairborn",
+      "Bellbrook",
+      "Kettering",
+      "Miamisburg",
+      "Beavercreek",
+      "Centerville",
+      "Xenia",
+      "Huber Heights",
+      "Cedarville",
+      "Wilmington",
+      "Waynesville",
+      "Sugarcreek Township",
+      "Washington Township",
+      "Yellow Springs",
+      "Jamestown",
+      "Washington Court House",
+      "Lebanon",
+      "Springboro"
+    ],
+    "areas_source": "https://mclean-plumbing.com/",
+    "related_links": [
+      {
+        "href": "/xenia-oh/plumbing/",
+        "label": "Plumbers in Xenia, OH",
+        "why": "McLean's Richland Rd address and its Dayton-list PO box are in Xenia, next to Spring Valley"
+      },
+      {
+        "href": "/kettering-oh/plumbing/",
+        "label": "Plumbers in Kettering, OH",
+        "why": "Both McLean state licenses use a Hadley Ave address in Kettering"
+      },
+      {
+        "href": "/beavercreek-oh/plumbing/",
+        "label": "Plumbers in Beavercreek, OH",
+        "why": "Beavercreek is on McLean's service list and has its own commercial and water line pages"
+      },
+      {
+        "href": "/bellbrook-oh/plumbing/",
+        "label": "Plumbers in Bellbrook, OH",
+        "why": "Bellbrook is on McLean's service area list"
+      },
+      {
+        "href": "/centerville-oh/water-heater/",
+        "label": "Water heater service in Centerville, OH",
+        "why": "McLean installs gas, electric and tankless water heaters and lists Centerville"
+      },
+      {
+        "href": "/dayton-oh/plumbing/",
+        "label": "Plumbers in Dayton, OH",
+        "why": "McLean is on the City of Dayton registered plumbing list (1726)"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Licenses check out",
+        "body": "PL.27179 and HV.27179 are active Ohio plumbing and HVAC contractor licenses for McLean Plumbing LLC, and the company is on the City of Dayton registered plumbing list (1726). The phone number matches across all three records. The website itself does not print a license number."
+      },
+      {
+        "title": "Check the address",
+        "body": "We found five addresses: two on the website (Spring Valley and Xenia), one on the state licenses (Kettering) and a Xenia PO box on the Dayton list. None of that affects the licenses, but confirm where the truck is coming from if response time matters."
+      },
+      {
+        "title": "Best fit",
+        "body": "Greene and Warren County homeowners and small businesses who need water heater, water line, drain or fixture work, or backflow testing, from a licensed shop that also works in Kettering, Centerville and Dayton. The site does not post hours or 24/7 service, so call ahead for urgent jobs."
+      },
+      {
+        "title": "What this page is not",
+        "body": "PlumberLists has not hired this company and does not publish star ratings or review counts. Quote requests from this page go to PlumberLists, not to McLean Plumbing. To reach the company directly, call (937) 604-0206."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is McLean Plumbing licensed in Ohio?",
+        "answer": "Yes. The OCILB roster we downloaded on December 10, 2026 lists plumbing contractor license PL.27179 and HVAC contractor license HV.27179 for McLean Plumbing LLC, both held by Gregory J McLean and active through June 30, 2027."
+      },
+      {
+        "question": "Is McLean Plumbing registered with the City of Dayton?",
+        "answer": "Yes, for plumbing. The City of Dayton registered plumbing contractor list active as of June 4, 2026 includes McLean Plumbing, LLC, PO Box 116, Xenia, with registration 1726. We did not find it on the Dayton heating contractor list."
+      },
+      {
+        "question": "Where is McLean Plumbing located?",
+        "answer": "The website's home and contact pages list 114 W Main Street, Spring Valley, Ohio. Two service pages list 154 Richland Rd, Xenia. The state license records use 717 Hadley Ave, Kettering 45419, and the Dayton list uses PO Box 116, Xenia 45385."
+      },
+      {
+        "question": "What is McLean Plumbing's phone number?",
+        "answer": "(937) 604-0206. The website, both OCILB license records and the City of Dayton list all show this number."
+      },
+      {
+        "question": "What are McLean Plumbing's hours?",
+        "answer": "The website does not publish hours and does not advertise 24/7 emergency service. Call (937) 604-0206 to ask."
+      },
+      {
+        "question": "What areas does McLean Plumbing serve?",
+        "answer": "The website lists 20 areas: Dayton, Fairborn, Bellbrook, Kettering, Miamisburg, Beavercreek, Centerville, Xenia, Huber Heights, Cedarville, Wilmington, Waynesville, Spring Valley, Sugarcreek Township, Washington Township, Yellow Springs, Jamestown, Washington Court House, Lebanon and Springboro."
+      },
+      {
+        "question": "Does McLean Plumbing install tankless water heaters?",
+        "answer": "Yes. The website lists replacement and repair of gas, electric and tankless water heaters, plus water softeners."
+      },
+      {
+        "question": "Does McLean Plumbing do backflow testing?",
+        "answer": "Yes. Its commercial plumbing page lists backflow prevention testing and installation, along with inspection of backflow devices as part of maintenance."
+      },
+      {
+        "question": "Does McLean Plumbing do commercial plumbing?",
+        "answer": "Yes. The commercial page lists pipe installation and replacement, leak detection and water line repair, drain cleaning, water heater installation and maintenance, sewer line inspection and repair, and backflow work for businesses."
+      },
+      {
+        "question": "Does McLean Plumbing do heating and air conditioning?",
+        "answer": "The company holds an active Ohio HVAC contractor license (HV.27179), but its website only lists plumbing services. Ask the company directly if you need HVAC work."
+      },
+      {
+        "question": "Does McLean Plumbing post prices?",
+        "answer": "No. The website advertises free quotes and says each job gets an estimate with upfront pricing and a timeline, but it does not list prices."
+      },
+      {
+        "question": "Is PlumberLists affiliated with McLean Plumbing?",
+        "answer": "No. PlumberLists is an independent directory. This profile was compiled from public records and the company's own website, and the company did not write or pay for it."
+      }
+    ],
+    "sources": [
+      {
+        "label": "McLean Plumbing home page (services, service areas, Spring Valley address, phone, email)",
+        "url": "https://mclean-plumbing.com/"
+      },
+      {
+        "label": "McLean Plumbing: contact page",
+        "url": "https://mclean-plumbing.com/contact-mclean"
+      },
+      {
+        "label": "McLean Plumbing: residential plumbing page (Spring Valley 45370 address)",
+        "url": "https://mclean-plumbing.com/residential-plumbing-kettering-oh"
+      },
+      {
+        "label": "McLean Plumbing: commercial plumbing page (backflow, sewer line, estimates)",
+        "url": "https://mclean-plumbing.com/commercial-plumbing-contractor-beavercreek-oh"
+      },
+      {
+        "label": "McLean Plumbing: water line page (Richland Rd, Xenia address)",
+        "url": "https://mclean-plumbing.com/professional-water-line-plumbing-contractor-beavercreek-oh"
+      },
+      {
+        "label": "McLean Plumbing: pipe repair page",
+        "url": "https://mclean-plumbing.com/pipe-repair-plumbing-contractor-kettering-oh"
+      },
+      {
+        "label": "BBB business profile: McLean Plumbing (linked, rating not repeated)",
+        "url": "https://www.bbb.org/us/oh/xenia/profile/plumber/mclean-plumbing-0322-5505"
+      },
+      {
+        "label": "City of Dayton Registered Plumbing Contractors list (active as of 6/4/2026)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/256/Registered-Plumbing-Contractors-PDF"
+      },
+      {
+        "label": "City of Dayton Registered Heating Contractors list (active as of 6/4/2026)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF"
+      },
+      {
+        "label": "Ohio OCILB license lookup (plumbing and HVAC 27179)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Ohio OCILB HVAC and plumbing contractor roster download (generated Dec 10, 2026)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/GenerateRoster.aspx"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "slug": "mckenzie-plumbing-hvac-service-dayton-oh",
+    "name": "McKenzie Plumbing & HVAC Service",
+    "legal_name": "McKenzie Plumbing & HVAC Service LLC",
+    "also_known_as": [
+      "McKenzie Plumbing",
+      "Tom McKenzie Plumbing",
+      "McKenzie Plumbing and HVAC",
+      "McKenzie Plumbing & HVAC Service LLC",
+      "McKenzie Plumbing West Carrollton"
+    ],
+    "listing_names": [],
+    "schema_type": "Plumber",
+    "title": "McKenzie Plumbing & HVAC, Dayton OH: Licenses & Prices",
+    "meta_description": "McKenzie Plumbing & HVAC Service, Dayton 45449: Ohio licenses PL.47375 and HV.47375, posted prices from $80, sewer camera to 125 ft, 24-hour emergency calls.",
+    "headline": "McKenzie Plumbing & HVAC Service: owner-run plumbing, heating and cooling south of Dayton",
+    "base_location": "Dayton, OH",
+    "summary": [
+      "McKenzie Plumbing & HVAC Service is a small plumbing, heating and air conditioning contractor run by Tom McKenzie from 5937 Verdi Drive, Dayton 45449, the ZIP that covers the West Carrollton and Miami Township area south of the city. The website covers plumbing repairs (faucets, drains, disposals, dishwashers, water lines, ice maker lines and repipes), installation of heating, cooling and plumbing equipment from Rheem, Ducane, Gerber, Moen, Delta, Bradford White, Navien and A.O. Smith, wall-to-wall sewer cleaning up to 125 feet on pipe up to 4 inches, and recorded sewer camera inspection up to 125 feet. The contact page says 24-hour emergency service is available by phone.",
+      "The Ohio OCILB roster we downloaded on December 10, 2026 lists plumbing contractor license PL.47375 and HVAC contractor license HV.47375 for McKenzie Plumbing & HVAC Service LLC, both held by Thomas M McKenzie and active through March 26, 2027. Both numbers match the \"OH Lic # 47375\" plumbing and HVAC lines on the website. The company's online booking page posts flat prices for common jobs, which few Dayton plumbers publish. We did not find the company on the City of Dayton registered plumbing or heating contractor lists (active as of June 4, 2026), which matters only for permits inside Dayton city limits."
+    ],
+    "address": {
+      "street": "5937 Verdi Drive",
+      "locality": "Dayton",
+      "region": "OH",
+      "postal_code": "45449",
+      "source": "https://tommckenzieplumbing.com/contact-us"
+    },
+    "phone": {
+      "number": "(937) 546-2413",
+      "source": "https://tommckenzieplumbing.com/contact-us"
+    },
+    "website": "https://tommckenzieplumbing.com/",
+    "facts": [
+      {
+        "label": "Hours",
+        "value": "Monday to Friday, 9:00 am to 5:00 pm; Saturday and Sunday closed, per the website contact page. The company's Setmore booking page lists Monday to Friday, 8:00 am to 5:00 pm. 24-hour emergency service is available by phone, per the contact page.",
+        "source": "https://tommckenzieplumbing.com/contact-us"
+      },
+      {
+        "label": "Email",
+        "value": "tom@tommckenzieplumbing.com (website contact page).",
+        "source": "https://tommckenzieplumbing.com/contact-us"
+      },
+      {
+        "label": "Posted prices",
+        "value": "The booking page lists: plumbing service call $120 (1 hour), backflow test $80, heating service $120, A/C service $120, A/C or heat checkup $95, tankless service $165, toilet set or install $135, 40-gallon gas water heater $1,400, 50-gallon gas water heater install $1,500, electric water heater install $1,300. Prices are as posted when we checked and may change.",
+        "source": "https://mckenzieplumbinghvacservicellc.setmore.com/"
+      },
+      {
+        "label": "Backflow",
+        "value": "The website lists a backflow license number, 6282. We did not verify it with the state.",
+        "source": "https://tommckenzieplumbing.com/"
+      },
+      {
+        "label": "Estimates",
+        "value": "Free quotes and free repair estimates with a written scope, cost and time breakdown, per the website. Minor repair requests can be sent with photos through the contact form.",
+        "source": "https://tommckenzieplumbing.com/about-us"
+      },
+      {
+        "label": "Insurance claims",
+        "value": "The about page says the company cannot bill your insurance but will provide the documentation you need to file for reimbursement.",
+        "source": "https://tommckenzieplumbing.com/about-us"
+      },
+      {
+        "label": "Licenses vs. Dayton lists",
+        "value": "State plumbing and HVAC licenses are active, but we did not find the company on the City of Dayton registered plumbing or heating contractor lists. If your home is inside Dayton city limits, ask how the permit will be pulled.",
+        "source": "https://www.daytonohio.gov/DocumentCenter/View/256/Registered-Plumbing-Contractors-PDF"
+      },
+      {
+        "label": "BBB",
+        "value": "McKenzie Plumbing & HVAC Service has a BBB business profile listed under West Carrollton. We link it so you can check it yourself and do not repeat its rating here.",
+        "source": "https://www.bbb.org/us/oh/west-carrollton-city/profile/plumbing-and-heating/mckenzie-plumbing-hvac-service-llc-0322-50760"
+      }
+    ],
+    "licenses": [
+      {
+        "authority": "Ohio OCILB",
+        "credential": "Plumbing contractor license",
+        "number": "PL.47375",
+        "holder": "Thomas M McKenzie, for McKenzie Plumbing & HVAC Service LLC (5937 Verdi Drive, Dayton 45449)",
+        "status": "Active (OCILB roster, Dec 10, 2026)",
+        "expires": "2027-03-26",
+        "note": "Current term started March 27, 2026. Matches \"OH Lic # 47375 PLUMBING\" on the website.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "authority": "Ohio OCILB",
+        "credential": "HVAC contractor license",
+        "number": "HV.47375",
+        "holder": "Thomas M McKenzie, for McKenzie Plumbing & HVAC Service LLC (5937 Verdi Drive, Dayton 45449)",
+        "status": "Active (OCILB roster, Dec 10, 2026)",
+        "expires": "2027-03-26",
+        "note": "Matches \"OH LIC # 47375 HVAC\" on the website.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      }
+    ],
+    "services": [
+      "Plumbing repairs: faucets, drains, disposals, dishwashers, water lines, ice maker lines",
+      "Repiping",
+      "Gas and electric water heater installation, and tankless water heater service",
+      "Toilet set and installation",
+      "Sewer and drain cleaning up to 125 feet, on pipe up to 4 inches",
+      "Recorded sewer camera inspection up to 125 feet",
+      "Backflow testing",
+      "Furnace and air conditioner service, checkups and installation",
+      "24-hour emergency service by phone"
+    ],
+    "services_source": "https://tommckenzieplumbing.com/",
+    "areas_served": [
+      "Dayton"
+    ],
+    "areas_source": "https://tommckenzieplumbing.com/contact-us",
+    "related_links": [
+      {
+        "href": "/west-carrollton-oh/plumbing/",
+        "label": "Plumbers in West Carrollton, OH",
+        "why": "McKenzie's Verdi Drive address (45449) is in the West Carrollton area"
+      },
+      {
+        "href": "/miamisburg-oh/plumbing/",
+        "label": "Plumbers in Miamisburg, OH",
+        "why": "Miamisburg is just south of McKenzie's 45449 base; its site only says it serves Dayton, so ask about your address"
+      },
+      {
+        "href": "/moraine-oh/plumbing/",
+        "label": "Plumbers in Moraine, OH",
+        "why": "Moraine borders the 45449 area"
+      },
+      {
+        "href": "/dayton-oh/water-heater/",
+        "label": "Water heater service in Dayton, OH",
+        "why": "McKenzie posts flat prices for gas and electric water heater installs"
+      },
+      {
+        "href": "/dayton-oh/drain-cleaning/",
+        "label": "Drain cleaning in Dayton, OH",
+        "why": "McKenzie does sewer cleaning and recorded camera inspection up to 125 feet"
+      },
+      {
+        "href": "/kettering-oh/plumbing/",
+        "label": "Plumbers in Kettering, OH",
+        "why": "Kettering is a short drive northeast of McKenzie's base; compare other licensed plumbers there"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Licenses check out",
+        "body": "PL.47375 and HV.47375 are active Ohio plumbing and HVAC contractor licenses for McKenzie Plumbing & HVAC Service LLC, held by Thomas M McKenzie, and they match the numbers on the website. The company is not on the City of Dayton registered plumbing or heating lists, so for work inside Dayton city limits ask how permits are handled."
+      },
+      {
+        "title": "Prices are posted",
+        "body": "The company's booking page lists flat prices, for example $120 for a plumbing service call, $80 for a backflow test, $1,400 for a 40-gallon gas water heater and $1,300 for an electric water heater install. Confirm what is included (permit, haul-away, parts) before you book."
+      },
+      {
+        "title": "Best fit",
+        "body": "Homeowners in West Carrollton, Miami Township, Moraine and south Dayton who want one licensed person for plumbing, sewer cleaning and furnace or AC service, and who like seeing a price before the visit. It is a small owner-run shop, so larger remodels may take longer to schedule."
+      },
+      {
+        "title": "What this page is not",
+        "body": "PlumberLists has not hired this company and does not publish star ratings or review counts. Quote requests from this page go to PlumberLists, not to McKenzie Plumbing & HVAC Service. To reach the company directly, call (937) 546-2413."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is McKenzie Plumbing & HVAC Service licensed in Ohio?",
+        "answer": "Yes. The OCILB roster we downloaded on December 10, 2026 lists plumbing contractor license PL.47375 and HVAC contractor license HV.47375 for McKenzie Plumbing & HVAC Service LLC, both held by Thomas M McKenzie and active through March 26, 2027. Both match the license lines on the website."
+      },
+      {
+        "question": "Is McKenzie Plumbing & HVAC Service registered with the City of Dayton?",
+        "answer": "We did not find it on the City of Dayton registered plumbing or heating contractor lists active as of June 4, 2026. That only matters for permits inside Dayton city limits."
+      },
+      {
+        "question": "Where is McKenzie Plumbing & HVAC Service located?",
+        "answer": "5937 Verdi Drive, Dayton, Ohio 45449, per the website and the state license records. That ZIP covers the West Carrollton and Miami Township area south of Dayton."
+      },
+      {
+        "question": "What is McKenzie Plumbing & HVAC Service's phone number?",
+        "answer": "(937) 546-2413. The website, the booking page and the OCILB roster all show this number."
+      },
+      {
+        "question": "What are McKenzie Plumbing & HVAC Service's hours?",
+        "answer": "The website lists Monday to Friday, 9:00 am to 5:00 pm, closed weekends. Its online booking page lists Monday to Friday, 8:00 am to 5:00 pm. Emergency service is available 24 hours by phone."
+      },
+      {
+        "question": "How much does McKenzie Plumbing charge?",
+        "answer": "Its booking page lists a $120 plumbing service call, $80 backflow test, $120 heating or A/C service, $95 A/C or heat checkup, $165 tankless service, $135 toilet set or install, $1,400 for a 40-gallon gas water heater, $1,500 for a 50-gallon gas water heater install and $1,300 for an electric water heater install, as posted when we checked."
+      },
+      {
+        "question": "Does McKenzie Plumbing do sewer camera inspections?",
+        "answer": "Yes. The website offers sewer cleaning up to 125 feet on pipe up to 4 inches, and sewer camera service up to 125 feet with recording."
+      },
+      {
+        "question": "Does McKenzie Plumbing work on furnaces and air conditioners?",
+        "answer": "Yes. The company holds an active Ohio HVAC license, and the website lists installation of heating and cooling equipment, with brands including Rheem and Ducane. The booking page lists heating service, A/C service and checkups."
+      },
+      {
+        "question": "Does McKenzie Plumbing offer emergency service?",
+        "answer": "Yes. The contact page says 24-hour emergency service is available and asks that emergencies be called in by phone rather than sent through the form."
+      },
+      {
+        "question": "Can McKenzie Plumbing bill my insurance?",
+        "answer": "No. The about page says it cannot bill insurance but will provide the documentation you need to file for reimbursement."
+      },
+      {
+        "question": "Does McKenzie Plumbing do backflow testing?",
+        "answer": "Yes. The booking page lists a backflow test, and the website shows a backflow license number, 6282, which we did not verify with the state."
+      },
+      {
+        "question": "Is PlumberLists affiliated with McKenzie Plumbing & HVAC Service?",
+        "answer": "No. PlumberLists is an independent directory. This profile was compiled from public records and the company's own website and booking page, and the company did not write or pay for it."
+      }
+    ],
+    "sources": [
+      {
+        "label": "McKenzie Plumbing & HVAC Service home page (licenses, services, brands, sewer camera)",
+        "url": "https://tommckenzieplumbing.com/"
+      },
+      {
+        "label": "McKenzie Plumbing & HVAC Service: contact page (address, hours, 24-hour emergency, email)",
+        "url": "https://tommckenzieplumbing.com/contact-us"
+      },
+      {
+        "label": "McKenzie Plumbing & HVAC Service: about page (estimates, insurance)",
+        "url": "https://tommckenzieplumbing.com/about-us"
+      },
+      {
+        "label": "McKenzie Plumbing & HVAC Service: Setmore booking page (posted prices, hours)",
+        "url": "https://mckenzieplumbinghvacservicellc.setmore.com/"
+      },
+      {
+        "label": "BBB business profile: McKenzie Plumbing & HVAC Service, LLC (linked, rating not repeated)",
+        "url": "https://www.bbb.org/us/oh/west-carrollton-city/profile/plumbing-and-heating/mckenzie-plumbing-hvac-service-llc-0322-50760"
+      },
+      {
+        "label": "City of Dayton Registered Plumbing Contractors list (active as of 6/4/2026)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/256/Registered-Plumbing-Contractors-PDF"
+      },
+      {
+        "label": "City of Dayton Registered Heating Contractors list (active as of 6/4/2026)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF"
+      },
+      {
+        "label": "Ohio OCILB license lookup (plumbing and HVAC 47375)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Ohio OCILB HVAC and plumbing contractor roster download (generated Dec 10, 2026)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/GenerateRoster.aspx"
+      }
+    ],
+    "checked": "2026-12-10"
   }
 ]
