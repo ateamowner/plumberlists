@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Disclosure } from "@/components/disclosure";
+import { IdentityLine } from "@/components/identity-line";
 import { site } from "@/config/site";
 import { shareMeta } from "@/lib/share-meta";
 
@@ -18,6 +19,7 @@ export default function AboutPage() {
   return (
     <article className="mx-auto w-full max-w-3xl px-4 py-10 sm:px-6">
       <h1 className="font-heading text-[44px] sm:text-[60px]">About {site.name}</h1>
+      <IdentityLine className="mt-4" />
       <Disclosure className="mt-4" />
       <p className="mt-4 leading-7">
         {site.name} ({site.domain}) is a directory of plumbers. We are not a plumber, and we do not perform plumbing work.

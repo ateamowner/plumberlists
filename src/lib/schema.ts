@@ -1,4 +1,6 @@
 import {
+  identity,
+  identitySentence,
   cityPath,
   lockedH1,
   servicePath,
@@ -70,8 +72,9 @@ export function organizationSchema() {
     alternateName: site.name,
     url: siteUrl(),
     email: site.email,
-    description:
-      "Lead-generation directory for plumbers in the Dayton / Miami Valley. Paid placements are labeled. Not a plumber.",
+    description: `${identitySentence()} Not a plumber.`,
+    areaServed: identity.areaServed.map((name) => ({ "@type": "Place", name })),
+    ...(identity.sameAs.length ? { sameAs: identity.sameAs } : {}),
   };
 }
 
