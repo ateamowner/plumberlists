@@ -6,7 +6,7 @@ import { shareMeta } from "@/lib/share-meta";
 
 const title = `For Plumbing Companies: Featured Listings on ${site.name}`;
 const description =
-  `How contractors buy Featured (paid placement) on ${site.name}: $99/month, self-serve on Stripe. Featured puts your business in the top spot on every page you're listed on. No lead guarantee.`;
+  `How contractors buy a Featured (paid placement) listing on ${site.name}: $99/month, self-serve on Stripe. No leads are promised.`;
 
 export const metadata: Metadata = {
   title,

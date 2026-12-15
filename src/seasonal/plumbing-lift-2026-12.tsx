@@ -23,7 +23,7 @@ const lifts: Record<string, Lift> = {
   "kettering-oh": {
     title: "Best Plumbers in Kettering, OH: Plumbing Repair (2026)",
     description:
-      "Compare 3 plumbers serving Kettering, OH: Dean's, Heeter and Schott, each on the City of Dayton registered plumbing list. Phones, license numbers, free form.",
+      "Compare 3 plumbers serving Kettering, OH: Dean's, Heeter and Schott, each on the City of Dayton plumbing registry. Phones, license numbers, free form.",
     intro:
       "Short version: three plumbing companies are listed for Kettering today, Dean's Plumbing, Heeter Plumbing and Schott Plumbing. Each card shows its City of Dayton plumbing registration number and the source we checked. Many Kettering homes are mid-century ranches and split-levels, so tell the plumber whether the problem is in a short crawlspace, under the slab, or on a garage wall.",
     listed: ["Dean's Plumbing", "Heeter Plumbing, LLC", "Schott Plumbing, Inc."],
@@ -49,7 +49,7 @@ const lifts: Record<string, Lift> = {
   "xenia-oh": {
     title: "Best Plumbers in Xenia, OH for Plumbing Repairs (2026)",
     description:
-      "Compare 3 plumbers serving Xenia, OH: Dean's, Bear and Schott, each on the City of Dayton registered plumbing list. Phones, license numbers, free quote form.",
+      "Compare 3 plumbers serving Xenia, OH: Dean's, Bear and Schott, each on the City of Dayton plumbing registry. Phones, license numbers, free form.",
     intro:
       "Short version: three plumbing companies are listed for Xenia today, Dean's Plumbing and Bear Plumbing Services (both Beavercreek shops) and Schott Plumbing (south Dayton). Each card shows its City of Dayton plumbing registration number and the source we checked. Xenia mixes older houses with rebuilt homes, so the pipes in your walls may not match the house next door.",
     listed: ["Dean's Plumbing", "Bear Plumbing Services, LLC", "Schott Plumbing, Inc."],
