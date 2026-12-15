@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { servicePath, type City } from "@/config/site";
+import { servicePath, site, type City } from "@/config/site";
 import type { Faq } from "@/lib/content";
 
 /**
@@ -21,7 +21,7 @@ type Lift = {
 
 const lifts: Record<string, Lift> = {
   "kettering-oh": {
-    title: "Best Plumbers in Kettering, OH: Plumbing Repair (2026)",
+    title: `Best Plumbers in Kettering, OH: Plumbing Repair (${site.year})`,
     description:
       "Compare 3 plumbers serving Kettering, OH: Dean's, Heeter and Schott, each on the City of Dayton registered plumbing list. Phones, license numbers, free form.",
     intro:
@@ -34,7 +34,7 @@ const lifts: Record<string, Lift> = {
     ],
   },
   "centerville-oh": {
-    title: "Best Plumbers in Centerville, OH: Plumbing Repair (2026)",
+    title: `Best Plumbers in Centerville, OH: Plumbing Repair (${site.year})`,
     description:
       "Compare 3 plumbers serving Centerville and Washington Township: Schott, A-Abel and Complete Plumbing, with City of Dayton registration numbers. Free form.",
     intro:
@@ -47,7 +47,7 @@ const lifts: Record<string, Lift> = {
     ],
   },
   "xenia-oh": {
-    title: "Best Plumbers in Xenia, OH for Plumbing Repairs (2026)",
+    title: `Best Plumbers in Xenia, OH for Plumbing Repairs (${site.year})`,
     description:
       "Compare 3 plumbers serving Xenia, OH: Dean's, Bear and Schott, each on the City of Dayton registered plumbing list. Phones, license numbers, free quote form.",
     intro:
