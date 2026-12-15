@@ -8643,5 +8643,537 @@
       }
     ],
     "checked": "2026-12-10"
+  },
+  {
+    "slug": "kim-glascock-plumbing-springboro-oh",
+    "name": "Kim Glascock Plumbing",
+    "legal_name": "Kim Glascock Plumbing",
+    "also_known_as": [
+      "Kim Glascock Plumbing",
+      "Glascock Plumbing",
+      "Kim and Josh Glascock Plumbing, Inc",
+      "Kim Glascock Plumbing and Irrigation Services",
+      "Springboro Plumber"
+    ],
+    "listing_names": [],
+    "schema_type": "Plumber",
+    "title": "Kim Glascock Plumbing, Springboro OH: License & Services",
+    "meta_description": "Kim Glascock Plumbing, Springboro: Ohio license PL.18797, backflow tests, gas piping, water heaters, sump pumps and sprinklers in Warren County and Centerville.",
+    "headline": "Kim Glascock Plumbing: Springboro plumber with 35+ years in Warren County",
+    "base_location": "Springboro, OH",
+    "summary": [
+      "Kim Glascock Plumbing is a Springboro plumbing business run by master plumber Kim Glascock. Its website, springboroplumber.com, says he has worked as a plumber in Warren County for more than 35 years and serves Springboro, Centerville, Mason, Lebanon and Monroe, with job posts from Franklin and Miamisburg too. The site lists repair, remodeling and new construction work: water heaters (gas, electric, power vent and tankless), sump pumps and sewage injectors, water softeners, drain and main line stoppages, sewer line repair, polybutylene (Qest) pipe repair, slab leaks, leak locating, water service lines, gas piping for ranges, dryers, generators, pool heaters and grills, garbage disposals, backflow testing and repair, and lawn irrigation systems. It also offers winterizing and de-winterizing for realtors with vacant houses.",
+      "The Ohio OCILB roster we downloaded on December 15, 2026 lists an active plumbing contractor license, PL.18797, for Kim D Glascock doing business as Kim Glascock Plumbing, active through March 31, 2027. That matches the license number 18797 printed on the company's About page. The site also gives a backflow tester number, 6070, which we could not check against a state record. The roster lists a Springboro street address and a 513 area code phone, while the website uses a PO box and a 937 number; we show both below."
+    ],
+    "address": {
+      "street": "P.O. Box 425",
+      "locality": "Springboro",
+      "region": "OH",
+      "postal_code": "45066",
+      "source": "https://www.springboroplumber.com/about/"
+    },
+    "phone": {
+      "number": "(937) 748-1474",
+      "source": "https://www.springboroplumber.com/"
+    },
+    "website": "https://www.springboroplumber.com/",
+    "facts": [
+      {
+        "label": "Hours",
+        "value": "The website does not publish office hours. It lists plumbing emergencies among its services but does not promise 24/7 service. Call to ask.",
+        "source": "https://www.springboroplumber.com/about/"
+      },
+      {
+        "label": "Phone",
+        "value": "The website shows 937-748-1474 on every page. The OCILB roster lists (513) 748-1474 for the same license. The 937 number is the one the company publishes; we did not call either.",
+        "source": "https://www.springboroplumber.com/"
+      },
+      {
+        "label": "Address note",
+        "value": "The website gives a mailing address of P.O. Box 425, Springboro 45066. The OCILB roster lists 275 Chapel Dr, Springboro 45066-8833 for the license holder. The site does not list a shop address.",
+        "source": "https://www.springboroplumber.com/about/"
+      },
+      {
+        "label": "Experience",
+        "value": "The About page says Kim Glascock has been a plumber in Warren County for more than 35 years. The water services page says more than 30 years. No founding year is given.",
+        "source": "https://www.springboroplumber.com/about/"
+      },
+      {
+        "label": "Pricing",
+        "value": "No prices are posted. The site offers free estimates on new construction, remodeling and repair, and says irrigation jobs get a formal written estimate after a site visit.",
+        "source": "https://www.springboroplumber.com/about/"
+      },
+      {
+        "label": "Guarantee",
+        "value": "The water services page says work is 100% guaranteed and that water service line repairs and replacements are guaranteed for ten years.",
+        "source": "https://www.springboroplumber.com/water/"
+      },
+      {
+        "label": "Backflow tester number",
+        "value": "The About page says Kim Glascock is a certified backflow tester, number 6070. We did not find a public record to confirm it, so treat it as the company's own statement.",
+        "source": "https://www.springboroplumber.com/about/"
+      },
+      {
+        "label": "Quote request",
+        "value": "The site's Get a quote page is a phone number only (937-748-1474). There is no online form.",
+        "source": "https://www.springboroplumber.com/get-a-quote/"
+      },
+      {
+        "label": "BBB",
+        "value": "BBB has a Springboro profile under the name Kim and Josh Glascock Plumbing, Inc. We link it so you can check it yourself and do not repeat its rating here.",
+        "source": "https://www.bbb.org/us/oh/springboro/profile/plumber/kim-and-josh-glascock-plumbing-inc-0322-27821"
+      }
+    ],
+    "licenses": [
+      {
+        "authority": "Ohio OCILB",
+        "credential": "Plumbing contractor license",
+        "number": "PL.18797",
+        "holder": "Kim D Glascock, for Kim Glascock Plumbing (275 Chapel Dr, Springboro)",
+        "status": "Active (OCILB roster, Dec 15, 2026)",
+        "expires": "2027-03-31",
+        "note": "Current term started April 1, 2026. Matches license number 18797 on the company's About page.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      }
+    ],
+    "services": [
+      "Water heater repair and installation: gas, electric, power vent and tankless",
+      "Sump pumps, battery backup sump systems and sewage injectors",
+      "Drain service: main line stoppages and sewer line repair",
+      "Polybutylene (Qest) pipe repair and replacement, slab leaks and leak locating",
+      "Water service line repair and replacement",
+      "Gas piping for ranges, dryers, water heaters, standby generators, pool heaters and grills",
+      "Toilets, faucets, sinks, tubs, showers, vanities and garbage disposals",
+      "Water softeners and hose bibs",
+      "Backflow testing, repair and installation",
+      "Lawn irrigation system design and installation",
+      "Winterizing and de-winterizing vacant homes for realtors"
+    ],
+    "services_source": "https://www.springboroplumber.com/water/",
+    "areas_served": [
+      "Springboro",
+      "Centerville",
+      "Mason",
+      "Lebanon",
+      "Monroe",
+      "Franklin",
+      "Miamisburg",
+      "Warren County"
+    ],
+    "areas_source": "https://www.springboroplumber.com/about/",
+    "related_links": [
+      {
+        "href": "/springboro-oh/plumbing/",
+        "label": "Plumbers in Springboro, OH",
+        "why": "Kim Glascock Plumbing is based in Springboro"
+      },
+      {
+        "href": "/springboro-oh/water-heater/",
+        "label": "Water heater service in Springboro, OH",
+        "why": "The company installs gas, electric, power vent and tankless water heaters"
+      },
+      {
+        "href": "/springboro-oh/drain-cleaning/",
+        "label": "Drain cleaning in Springboro, OH",
+        "why": "The site lists main line stoppages, sewer repair and sump line clogs"
+      },
+      {
+        "href": "/centerville-oh/plumbing/",
+        "label": "Plumbers in Centerville, OH",
+        "why": "Centerville is on the company's service list and in most of its job posts"
+      },
+      {
+        "href": "/franklin-oh/plumbing/",
+        "label": "Plumbers in Franklin, OH",
+        "why": "Franklin appears in the company's job posts"
+      },
+      {
+        "href": "/miamisburg-oh/plumbing/",
+        "label": "Plumbers in Miamisburg, OH",
+        "why": "Miamisburg appears in the company's job posts"
+      }
+    ],
+    "notes": [
+      {
+        "title": "License checks out",
+        "body": "PL.18797 is an active Ohio plumbing contractor license for Kim D Glascock, and the number matches the one on the website. The backflow tester number (6070) comes from the site only."
+      },
+      {
+        "title": "Two phone numbers on record",
+        "body": "The website uses 937-748-1474; the state roster shows 513-748-1474. Use the 937 number the company publishes, and ask if you cannot get through."
+      },
+      {
+        "title": "Best fit",
+        "body": "Springboro, Centerville and Warren County homeowners who want an owner-run shop for repairs, water heaters, gas lines, backflow testing or a sprinkler system. It is not on the City of Dayton registered plumbing list we checked, so confirm before booking a job inside Dayton city limits."
+      },
+      {
+        "title": "What this page is not",
+        "body": "PlumberLists has not hired this company and does not publish star ratings or review counts. Quote requests from this page go to PlumberLists, not to Kim Glascock Plumbing. To reach the company directly, call (937) 748-1474."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Kim Glascock Plumbing licensed in Ohio?",
+        "answer": "Yes. The OCILB roster we downloaded on December 15, 2026 lists plumbing contractor license PL.18797 for Kim D Glascock, Kim Glascock Plumbing, active through March 31, 2027. The website prints the same number, 18797."
+      },
+      {
+        "question": "What is Kim Glascock Plumbing's phone number?",
+        "answer": "The website lists 937-748-1474. The state license roster shows (513) 748-1474 for the same license, so the published 937 number is the one to try first."
+      },
+      {
+        "question": "Where is Kim Glascock Plumbing located?",
+        "answer": "Springboro, Ohio. The website gives a mailing address of P.O. Box 425, Springboro 45066, and the state roster lists 275 Chapel Dr, Springboro. There is no storefront address on the site."
+      },
+      {
+        "question": "What areas does Kim Glascock Plumbing serve?",
+        "answer": "The website names Springboro, Centerville, Mason, Lebanon and Monroe in Warren County and nearby, and its job posts also mention Franklin and Miamisburg."
+      },
+      {
+        "question": "Does Kim Glascock Plumbing do backflow testing?",
+        "answer": "Yes. The site says it is a certified backflow tester (number 6070, which we did not verify) and offers certified tests, repairs and installations, including irrigation backflow rebuilds."
+      },
+      {
+        "question": "Does Kim Glascock Plumbing install tankless water heaters?",
+        "answer": "Yes. The water services page lists repair and installation of gas, electric, power vent and tankless water heaters for homes and businesses."
+      },
+      {
+        "question": "Does Kim Glascock Plumbing run gas lines?",
+        "answer": "Yes. The gas page lists gas piping for kitchen ranges, clothes dryers, water heaters, standby generators, pool heaters and outdoor grills, in copper, flex or black pipe, for propane or natural gas."
+      },
+      {
+        "question": "Can Kim Glascock Plumbing replace polybutylene pipe?",
+        "answer": "Yes. The site lists Qest (polybutylene) pipe repair, with documentation of the repair, and says it can replace the whole system in some cases."
+      },
+      {
+        "question": "Does Kim Glascock Plumbing install lawn sprinklers?",
+        "answer": "Yes. The irrigation page describes in-ground sprinkler system design and installation with rain detection and self-draining systems, priced by formal estimate after a site visit."
+      },
+      {
+        "question": "What are Kim Glascock Plumbing's hours?",
+        "answer": "The website does not publish hours or advertise 24/7 service. Call 937-748-1474 to ask about emergency availability."
+      },
+      {
+        "question": "Does Kim Glascock Plumbing give free estimates?",
+        "answer": "The About page says free estimates are offered on new construction, remodeling, repair and other services. No prices are posted."
+      },
+      {
+        "question": "Is PlumberLists affiliated with Kim Glascock Plumbing?",
+        "answer": "No. PlumberLists is an independent directory. This profile was compiled from public records and the company's own website, and the company did not write or pay for it."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Kim Glascock Plumbing home page (springboroplumber.com: phone, job posts, service towns)",
+        "url": "https://www.springboroplumber.com/"
+      },
+      {
+        "label": "Kim Glascock Plumbing: About page (license 18797, backflow tester 6070, PO box, service areas)",
+        "url": "https://www.springboroplumber.com/about/"
+      },
+      {
+        "label": "Kim Glascock Plumbing: Water services page (service list, guarantees)",
+        "url": "https://www.springboroplumber.com/water/"
+      },
+      {
+        "label": "Kim Glascock Plumbing: Backflow page",
+        "url": "https://www.springboroplumber.com/backflow/"
+      },
+      {
+        "label": "Kim Glascock Plumbing: Gas piping page",
+        "url": "https://www.springboroplumber.com/gas/"
+      },
+      {
+        "label": "Kim Glascock Plumbing: Irrigation page",
+        "url": "https://www.springboroplumber.com/irrigation/"
+      },
+      {
+        "label": "Kim Glascock Plumbing: Get a quote page",
+        "url": "https://www.springboroplumber.com/get-a-quote/"
+      },
+      {
+        "label": "Springboro Area Chamber of Commerce directory listing",
+        "url": "https://business.springboroohio.org/directory/Details/kim-glascock-plumbing-1914419"
+      },
+      {
+        "label": "BBB business profile: Kim and Josh Glascock Plumbing, Inc (linked, rating not repeated)",
+        "url": "https://www.bbb.org/us/oh/springboro/profile/plumber/kim-and-josh-glascock-plumbing-inc-0322-27821"
+      },
+      {
+        "label": "City of Dayton Registered Plumbing Contractors list (active as of 6/4/2026)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/256/Registered-Plumbing-Contractors-PDF"
+      },
+      {
+        "label": "Ohio OCILB license lookup (plumbing 18797)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Ohio OCILB HVAC and plumbing contractor roster download (generated Dec 15, 2026)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/GenerateRoster.aspx"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "mitchells-plumbing-waynesville-oh",
+    "name": "Mitchell's Plumbing",
+    "legal_name": "Mitchell's Plumbing, Inc.",
+    "also_known_as": [
+      "Mitchell's Plumbing, Inc.",
+      "Mitchells Plumbing",
+      "Mitchell's Plumbing Inc Waynesville",
+      "Mitchell Plumbing Waynesville"
+    ],
+    "listing_names": [],
+    "schema_type": "Plumber",
+    "title": "Mitchell's Plumbing, Waynesville OH: License, Hours, Areas",
+    "meta_description": "Mitchell's Plumbing, Waynesville: family-run since 1964, Ohio license PL.29034, backflow testing, water heaters, sewers, remodels in Warren, Greene and Butler.",
+    "headline": "Mitchell's Plumbing: family-run Waynesville plumber since 1964",
+    "base_location": "Waynesville, OH",
+    "summary": [
+      "Mitchell's Plumbing, Inc. is a family-owned residential and commercial plumbing company at 141 Franklin Rd. in Waynesville. Its website says the family has run the business since 1964 and lists service in Warren County (Waynesville and Wayne Township, Lebanon and Turtlecreek Township, Springboro and Clearcreek Township, Harveysburg and Massie Township), Greene County (Xenia and Xenia Township, Bellbrook and Sugarcreek Township) and Butler County (Middletown, Liberty Township and West Chester Township). The residential page lists sinks and faucets, tub and shower installs, toilets, sewer and drain cleaning, sewer and drain line repair and replacement, inside and outside water lines, water softeners and water heaters. The commercial page adds certified backflow testing, backflow repair, gas lines, grease trap installation and commercial water heaters, and the remodeling page covers kitchen and bath fixtures, garbage disposals and reverse osmosis.",
+      "The Ohio OCILB roster we downloaded on December 15, 2026 lists an active plumbing contractor license, PL.29034, for John E Mitchell at Mitchell's Plumbing Inc, 141 Franklin Road, Waynesville, active through June 30, 2027. The license number, address and (513) 897-2921 phone all match the website, which prints \"OH License #29034\" on every page. The company is not on the City of Dayton registered plumbing contractor list we checked."
+    ],
+    "address": {
+      "street": "141 Franklin Rd.",
+      "locality": "Waynesville",
+      "region": "OH",
+      "postal_code": "45068",
+      "source": "https://mitchellsplumbinginc.com/contact.php"
+    },
+    "phone": {
+      "number": "(513) 897-2921",
+      "source": "https://mitchellsplumbinginc.com/"
+    },
+    "website": "https://mitchellsplumbinginc.com/",
+    "facts": [
+      {
+        "label": "Hours",
+        "value": "Monday to Friday, 8:00 AM to 5:00 PM. Closed Saturday and Sunday (website footer). The site does not advertise 24/7 or weekend emergency service.",
+        "source": "https://mitchellsplumbinginc.com/contact.php"
+      },
+      {
+        "label": "Phone",
+        "value": "(513) 897-2921 is the same on the website and the OCILB license record. It is a 513 area code even though Waynesville is near the 937 area.",
+        "source": "https://mitchellsplumbinginc.com/"
+      },
+      {
+        "label": "Email",
+        "value": "mitchellsplumbinginc@gmail.com (website header).",
+        "source": "https://mitchellsplumbinginc.com/"
+      },
+      {
+        "label": "Mailing address",
+        "value": "The website lists 141 Franklin Rd., P.O. Box 52, Waynesville, OH 45068. The OCILB roster uses 141 Franklin Road, Waynesville 45068.",
+        "source": "https://mitchellsplumbinginc.com/contact.php"
+      },
+      {
+        "label": "Started",
+        "value": "The website says the business has been family owned and operated since 1964, and \"well over 50 years\" in the area.",
+        "source": "https://mitchellsplumbinginc.com/residential-plumbing.php"
+      },
+      {
+        "label": "Pricing",
+        "value": "No prices are posted. The contact page has a form with a \"I would like a quote\" option.",
+        "source": "https://mitchellsplumbinginc.com/contact.php"
+      },
+      {
+        "label": "BBB",
+        "value": "Mitchell's Plumbing, Inc. has a BBB business profile in Waynesville. We link it so you can check it yourself and do not repeat its rating here.",
+        "source": "https://www.bbb.org/us/oh/waynesville/profile/plumber/mitchells-plumbing-inc-0322-10705"
+      }
+    ],
+    "licenses": [
+      {
+        "authority": "Ohio OCILB",
+        "credential": "Plumbing contractor license",
+        "number": "PL.29034",
+        "holder": "John E Mitchell, for Mitchell's Plumbing Inc (141 Franklin Road, Waynesville)",
+        "status": "Active (OCILB roster, Dec 15, 2026)",
+        "expires": "2027-06-30",
+        "note": "Current term started July 1, 2026. Matches \"OH License #29034\" on the website.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      }
+    ],
+    "services": [
+      "Sinks, faucets, toilets, tubs and shower installation",
+      "Sewer and drain cleaning",
+      "Sewer and drain line repair and replacement",
+      "Water line repair and replacement, inside or outside",
+      "Water heater repair and replacement, residential and commercial",
+      "Water softener installation and reverse osmosis",
+      "Certified backflow testing, repair kits, repair and replacement",
+      "Commercial plumbing: fixtures, gas lines, grease trap installation, water lines, new construction",
+      "Kitchen and bath remodeling plumbing and garbage disposals"
+    ],
+    "services_source": "https://mitchellsplumbinginc.com/residential-plumbing.php",
+    "areas_served": [
+      "Waynesville",
+      "Wayne Township",
+      "Lebanon",
+      "Turtlecreek Township",
+      "Springboro",
+      "Clearcreek Township",
+      "Harveysburg",
+      "Massie Township",
+      "Xenia",
+      "Xenia Township",
+      "Bellbrook",
+      "Sugarcreek Township",
+      "Middletown",
+      "Liberty Township",
+      "West Chester Township"
+    ],
+    "areas_source": "https://mitchellsplumbinginc.com/contact.php",
+    "related_links": [
+      {
+        "href": "/springboro-oh/plumbing/",
+        "label": "Plumbers in Springboro, OH",
+        "why": "Springboro and Clearcreek Township are on Mitchell's Warren County service list"
+      },
+      {
+        "href": "/xenia-oh/plumbing/",
+        "label": "Plumbers in Xenia, OH",
+        "why": "Xenia and Xenia Township are on Mitchell's Greene County service list"
+      },
+      {
+        "href": "/bellbrook-oh/plumbing/",
+        "label": "Plumbers in Bellbrook, OH",
+        "why": "Bellbrook and Sugarcreek Township are on Mitchell's service list"
+      },
+      {
+        "href": "/springboro-oh/water-heater/",
+        "label": "Water heater service in Springboro, OH",
+        "why": "Mitchell's repairs and replaces residential and commercial water heaters"
+      },
+      {
+        "href": "/xenia-oh/drain-cleaning/",
+        "label": "Drain cleaning in Xenia, OH",
+        "why": "Mitchell's lists sewer and drain cleaning and line replacement"
+      },
+      {
+        "href": "/bellbrook-oh/water-heater/",
+        "label": "Water heater service in Bellbrook, OH",
+        "why": "Mitchell's serves Bellbrook and installs water heaters"
+      }
+    ],
+    "notes": [
+      {
+        "title": "License checks out",
+        "body": "PL.29034 is an active Ohio plumbing contractor license for Mitchell's Plumbing Inc, and the number, street address and phone match the website exactly. No conflicts found in the public records we checked."
+      },
+      {
+        "title": "Weekday shop",
+        "body": "Posted hours are Monday to Friday, 8 to 5, and the site does not advertise after-hours service. Plan non-urgent work around that, and have a 24/7 option in mind for a burst pipe on a weekend."
+      },
+      {
+        "title": "Best fit",
+        "body": "Homeowners and businesses in Waynesville, Lebanon, Springboro, Xenia, Bellbrook and the Middletown area who want a long-running family shop for repairs, water heaters, backflow testing or kitchen and bath remodel plumbing. Not on the City of Dayton registered list we checked, so ask before booking inside Dayton city limits."
+      },
+      {
+        "title": "What this page is not",
+        "body": "PlumberLists has not hired this company and does not publish star ratings or review counts. Quote requests from this page go to PlumberLists, not to Mitchell's Plumbing. To reach the company directly, call (513) 897-2921."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Mitchell's Plumbing licensed in Ohio?",
+        "answer": "Yes. The OCILB roster we downloaded on December 15, 2026 lists plumbing contractor license PL.29034 for John E Mitchell, Mitchell's Plumbing Inc, active through June 30, 2027. The website shows \"OH License #29034\"."
+      },
+      {
+        "question": "Where is Mitchell's Plumbing located?",
+        "answer": "141 Franklin Rd., Waynesville, Ohio 45068 (mailing: P.O. Box 52). The state license record uses the same street address."
+      },
+      {
+        "question": "What is Mitchell's Plumbing's phone number?",
+        "answer": "(513) 897-2921. The website and the state license record both list it."
+      },
+      {
+        "question": "What are Mitchell's Plumbing's hours?",
+        "answer": "The website lists Monday through Friday, 8:00 AM to 5:00 PM, closed Saturday and Sunday. It does not advertise 24/7 emergency service."
+      },
+      {
+        "question": "How long has Mitchell's Plumbing been in business?",
+        "answer": "The website says the company has been family owned and operated since 1964."
+      },
+      {
+        "question": "What areas does Mitchell's Plumbing serve?",
+        "answer": "Warren County (Waynesville, Wayne Twp., Lebanon, Turtlecreek Twp., Springboro, Clearcreek Twp., Harveysburg, Massie Twp.), Greene County (Xenia, Xenia Twp., Bellbrook, Sugarcreek Twp.) and Butler County (Middletown, Liberty Twp., West Chester Twp.), per the contact page."
+      },
+      {
+        "question": "Does Mitchell's Plumbing do backflow testing?",
+        "answer": "Yes. The backflow page lists a certified backflow tester, repair kits and parts, repair or replacement and inspections for homes and businesses."
+      },
+      {
+        "question": "Does Mitchell's Plumbing do commercial work?",
+        "answer": "Yes. The commercial page lists remodeling, certified backflow testing, fixture repair, gas lines, grease trap installation, water lines and commercial water heaters, including new construction."
+      },
+      {
+        "question": "Does Mitchell's Plumbing clean sewer lines?",
+        "answer": "Yes. The residential page lists sewer and drain cleaning plus sewer and drain line repair and replacement."
+      },
+      {
+        "question": "Does Mitchell's Plumbing do kitchen and bath remodels?",
+        "answer": "It handles the plumbing side: kitchen and bath fixture replacement, garbage disposals, reverse osmosis and tub and shower installs."
+      },
+      {
+        "question": "Does Mitchell's Plumbing post prices?",
+        "answer": "No. The contact page has a quote request form, but no prices are listed."
+      },
+      {
+        "question": "Is PlumberLists affiliated with Mitchell's Plumbing?",
+        "answer": "No. PlumberLists is an independent directory. This profile was compiled from public records and the company's own website, and the company did not write or pay for it."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mitchell's Plumbing home page (license number, hours, since 1964, address)",
+        "url": "https://mitchellsplumbinginc.com/"
+      },
+      {
+        "label": "Mitchell's Plumbing: contact page (address, PO box, full service area list)",
+        "url": "https://mitchellsplumbinginc.com/contact.php"
+      },
+      {
+        "label": "Mitchell's Plumbing: residential plumbing page",
+        "url": "https://mitchellsplumbinginc.com/residential-plumbing.php"
+      },
+      {
+        "label": "Mitchell's Plumbing: commercial plumbing page",
+        "url": "https://mitchellsplumbinginc.com/commercial-plumbing.php"
+      },
+      {
+        "label": "Mitchell's Plumbing: backflow prevention page",
+        "url": "https://mitchellsplumbinginc.com/backflow-prevention.php"
+      },
+      {
+        "label": "Mitchell's Plumbing: water heaters page",
+        "url": "https://mitchellsplumbinginc.com/water-heaters.php"
+      },
+      {
+        "label": "Mitchell's Plumbing: kitchen and bath remodeling page",
+        "url": "https://mitchellsplumbinginc.com/remodeling.php"
+      },
+      {
+        "label": "Waynesville Area Chamber of Commerce directory listing",
+        "url": "https://www.waynesvilleohio.com/directory/listing/326/"
+      },
+      {
+        "label": "BBB business profile: Mitchell's Plumbing, Inc. (linked, rating not repeated)",
+        "url": "https://www.bbb.org/us/oh/waynesville/profile/plumber/mitchells-plumbing-inc-0322-10705"
+      },
+      {
+        "label": "City of Dayton Registered Plumbing Contractors list (active as of 6/4/2026)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/256/Registered-Plumbing-Contractors-PDF"
+      },
+      {
+        "label": "Ohio OCILB license lookup (plumbing 29034)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Ohio OCILB HVAC and plumbing contractor roster download (generated Dec 15, 2026)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/GenerateRoster.aspx"
+      }
+    ],
+    "checked": "2026-12-15"
   }
 ]
