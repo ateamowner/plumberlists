@@ -7,6 +7,8 @@ import { JsonLd } from "@/components/json-ld";
 import { QuoteFormLoader } from "@/components/quote-form-loader";
 import { TrustStrip } from "@/components/trust-strip";
 import { HeroArt } from "@/theme/hero-art";
+import { IdentityLine } from "@/components/identity-line";
+import Link from "next/link";
 import {
   cities,
   cityPath,
@@ -72,6 +74,21 @@ export default function HomePage() {
       <div className="mt-10">
         <TrustStrip />
       </div>
+
+      <section id="about-this-directory" className="mt-10 max-w-3xl">
+        <IdentityLine />
+        <p className="mt-3 text-base leading-7">
+          Comparing Dayton plumbers?{" "}
+          <Link href="/best-plumbers-dayton-oh-2027/" className="underline">
+            Best plumbers in Dayton, OH (2027)
+          </Link>{" "}
+          lists every company we checked, A to Z. Full method:{" "}
+          <Link href="/how-we-list/" className="underline">
+            how we list companies
+          </Link>
+          .
+        </p>
+      </section>
 
       <section id="cities" className="mt-16">
         <h2 className="font-heading text-[30px] sm:text-[38px]">Live cities</h2>
