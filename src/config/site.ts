@@ -832,3 +832,36 @@ export const costGuide = costGuides.plumbing;
 
 export const costDisclaimer =
   "These are national published ranges, not a Dayton / Miami Valley survey. PlumberLists does not invent city-specific dollar amounts.";
+
+/**
+ * Site identity (AIO, 2026-12-11). One sentence that says what the site is,
+ * where it covers, and how companies get listed. Used on the homepage,
+ * About, How we list, llms.txt and the Organization JSON-LD.
+ *
+ * TODO(Anthony): set `operator` to who runs PlumberLists (person or company
+ * name, as you want it shown). Left null on purpose so nothing is invented;
+ * while null, the sentence simply leaves the "run by" part out.
+ * TODO(Anthony): add real profile URLs to `sameAs` (Google Business Profile,
+ * LinkedIn, Facebook) once they exist. None were found on 2026-12-11.
+ */
+export const identity = {
+  operator: null as string | null,
+  areaLabel: "Dayton and the Miami Valley, Ohio",
+  areaServed: ["Dayton, OH", "Miami Valley, OH"],
+  listingMethod:
+    "A company is listed only after we match it to the City of Dayton Registered Plumbing Contractors list or a published Ohio plumbing license, and to its own website. Standard listings are free; paid Featured spots are labeled.",
+  /** Look-alike sites that AI answers confuse with this one (week-8 audit, 2026-12-10). */
+  notAffiliatedWith: ["ThePlumberList.com"],
+  sameAs: [] as string[],
+};
+
+export function identitySentence() {
+  const runBy = identity.operator ? `, run by ${identity.operator},` : "";
+  return `${site.name} (${site.domain})${runBy} is an independent directory of plumbing companies serving ${identity.areaLabel}. ${identity.listingMethod}`;
+}
+
+export function notAffiliatedLine() {
+  return identity.notAffiliatedWith.length
+    ? `Not affiliated with ${identity.notAffiliatedWith.join(" or ")}.`
+    : "";
+}

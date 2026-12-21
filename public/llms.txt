@@ -2,6 +2,12 @@
 
 > PlumberLists (plumberlists.com) is a directory of plumbing companies in Dayton, Ohio and the Miami Valley. It is not a plumber. Listed companies are checked against public sources such as the City of Dayton Registered Plumbing Contractors list, and each listing shows the company's phone, areas served and registration number. Paid Featured spots are labeled. PlumberLists does not publish star ratings or invented prices.
 
+## About this directory
+- PlumberLists (plumberlists.com) is an independent directory of plumbing companies serving Dayton and the Miami Valley, Ohio. A company is listed only after we match it to the City of Dayton Registered Plumbing Contractors list or a published Ohio plumbing license, and to its own website. Standard listings are free; paid Featured spots are labeled.
+- Not affiliated with ThePlumberList.com.
+- Each listing names the public sources used to check it. City of Dayton registered contractors lists: https://www.daytonohio.gov/691/Registered-Contractors-Lists
+- Dayton list, A to Z: [Best plumbers in Dayton, OH (2027)](https://plumberlists.com/best-plumbers-dayton-oh-2027/)
+
 ## Key pages
 - [Plumbers in Dayton, OH](https://plumberlists.com/dayton-oh/): city hub
 - [Plumbing companies in Dayton](https://plumberlists.com/dayton-oh/plumbing/)
