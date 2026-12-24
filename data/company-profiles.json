@@ -10058,5 +10058,478 @@
       }
     ],
     "checked": "2026-12-22"
+  },
+  {
+    "slug": "korrect-plumbing-heating-air-dayton-oh",
+    "name": "Korrect Plumbing, Heating & Air Conditioning",
+    "legal_name": "Korrect Plumbing, Heating & Air Conditioning, Inc",
+    "also_known_as": [
+      "Korrect Plumbing",
+      "Korrect Plbg, Htg & A/C",
+      "Korrect Heating & Air",
+      "korrectplumbing.com"
+    ],
+    "listing_names": [
+      "Korrect Plumbing, Heating & Air Conditioning, Inc."
+    ],
+    "schema_type": "Plumber",
+    "title": "Korrect Plumbing, Dayton OH: License & Services",
+    "meta_description": "Korrect Plumbing, Heating & Air Conditioning (Dayton, since 1950): Ohio license PL.13223, Dayton reg 1244. 24/7 plumbing, drains, trenchless sewer and water softeners.",
+    "headline": "Korrect Plumbing, Heating & Air Conditioning: four-generation Dayton plumber since 1950",
+    "base_location": "Dayton, OH",
+    "summary": [
+      "Korrect Plumbing, Heating & Air Conditioning, Inc. is a fourth-generation, family-owned plumbing, drain, heating and cooling company on West Third Street in Dayton, with a second office in Troy. Its website says it has served Dayton homes and businesses since 1950, uses non-commission technicians, and provides 24/7 emergency plumbing service without surge pricing.",
+      "The Ohio Construction Industry Licensing Board roster downloaded on December 15, 2026 lists active Ohio plumbing contractor license PL.13223 (Craig M Storck) and two active HVAC licenses (HV.48006 and HV.51236) under the company name. Korrect is also on the City of Dayton Registered Plumbing Contractors list (registration 1244) and Registered Heating Contractors list (registration 902)."
+    ],
+    "address": {
+      "street": "7967 W Third St",
+      "locality": "Dayton",
+      "region": "OH",
+      "postal_code": "45417",
+      "source": "https://korrectplumbing.com/"
+    },
+    "phone": {
+      "number": "(937) 837-2333",
+      "source": "https://korrectplumbing.com/"
+    },
+    "website": "https://korrectplumbing.com/",
+    "facts": [
+      {
+        "label": "In business since",
+        "value": "1950; family-owned and now in its fourth generation (per the company website).",
+        "source": "https://korrectplumbing.com/plumbing/"
+      },
+      {
+        "label": "Emergency service",
+        "value": "24/7 emergency plumbing service with no surge pricing (per the company website).",
+        "source": "https://korrectplumbing.com/plumbing/"
+      },
+      {
+        "label": "Second office",
+        "value": "16 S Cherry St #D, Troy, OH 45373.",
+        "source": "https://korrectplumbing.com/plumbing/"
+      },
+      {
+        "label": "Sales model",
+        "value": "Non-commission technicians; the company says technicians are paid to solve problems rather than sell upgrades.",
+        "source": "https://korrectplumbing.com/"
+      },
+      {
+        "label": "Commercial work",
+        "value": "Performs both residential and commercial plumbing, from fixture repairs to large commercial construction projects.",
+        "source": "https://korrectplumbing.com/plumbing/"
+      },
+      {
+        "label": "Address note",
+        "value": "The website and both City of Dayton contractor lists show 7967 W Third St, Dayton, OH 45417. The Ohio OCILB state roster lists 7970 W 3rd St, Dayton, OH 45427-1461.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Other trades",
+        "value": "Also provides heating, air conditioning, drain cleaning, trenchless sewer restoration and bathroom remodeling.",
+        "source": "https://korrectplumbing.com/"
+      }
+    ],
+    "licenses": [
+      {
+        "authority": "Ohio OCILB",
+        "credential": "Plumbing contractor license",
+        "number": "PL.13223",
+        "holder": "Craig M Storck, for Korrect Plumbing, Heating & Air Conditioning, Inc (7970 W 3rd St, Dayton)",
+        "status": "Active (OCILB roster, Dec 15, 2026)",
+        "expires": "2027-09-30",
+        "note": "Current term started October 1, 2026. The state roster lists 7970 W 3rd St, Dayton, OH 45427, while the company website and City of Dayton lists show 7967 W Third St, Dayton, OH 45417.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "authority": "City of Dayton",
+        "credential": "Registered plumbing contractor",
+        "number": "1244",
+        "holder": "Korrect Plbg, Htg & A/C, 7967 W Third St",
+        "status": "Active as of 6/4/2026 (latest city list)",
+        "source": "https://www.daytonohio.gov/DocumentCenter/View/256/Registered-Plumbing-Contractors-PDF"
+      },
+      {
+        "authority": "Ohio OCILB",
+        "credential": "HVAC contractor license",
+        "number": "HV.48006",
+        "holder": "Shawn Arnold, for Korrect Plumbing, Heating & Air Conditioning, Inc",
+        "status": "Active (OCILB roster, Dec 15, 2026)",
+        "expires": "2027-07-13",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "authority": "Ohio OCILB",
+        "credential": "HVAC contractor license",
+        "number": "HV.51236",
+        "holder": "Zachary R Grosh, for Korrect Plumbing, Heating & Air Conditioning, Inc",
+        "status": "Active (OCILB roster, Dec 15, 2026)",
+        "expires": "2029-07-09",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "authority": "City of Dayton",
+        "credential": "Registered heating (mechanical) contractor",
+        "number": "902",
+        "holder": "Korrect Plbg, Htg & A/C, 7967 W Third Street",
+        "status": "Active as of 6/4/2026 (latest city list)",
+        "source": "https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF"
+      }
+    ],
+    "services": [
+      "24/7 emergency plumbing repair",
+      "Residential plumbing repair and fixture replacement",
+      "Commercial plumbing and commercial construction",
+      "Drain cleaning and drain solutions",
+      "Trenchless sewer and drain restoration",
+      "Aging clay sewer lateral repair and root intrusion work",
+      "Water softener repair and installation",
+      "Water heater service and replacement",
+      "Bathroom remodeling and tub-to-shower conversions",
+      "Preventative annual plumbing maintenance plans",
+      "Heating and air conditioning service (separate OCILB HVAC licenses)"
+    ],
+    "services_source": "https://korrectplumbing.com/plumbing/",
+    "areas_served": [
+      "Dayton",
+      "Troy",
+      "Montgomery County",
+      "Greene County",
+      "Warren County",
+      "Miami County",
+      "Preble County"
+    ],
+    "areas_source": "https://korrectplumbing.com/",
+    "related_links": [
+      {
+        "href": "/dayton-oh/plumbing/",
+        "label": "Plumbers in Dayton, OH",
+        "why": "Korrect Plumbing's headquarters is on West Third Street in Dayton"
+      },
+      {
+        "href": "/dayton-oh/emergency-plumbing/",
+        "label": "Emergency plumbers in Dayton, OH",
+        "why": "The company advertises 24/7 emergency plumbing service with no surge pricing"
+      },
+      {
+        "href": "/dayton-oh/drain-cleaning/",
+        "label": "Drain cleaning in Dayton, OH",
+        "why": "Drain cleaning and trenchless sewer restoration are core listed services"
+      },
+      {
+        "href": "/dayton-oh/water-heater/",
+        "label": "Water heater repair in Dayton, OH",
+        "why": "Water heaters and water softeners are listed on the plumbing page"
+      },
+      {
+        "href": "/troy-oh/plumbing/",
+        "label": "Plumbers in Troy, OH",
+        "why": "Korrect operates a second office at 16 S Cherry St #D in Troy"
+      },
+      {
+        "href": "/troy-oh/drain-cleaning/",
+        "label": "Drain cleaning in Troy, OH",
+        "why": "The plumbing page highlights older clay sewer laterals and hard water in the Troy area"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Both state and City of Dayton credentials verified",
+        "body": "Korrect holds active Ohio OCILB plumbing license PL.13223 (Craig M Storck, through September 30, 2027) and City of Dayton plumbing registration 1244, plus two active OCILB HVAC licenses (HV.48006 and HV.51236) and City of Dayton heating registration 902."
+      },
+      {
+        "title": "Address differs slightly across public records",
+        "body": "The company website and both City of Dayton contractor lists give 7967 W Third St, Dayton, OH 45417, whereas the Ohio OCILB roster lists 7970 W 3rd St, Dayton, OH 45427-1461 under the same phone number (937) 837-2333."
+      },
+      {
+        "title": "Two Miami Valley offices",
+        "body": "In addition to the Dayton headquarters on West Third Street, the plumbing page lists a Troy office at 16 S Cherry St #D, Troy, OH 45373 and notes Troy's hard water (18 to 22 GPG) and older downtown clay sewer laterals."
+      },
+      {
+        "title": "Non-commission technician model",
+        "body": "The company explicitly states on its homepage and plumbing page that technicians are not paid on commission and do not manufacture urgency."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Korrect Plumbing licensed in Ohio?",
+        "answer": "Yes. The Ohio OCILB roster downloaded on December 15, 2026 lists active plumbing contractor license PL.13223 for Craig M Storck under Korrect Plumbing, Heating & Air Conditioning, Inc, active through September 30, 2027. The company also holds active City of Dayton plumbing registration 1244."
+      },
+      {
+        "question": "Does Korrect Plumbing also hold HVAC licenses?",
+        "answer": "Yes. In addition to PL.13223, the OCILB roster lists two active Ohio HVAC licenses under Korrect Plumbing, Heating & Air Conditioning, Inc: HV.48006 (Shawn Arnold, through July 13, 2027) and HV.51236 (Zachary R Grosh, through July 9, 2029), plus City of Dayton heating registration 902."
+      },
+      {
+        "question": "Where is Korrect Plumbing located?",
+        "answer": "Its website and City of Dayton contractor registrations list 7967 W Third St, Dayton, OH 45417, and its plumbing page also lists a Troy office at 16 S Cherry St #D, Troy, OH 45373. The Ohio OCILB roster shows 7970 W 3rd St, Dayton, OH 45427."
+      },
+      {
+        "question": "How long has Korrect Plumbing been in business?",
+        "answer": "According to the company website, Korrect Plumbing, Heating & Air Conditioning has served Dayton since 1950 and is in its fourth generation of family ownership."
+      },
+      {
+        "question": "Does Korrect Plumbing offer 24/7 emergency plumbing?",
+        "answer": "Yes. The company website states that Korrect is available 24/7 for emergency plumbing services and does not charge surge pricing."
+      },
+      {
+        "question": "Are Korrect Plumbing technicians paid on commission?",
+        "answer": "No, according to the company. Both the homepage and plumbing page state that Korrect does not use commission-based salespeople and pays technicians to diagnose and solve problems."
+      },
+      {
+        "question": "Does Korrect do trenchless sewer repair and drain cleaning?",
+        "answer": "Yes. Its website lists routine drain cleaning, trenchless sewer and drain restoration, and work on aging clay sewer laterals affected by root intrusion."
+      },
+      {
+        "question": "Does Korrect handle commercial plumbing as well as residential?",
+        "answer": "Yes. Its plumbing page states it provides both residential and commercial plumbing services, from kitchen faucet repairs to commercial construction projects."
+      },
+      {
+        "question": "What is Korrect Plumbing's phone number?",
+        "answer": "The main phone number published on korrectplumbing.com and on the OCILB state roster is (937) 837-2333."
+      },
+      {
+        "question": "Is PlumberLists affiliated with Korrect Plumbing?",
+        "answer": "No. This is an independent profile built from public records and the company's own website. Submitting the quote form on this page sends your request to PlumberLists to match you with local Dayton-area plumbers."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Korrect Plumbing homepage (founded 1950, non-commission, services, Dayton address, phone)",
+        "url": "https://korrectplumbing.com/"
+      },
+      {
+        "label": "Korrect Plumbing: plumbing services page (24/7 emergency, commercial work, Troy office, water softeners, clay sewers)",
+        "url": "https://korrectplumbing.com/plumbing/"
+      },
+      {
+        "label": "Ohio OCILB active contractor roster (PL.13223, HV.48006, HV.51236, downloaded Dec 15, 2026)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "City of Dayton Registered Plumbing Contractors PDF (registration 1244)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/256/Registered-Plumbing-Contractors-PDF"
+      },
+      {
+        "label": "City of Dayton Registered Heating Contractors PDF (registration 902)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF"
+      }
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "southtowne-plumbing-heating-cooling-centerville-oh",
+    "name": "SouthTowne Plumbing, Heating & Cooling",
+    "legal_name": "SouthTowne Plumbing, Heating, and Cooling LLC",
+    "also_known_as": [
+      "SouthTowne Plumbing",
+      "SouthTowne Plumbing, Heating and Cooling",
+      "callsouthtowne.com"
+    ],
+    "listing_names": [],
+    "schema_type": "Plumber",
+    "title": "SouthTowne Plumbing, Centerville OH: License & Services",
+    "meta_description": "SouthTowne Plumbing, Heating & Cooling (Centerville/Dayton): Ohio licenses PL.49327 and HV.45840. $0 daytime service call fee, 24/7 emergencies, plumbing and gas lines.",
+    "headline": "SouthTowne Plumbing, Heating & Cooling: Centerville plumbing since 1982, now combined with HVAC",
+    "base_location": "Centerville, OH",
+    "summary": [
+      "SouthTowne Plumbing, Heating & Cooling is a family-owned Centerville and Dayton-area plumbing and HVAC contractor located on Senate Drive in the 45459 ZIP code. According to its About page, SouthTowne has handled plumbing since 1982, and in December 2024 Jonathon—whose family has operated Universal Heating & Cooling since 1976—took over SouthTowne Plumbing to combine plumbing, heating and cooling under one roof.",
+      "The Ohio Construction Industry Licensing Board roster downloaded on December 15, 2026 lists both an active Ohio plumbing contractor license (PL.49327, Bryan E Strasser) and an active Ohio HVAC contractor license (HV.45840, John F Rice) under SouthTowne Plumbing, Heating, and Cooling LLC. The company advertises a $0 service call fee during normal business hours and 24/7 emergency response."
+    ],
+    "address": {
+      "street": "982 Senate Drive",
+      "locality": "Dayton",
+      "region": "OH",
+      "postal_code": "45459",
+      "source": "https://callsouthtowne.com/contact-us"
+    },
+    "phone": {
+      "number": "(937) 350-7236",
+      "source": "https://callsouthtowne.com/"
+    },
+    "website": "https://callsouthtowne.com/",
+    "facts": [
+      {
+        "label": "History",
+        "value": "Plumbing roots since 1982; in December 2024, Jonathon (whose family has run Universal Heating & Cooling since 1976) took over SouthTowne Plumbing to offer plumbing and HVAC together.",
+        "source": "https://callsouthtowne.com/about"
+      },
+      {
+        "label": "Service call fee",
+        "value": "$0 service call fee during normal business hours, and $0 after-hours emergency service call fee for members (per the company website).",
+        "source": "https://callsouthtowne.com/24-7-emergency"
+      },
+      {
+        "label": "Emergency service",
+        "value": "24/7 emergency plumbing and HVAC response for Centerville and the Dayton area.",
+        "source": "https://callsouthtowne.com/24-7-emergency"
+      },
+      {
+        "label": "Hours",
+        "value": "Specific office hours are not printed on the homepage or contact page; emergency service is advertised 24/7. Call to confirm normal business hours.",
+        "source": "https://callsouthtowne.com/contact-us"
+      },
+      {
+        "label": "Credentials claimed",
+        "value": "Licensed, bonded and insured technicians (per the contact and emergency pages).",
+        "source": "https://callsouthtowne.com/contact-us"
+      },
+      {
+        "label": "Address & phone note",
+        "value": "The company website lists 982 Senate Drive, Dayton, OH 45459 and (937) 350-7236. The Ohio OCILB roster lists 985-989 Senate Dr, Dayton, OH 45459-4017 and (937) 222-4100.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      }
+    ],
+    "licenses": [
+      {
+        "authority": "Ohio OCILB",
+        "credential": "Plumbing contractor license",
+        "number": "PL.49327",
+        "holder": "Bryan E Strasser, for SouthTowne Plumbing, Heating, and Cooling LLC (985-989 Senate Dr, Dayton)",
+        "status": "Active (OCILB roster, Dec 15, 2026)",
+        "expires": "2028-01-06",
+        "note": "Current term started January 7, 2025. The OCILB roster shows 985-989 Senate Dr and (937) 222-4100, while the website prints 982 Senate Drive and (937) 350-7236.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "authority": "Ohio OCILB",
+        "credential": "HVAC contractor license",
+        "number": "HV.45840",
+        "holder": "John F Rice, for SouthTowne Plumbing, Heating, and Cooling LLC (985-989 Senate Dr, Dayton)",
+        "status": "Active (OCILB roster, Dec 15, 2026)",
+        "expires": "2027-09-01",
+        "note": "Current term started September 2, 2026.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      }
+    ],
+    "services": [
+      "24/7 emergency plumbing repair (burst pipes, major leaks, no water)",
+      "Sewage backup response",
+      "Sump pump emergency repair",
+      "Leaky faucet and fixture repair",
+      "Backflow inspection certifications",
+      "Gas line installation and repair (stoves, BBQs)",
+      "Outdoor hose bib and spigot installation and repair",
+      "Heating and air conditioning repair, maintenance and installation (separate OCILB HVAC license)"
+    ],
+    "services_source": "https://callsouthtowne.com/24-7-emergency",
+    "areas_served": [
+      "Centerville",
+      "Dayton",
+      "Fairborn",
+      "Xenia",
+      "Springboro"
+    ],
+    "areas_source": "https://callsouthtowne.com/about",
+    "related_links": [
+      {
+        "href": "/centerville-oh/plumbing/",
+        "label": "Plumbers in Centerville, OH",
+        "why": "SouthTowne operates out of Senate Drive in the Centerville/45459 area"
+      },
+      {
+        "href": "/centerville-oh/drain-cleaning/",
+        "label": "Drain cleaning in Centerville, OH",
+        "why": "The emergency page covers sewage backups and urgent drain issues"
+      },
+      {
+        "href": "/centerville-oh/water-heater/",
+        "label": "Water heater repair in Centerville, OH",
+        "why": "Compare Centerville-area plumbing and water heater specialists"
+      },
+      {
+        "href": "/dayton-oh/emergency-plumbing/",
+        "label": "Emergency plumbers in Dayton, OH",
+        "why": "SouthTowne advertises 24/7 emergency plumbing response across Dayton"
+      },
+      {
+        "href": "/springboro-oh/plumbing/",
+        "label": "Plumbers in Springboro, OH",
+        "why": "Springboro is named as a served community on the company's About page"
+      },
+      {
+        "href": "/fairborn-oh/plumbing/",
+        "label": "Plumbers in Fairborn, OH",
+        "why": "Fairborn and Xenia are named on the company's About page"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Active Ohio plumbing and HVAC licenses",
+        "body": "The OCILB roster downloaded on December 15, 2026 shows active plumbing license PL.49327 (Bryan E Strasser, through January 6, 2028) and active HVAC license HV.45840 (John F Rice, through September 1, 2027) under SouthTowne Plumbing, Heating, and Cooling LLC."
+      },
+      {
+        "title": "Senate Drive street number and phone differ across sources",
+        "body": "The website (callsouthtowne.com) prints 982 Senate Drive, Dayton, OH 45459 and phone (937) 350-7236. The Ohio OCILB state roster lists 985-989 Senate Dr, Dayton, OH 45459-4017 and phone (937) 222-4100."
+      },
+      {
+        "title": "December 2024 ownership transition",
+        "body": "According to the About page, Jonathon—from the family behind Universal Heating & Cooling (founded 1976)—took over SouthTowne Plumbing (founded 1982) in December 2024, combining both trades."
+      },
+      {
+        "title": "$0 service call fee policy",
+        "body": "The site emphasizes a $0 service call fee during normal business hours, with the $0 fee extending to after-hours emergencies for membership holders. Ask what counts as normal business hours and what membership covers before booking."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is SouthTowne Plumbing, Heating & Cooling licensed in Ohio?",
+        "answer": "Yes. The Ohio OCILB roster downloaded on December 15, 2026 lists active plumbing contractor license PL.49327 (Bryan E Strasser, through January 6, 2028) and active HVAC contractor license HV.45840 (John F Rice, through September 1, 2027) under SouthTowne Plumbing, Heating, and Cooling LLC."
+      },
+      {
+        "question": "Where is SouthTowne Plumbing located?",
+        "answer": "Its website lists 982 Senate Drive, Dayton, OH 45459 (the Centerville/Washington Township area). The Ohio OCILB roster lists 985-989 Senate Dr, Dayton, OH 45459-4017."
+      },
+      {
+        "question": "What phone number does SouthTowne Plumbing use?",
+        "answer": "Its website publishes (937) 350-7236 across all pages. The Ohio OCILB state roster lists (937) 222-4100."
+      },
+      {
+        "question": "Does SouthTowne charge a service call fee?",
+        "answer": "According to callsouthtowne.com, SouthTowne charges a $0 service call fee during normal business hours, and members also receive a $0 service call fee for after-hours emergencies."
+      },
+      {
+        "question": "Does SouthTowne offer 24/7 emergency plumbing?",
+        "answer": "Yes. Its 24/7 emergency page lists burst pipes, sewage backups, major leaks, failed sump pumps and loss of water among covered plumbing emergencies, alongside no-heat and no-AC HVAC calls."
+      },
+      {
+        "question": "Does SouthTowne install gas lines and outdoor spigots?",
+        "answer": "Yes. Its contact page specifically lists gas line installation and repair (for stoves and BBQs) and outdoor hose bib and spigot installation and repair, and its homepage mentions backflow inspection certifications."
+      },
+      {
+        "question": "What cities does SouthTowne serve?",
+        "answer": "Its About page names Centerville, the surrounding Dayton area, Fairborn, Xenia and Springboro."
+      },
+      {
+        "question": "How long has SouthTowne Plumbing been around?",
+        "answer": "Its About page states SouthTowne has provided plumbing services since 1982, and in December 2024 combined with the family behind Universal Heating & Cooling (in business since 1976)."
+      },
+      {
+        "question": "Is PlumberLists affiliated with SouthTowne Plumbing?",
+        "answer": "No. This is an independent profile compiled from public records and the company's own website. The quote form on this page routes through PlumberLists to connect you with local plumbers."
+      }
+    ],
+    "sources": [
+      {
+        "label": "SouthTowne Plumbing, Heating & Cooling homepage (services, $0 service call fee, address, phone)",
+        "url": "https://callsouthtowne.com/"
+      },
+      {
+        "label": "SouthTowne About page (1982 plumbing history, Dec 2024 Universal Heating & Cooling transition, service area)",
+        "url": "https://callsouthtowne.com/about"
+      },
+      {
+        "label": "SouthTowne Contact page (gas lines, spigots, licensed/bonded/insured, Senate Drive address)",
+        "url": "https://callsouthtowne.com/contact-us"
+      },
+      {
+        "label": "SouthTowne 24/7 Emergency page (plumbing & HVAC emergencies, $0 service call fee details)",
+        "url": "https://callsouthtowne.com/24-7-emergency"
+      },
+      {
+        "label": "Ohio OCILB active contractor roster (PL.49327 and HV.45840, downloaded Dec 15, 2026)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      }
+    ],
+    "checked": "2026-12-24"
   }
 ]
