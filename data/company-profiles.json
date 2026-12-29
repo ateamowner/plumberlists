@@ -10531,5 +10531,471 @@
       }
     ],
     "checked": "2026-12-24"
+  },
+  {
+    "slug": "browning-plumbing-piqua-oh",
+    "name": "Browning Plumbing",
+    "legal_name": "Browning Plumbing LLC",
+    "also_known_as": [
+      "Browning Plumbing LLC",
+      "browningplumbing.com"
+    ],
+    "listing_names": [],
+    "schema_type": "Plumber",
+    "title": "Browning Plumbing, Piqua OH: License & Services",
+    "meta_description": "Browning Plumbing LLC in Piqua, OH: active Ohio plumbing license PL.13506, phones for Piqua, Troy and Sidney, drains, gas lines and backflow testing.",
+    "headline": "Browning Plumbing: family-owned Piqua plumbing since 2001, with backflow, gas line and excavation work",
+    "base_location": "Piqua, OH",
+    "summary": [
+      "Browning Plumbing LLC is a local, family-owned plumbing business in Piqua, Ohio. Its website says the company has provided plumbing services since 2001 and describes over 35 years of combined experience. It handles both residential and commercial work and publishes separate phone numbers for Piqua, Troy and Sidney.",
+      "The Ohio Construction Industry Licensing Board roster downloaded on December 29, 2026 lists active plumbing contractor license PL.13506, held by Dennis G Browning for Browning Plumbing, through December 31, 2028. The number matches the Ohio State Plumbing License printed on the company's website. In addition to general repairs, the site has dedicated pages for backflow re-certification, hydro jet cleaning, gas lines and in-house excavating."
+    ],
+    "address": {
+      "street": "205 Hemm Rd",
+      "locality": "Piqua",
+      "region": "OH",
+      "postal_code": "45356",
+      "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+    },
+    "phone": {
+      "number": "(937) 773-2013",
+      "source": "https://www.browningplumbing.com/"
+    },
+    "website": "https://www.browningplumbing.com/",
+    "facts": [
+      {
+        "label": "History",
+        "value": "The residential plumbing page says Browning Plumbing has provided plumbing services since 2001. The homepage describes more than 35 years of combined experience.",
+        "source": "https://www.browningplumbing.com/residential-plumbing"
+      },
+      {
+        "label": "Phone numbers",
+        "value": "The website lists Piqua (937) 773-2013, Troy (937) 339-7014 and Sidney (937) 497-0775. The OCILB roster lists 934-339-7014, which differs from the website's Troy number only in the area code.",
+        "source": "https://www.browningplumbing.com/"
+      },
+      {
+        "label": "Address note",
+        "value": "The company website places the business in Piqua but did not display a street address when checked. The state roster and BBB both list 205 Hemm Rd, Piqua, OH 45356.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Hours",
+        "value": "The homepage shows an hours section without readable times. The gas line page advertises 24-hour emergency services.",
+        "source": "https://www.browningplumbing.com/gas-line-replacement-and-repair"
+      },
+      {
+        "label": "Estimates & warranties",
+        "value": "The company offers free estimates and says warranties are available. Its hydro jet page says it can give service estimates on the same business day.",
+        "source": "https://www.browningplumbing.com/"
+      },
+      {
+        "label": "Credentials claimed",
+        "value": "The excavating page says the company is licensed, insured and bonded. The backflow page says the company is backflow certified.",
+        "source": "https://www.browningplumbing.com/in-house-excavating"
+      },
+      {
+        "label": "City of Dayton",
+        "value": "Not found under this name on the City of Dayton registered plumbing contractor list active as of 6/4/2026 (the latest list the city posts). Ask about permits for jobs inside Dayton city limits.",
+        "source": "https://www.daytonohio.gov/DocumentCenter/View/256/Registered-Plumbing-Contractors-PDF"
+      },
+      {
+        "label": "Service area",
+        "value": "The website labels its three phone numbers Troy, Sidney and Piqua and is based in Piqua; it does not print a separate list of served towns. Call to confirm coverage.",
+        "source": "https://www.browningplumbing.com/"
+      }
+    ],
+    "licenses": [
+      {
+        "authority": "Ohio OCILB",
+        "credential": "Plumbing contractor license",
+        "number": "PL.13506",
+        "holder": "Dennis G Browning, for Browning Plumbing (205 Hemm Rd, Piqua)",
+        "status": "Active (OCILB roster, Dec 29, 2026)",
+        "expires": "2028-12-31",
+        "note": "Current term started January 1, 2026. The company's website prints Ohio State Plumbing License #13506, matching this record. The roster phone is 934-339-7014.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      }
+    ],
+    "services": [
+      "Residential plumbing for sinks, faucets, pipes, garbage disposals and toilets",
+      "Commercial plumbing for schools, hospitals, restaurants, offices and other businesses",
+      "Drain cleaning by video camera inspection, water jetting, snaking and de-clogging",
+      "Water heater installation and maintenance, including Rheem gas and Rinnai tankless units",
+      "Backflow prevention installation, annual testing and repair",
+      "Sewer and floor drain hydro jet cleaning",
+      "In-house excavating for water, sewer and gas lines and new construction",
+      "Gas line installation, repair and replacement"
+    ],
+    "services_source": "https://www.browningplumbing.com/",
+    "areas_served": [
+      "Piqua"
+    ],
+    "areas_source": "https://www.browningplumbing.com/",
+    "related_links": [
+      {
+        "href": "/troy-oh/plumbing/",
+        "label": "Plumbers in Troy, OH",
+        "why": "Browning Plumbing is based in nearby Piqua and publishes a phone number labeled Troy"
+      },
+      {
+        "href": "/troy-oh/drain-cleaning/",
+        "label": "Drain cleaning in Troy, OH",
+        "why": "Browning Plumbing lists drain cleaning and sewer hydro jet cleaning services"
+      },
+      {
+        "href": "/troy-oh/water-heater/",
+        "label": "Water heater service in Troy, OH",
+        "why": "The company installs and maintains gas, electric and tankless water heaters"
+      },
+      {
+        "href": "/troy-oh/emergency-plumbing/",
+        "label": "Emergency plumbers in Troy, OH",
+        "why": "The company's gas line page advertises 24-hour emergency services"
+      }
+    ],
+    "notes": [
+      {
+        "title": "License number matches the company website",
+        "body": "Every page checked on browningplumbing.com shows Ohio State Plumbing License #13506. The December 29, 2026 OCILB roster shows PL.13506 as active under Browning Plumbing, held by Dennis G Browning, for a term running from January 1, 2026 through December 31, 2028."
+      },
+      {
+        "title": "Phone difference in the state record",
+        "body": "The website lists (937) 339-7014 for Troy. The OCILB roster shows (934) 339-7014. This profile uses the Piqua number published on the company website, (937) 773-2013, and lists all three website numbers above."
+      },
+      {
+        "title": "Backflow devices and annual testing",
+        "body": "Browning Plumbing says it installs, repairs and maintains backflow prevention systems, including double check valves, pressure vacuum breaker assemblies, reduced pressure zone devices and spill-resistant pressure vacuum breaker assemblies. It offers annual testing and says it repairs almost all brands."
+      },
+      {
+        "title": "Water heater brands and maintenance",
+        "body": "The water heater page lists Rheem natural gas water heaters, electric water heaters, Rinnai tankless water heaters and commercial water heaters. The company says it services what it sells."
+      },
+      {
+        "title": "When Browning uses digging and when it does not",
+        "body": "The hydro jet page says high-pressure cleaning of sewer and floor drains requires no digging and is safe for most drainage lines. For new lines, the company's own excavating service covers water line, sewer line and gas line installations and new construction."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Browning Plumbing in Piqua licensed in Ohio?",
+        "answer": "Yes. The Ohio OCILB roster downloaded on December 29, 2026 lists active plumbing contractor license PL.13506, held by Dennis G Browning for Browning Plumbing, through December 31, 2028. The company's website shows the same license number."
+      },
+      {
+        "question": "What is Browning Plumbing's phone number?",
+        "answer": "The website lists (937) 773-2013 for Piqua, (937) 339-7014 for Troy and (937) 497-0775 for Sidney. The state roster lists (934) 339-7014."
+      },
+      {
+        "question": "Where is Browning Plumbing located?",
+        "answer": "Its website identifies it as a Piqua, Ohio business. The state license roster lists 205 Hemm Rd, Piqua, OH 45356."
+      },
+      {
+        "question": "How long has Browning Plumbing been in business?",
+        "answer": "Its website says it has provided plumbing services since 2001 and that it is a local, family-owned and operated business."
+      },
+      {
+        "question": "Does Browning Plumbing test backflow preventers?",
+        "answer": "Yes. Its backflow page lists annual backflow testing, installation, repairs and replacement, and says the company is backflow certified."
+      },
+      {
+        "question": "Does Browning Plumbing install tankless water heaters?",
+        "answer": "Yes. Its water heater page lists Rinnai tankless water heaters along with Rheem natural gas, electric and commercial water heaters."
+      },
+      {
+        "question": "Does Browning Plumbing repair gas lines?",
+        "answer": "Yes. It lists residential and commercial gas line installation, repair and replacement, and its gas line page advertises 24-hour emergency services."
+      },
+      {
+        "question": "Does Browning Plumbing work on commercial buildings?",
+        "answer": "Yes. Its commercial page names retirement homes, malls and retail spaces, warehouses, churches, offices, schools, hospitals, restaurants and movie theaters."
+      },
+      {
+        "question": "Does Browning Plumbing offer free estimates?",
+        "answer": "Yes. The homepage advertises free estimates and says warranties are available. Ask which warranty applies to your specific job."
+      },
+      {
+        "question": "Is PlumberLists affiliated with Browning Plumbing?",
+        "answer": "No. This is an independent profile compiled from public records and the company's own website. The quote form on this page routes through PlumberLists to connect you with local plumbers."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Browning Plumbing homepage (phones, services, license number)",
+        "url": "https://www.browningplumbing.com/"
+      },
+      {
+        "label": "Browning Plumbing residential plumbing page (since 2001, fixtures)",
+        "url": "https://www.browningplumbing.com/residential-plumbing"
+      },
+      {
+        "label": "Browning Plumbing commercial plumbing page",
+        "url": "https://www.browningplumbing.com/commercial-plumbing"
+      },
+      {
+        "label": "Browning Plumbing drain cleaning page",
+        "url": "https://www.browningplumbing.com/drain-cleaning"
+      },
+      {
+        "label": "Browning Plumbing water heater page",
+        "url": "https://www.browningplumbing.com/water-heaters"
+      },
+      {
+        "label": "Browning Plumbing backflow re-certification page",
+        "url": "https://www.browningplumbing.com/backflow-re-certification"
+      },
+      {
+        "label": "Browning Plumbing sewer and hydro jet cleaning page",
+        "url": "https://www.browningplumbing.com/sewer-and-hydrojet-cleaning"
+      },
+      {
+        "label": "Browning Plumbing in-house excavating page",
+        "url": "https://www.browningplumbing.com/in-house-excavating"
+      },
+      {
+        "label": "Browning Plumbing gas line replacement and repair page",
+        "url": "https://www.browningplumbing.com/gas-line-replacement-and-repair"
+      },
+      {
+        "label": "Ohio OCILB active contractor roster (PL.13506, downloaded Dec 29, 2026)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "BBB profile for Browning Plumbing, Piqua",
+        "url": "https://www.bbb.org/us/oh/piqua/profile/plumber/browning-plumbing-0322-5003300"
+      },
+      {
+        "label": "City of Dayton registered plumbing contractors (active as of 6/4/2026)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/256/Registered-Plumbing-Contractors-PDF"
+      }
+    ],
+    "checked": "2026-12-29"
+  },
+  {
+    "slug": "franzen-plumbing-springfield-oh",
+    "name": "Franzen Plumbing",
+    "legal_name": "Franzen Plumbing, LLC",
+    "also_known_as": [
+      "Franzen Plumbing, LLC",
+      "franzenplumbingllc.com"
+    ],
+    "listing_names": [],
+    "schema_type": "Plumber",
+    "title": "Franzen Plumbing, Springfield OH: License & Services",
+    "meta_description": "Franzen Plumbing, LLC of Springfield, OH: active Ohio plumbing license PL.51173, hours, phone, and residential, commercial and new construction work.",
+    "headline": "Franzen Plumbing: Springfield family business for home repairs, commercial plumbing and new builds",
+    "base_location": "Springfield, OH",
+    "summary": [
+      "Franzen Plumbing, LLC is a family plumbing business based in Springfield, Ohio. According to its About page, Springfield native Ben Franzen, a licensed master plumber with over a decade of experience, founded the company. Its website names Springfield, Dayton and Columbus as the main areas it serves.",
+      "The Ohio Construction Industry Licensing Board roster downloaded on December 29, 2026 lists active plumbing contractor license PL.51173, held by Benjamin D Franzen for Franzen Plumbing, through June 2, 2027. This matches the OH LIC #51173 printed on the company's website. The company offers free estimates and posts weekday hours."
+    ],
+    "address": {
+      "street": "4075 Grant Rd",
+      "locality": "Springfield",
+      "region": "OH",
+      "postal_code": "45502",
+      "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+    },
+    "phone": {
+      "number": "(937) 408-5841",
+      "source": "https://www.franzenplumbingllc.com/"
+    },
+    "website": "https://www.franzenplumbingllc.com/",
+    "facts": [
+      {
+        "label": "Founder",
+        "value": "Ben Franzen, a Springfield native, founded Franzen Plumbing, LLC. The About page says he is a licensed master plumber in Ohio with over a decade of residential, commercial and new build experience.",
+        "source": "https://www.franzenplumbingllc.com/about"
+      },
+      {
+        "label": "Hours",
+        "value": "Monday through Friday, 7:30 AM to 4:00 PM.",
+        "source": "https://www.franzenplumbingllc.com/"
+      },
+      {
+        "label": "Estimates",
+        "value": "The website advertises free estimates.",
+        "source": "https://www.franzenplumbingllc.com/"
+      },
+      {
+        "label": "Address note",
+        "value": "The company website names Springfield, OH but does not print a street address. The address shown here is the company address on the Ohio OCILB roster.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Urgent calls",
+        "value": "The commercial page does not claim 24/7 service. It says to contact the company about after-hours issues and that it will do its best to respond quickly.",
+        "source": "https://www.franzenplumbingllc.com/commercialservices"
+      },
+      {
+        "label": "City of Dayton",
+        "value": "Not found under this name on the City of Dayton registered plumbing contractor list active as of 6/4/2026 (the latest list the city posts). Ask about permits for jobs inside Dayton city limits.",
+        "source": "https://www.daytonohio.gov/DocumentCenter/View/256/Registered-Plumbing-Contractors-PDF"
+      }
+    ],
+    "licenses": [
+      {
+        "authority": "Ohio OCILB",
+        "credential": "Plumbing contractor license",
+        "number": "PL.51173",
+        "holder": "Benjamin D Franzen, for Franzen Plumbing (4075 Grant Rd, Springfield)",
+        "status": "Active (OCILB roster, Dec 29, 2026)",
+        "expires": "2027-06-02",
+        "note": "Current term started June 3, 2026. The company's website prints OH LIC #51173, matching this record. The roster lists no phone number.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      }
+    ],
+    "services": [
+      "Whole-house repiping",
+      "Faucet, shower and toilet repair and replacement",
+      "Drain line repair and replacement, and drain cleaning",
+      "Main water valve repair and replacement",
+      "Hose bib repair and replacement",
+      "Whole-house filters and reverse osmosis system installation and maintenance",
+      "Water heater installation and repair",
+      "Commercial pipe repairs, restroom servicing, ADA fixtures, flush valves and storage tanks",
+      "New construction plumbing from planning and permitting to rough-ins, fixtures and final inspections"
+    ],
+    "services_source": "https://www.franzenplumbingllc.com/service-areas/dayton",
+    "areas_served": [
+      "Springfield",
+      "Clark County",
+      "Champaign County",
+      "Greene County",
+      "Madison County",
+      "Miami County",
+      "Dayton",
+      "Columbus"
+    ],
+    "areas_source": "https://www.franzenplumbingllc.com/service-areas/springfield",
+    "related_links": [
+      {
+        "href": "/springfield-oh/plumbing/",
+        "label": "Plumbers in Springfield, OH",
+        "why": "Franzen Plumbing is based in Springfield, Ohio"
+      },
+      {
+        "href": "/springfield-oh/drain-cleaning/",
+        "label": "Drain cleaning in Springfield, OH",
+        "why": "The company lists drain cleaning and drain line repair among its services"
+      },
+      {
+        "href": "/springfield-oh/water-heater/",
+        "label": "Water heater service in Springfield, OH",
+        "why": "The company lists water heater installation and repair"
+      },
+      {
+        "href": "/dayton-oh/plumbing/",
+        "label": "Plumbers in Dayton, OH",
+        "why": "Franzen Plumbing has a dedicated page for Dayton, Ohio plumbing services"
+      },
+      {
+        "href": "/columbus-oh/plumbing/",
+        "label": "Plumbers in Columbus, OH",
+        "why": "The company website lists Columbus as a service area"
+      },
+      {
+        "href": "/fairborn-oh/plumbing/",
+        "label": "Plumbers in Fairborn, OH",
+        "why": "Greene County is named on the company's Springfield service-area page"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Active Ohio plumbing license",
+        "body": "The December 29, 2026 OCILB roster shows PL.51173 as active for Benjamin D Franzen under Franzen Plumbing. The website footer prints the same number."
+      },
+      {
+        "title": "New construction scope",
+        "body": "The new construction page says the company wants to be involved early enough to review plans. It describes a process covering planning, permitting, underground work, rough-ins, fixture installation, testing and final inspections, and says it coordinates with builders, electricians and HVAC contractors."
+      },
+      {
+        "title": "Commercial work around business hours",
+        "body": "For offices, retail spaces, restaurants and industrial facilities, Franzen Plumbing says it will work around the customer's schedule when possible. It also offers phone guidance if a customer cannot shut the water off, and recommends preventive maintenance for facilities."
+      },
+      {
+        "title": "When the company suggests calling a plumber",
+        "body": "The residential FAQ says a slow drip may be something to schedule, while a burst pipe, overflowing fixture or leak causing water damage needs immediate attention. It also suggests a professional if a drain keeps clogging after plunging or several drains back up at once."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Franzen Plumbing licensed in Ohio?",
+        "answer": "Yes. The Ohio OCILB roster downloaded on December 29, 2026 lists active plumbing contractor license PL.51173, held by Benjamin D Franzen for Franzen Plumbing, through June 2, 2027. The company's website prints OH LIC #51173."
+      },
+      {
+        "question": "What is Franzen Plumbing's phone number?",
+        "answer": "Its website publishes (937) 408-5841."
+      },
+      {
+        "question": "What are Franzen Plumbing's hours?",
+        "answer": "The website lists Monday through Friday, 7:30 AM to 4:00 PM."
+      },
+      {
+        "question": "Where does Franzen Plumbing work?",
+        "answer": "Its website names Springfield, Dayton and Columbus. The Springfield page adds Clark, Champaign, Greene, Madison and Miami counties."
+      },
+      {
+        "question": "Does Franzen Plumbing replace all the pipes in a house?",
+        "answer": "Yes. Whole-house repiping is listed on its residential and Dayton service pages."
+      },
+      {
+        "question": "Does Franzen Plumbing install water filters?",
+        "answer": "Yes. It lists whole-house filters and reverse osmosis water system installation and maintenance."
+      },
+      {
+        "question": "Does Franzen Plumbing handle new construction?",
+        "answer": "Yes. Its new construction page covers planning and permitting, rough-ins, fixture installation, testing and final inspections for homes and commercial spaces."
+      },
+      {
+        "question": "Does Franzen Plumbing offer 24/7 emergency service?",
+        "answer": "The pages we checked do not advertise 24/7 service. The commercial FAQ says to contact the company about after-hours issues, and that it will try to respond as quickly as possible."
+      },
+      {
+        "question": "Does Franzen Plumbing give free estimates?",
+        "answer": "Yes. The website offers free estimates and lets customers request an appointment, service or estimate."
+      },
+      {
+        "question": "Is PlumberLists affiliated with Franzen Plumbing?",
+        "answer": "No. This is an independent profile compiled from public records and the company's own website. The quote form on this page routes through PlumberLists to connect you with local plumbers."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Franzen Plumbing homepage (phone, hours, license number)",
+        "url": "https://www.franzenplumbingllc.com/"
+      },
+      {
+        "label": "Franzen Plumbing About page (founder and background)",
+        "url": "https://www.franzenplumbingllc.com/about"
+      },
+      {
+        "label": "Franzen Plumbing residential services page",
+        "url": "https://www.franzenplumbingllc.com/residential"
+      },
+      {
+        "label": "Franzen Plumbing commercial services page",
+        "url": "https://www.franzenplumbingllc.com/commercialservices"
+      },
+      {
+        "label": "Franzen Plumbing new construction page",
+        "url": "https://www.franzenplumbingllc.com/newconstruction"
+      },
+      {
+        "label": "Franzen Plumbing Springfield service-area page",
+        "url": "https://www.franzenplumbingllc.com/service-areas/springfield"
+      },
+      {
+        "label": "Franzen Plumbing Dayton service-area page",
+        "url": "https://www.franzenplumbingllc.com/service-areas/dayton"
+      },
+      {
+        "label": "Ohio OCILB active contractor roster (PL.51173, downloaded Dec 29, 2026)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "City of Dayton registered plumbing contractors (active as of 6/4/2026)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/256/Registered-Plumbing-Contractors-PDF"
+      }
+    ],
+    "checked": "2026-12-29"
   }
 ]
