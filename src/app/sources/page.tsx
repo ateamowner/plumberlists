@@ -30,6 +30,18 @@ const sources = [
       "The federal water heater tax credit amounts and the rule that it can be claimed only for improvements made through December 31, 2025.",
   },
   {
+    name: "AES Ohio, end of mandated energy efficiency programs",
+    href: "https://www.aes-ohio.com/mandated-end-energy-efficiency-programs",
+    usedFor:
+      "That AES Ohio energy efficiency programs ended December 31, 2020, cited in the 2027 heat pump water heater rebates paragraph on water-heater pages.",
+  },
+  {
+    name: "Resolv, Ohio HVAC rebates in 2027 (sources reviewed Dec 8, 2026)",
+    href: "https://www.resolvrebates.com/blog/ohio-hvac-rebates-2027",
+    usedFor:
+      "That Ohio's federally funded Home Energy Savings Program had not launched as of December 8, 2026, cited in the 2027 heat pump water heater rebates paragraph. The Ohio Department of Development program page returned 404 on January 1, 2027, so it is not linked.",
+  },
+  {
     name: "Angi 2026 water heater installation guide",
     href: "https://www.angi.com/articles/how-much-does-water-heater-installation-cost.htm",
     usedFor:
