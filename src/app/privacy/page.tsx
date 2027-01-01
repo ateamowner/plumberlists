@@ -21,7 +21,7 @@ export default function PrivacyPage() {
       <h1 className="font-heading text-[44px] sm:text-[60px]">
         Privacy
       </h1>
-      <p className="mt-4 text-sm text-muted-foreground">Effective {site.year}.</p>
+      <p className="mt-4 text-sm text-muted-foreground">Effective 2026.</p>
       <Disclosure className="mt-4" />
       <p className="mt-4 leading-7">
         {site.name} ({site.domain}) is a directory. We collect information so

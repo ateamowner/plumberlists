@@ -69,8 +69,8 @@ export function Section() {
         water heaters, and up to $2,000 per year for qualified heat pumps and
         water heaters in that category). The IRS says it can be claimed only
         &quot;for improvements made through December 31, 2025.&quot; A water
-        heater installed in late 2026 does not qualify. If a quote shows a
-        federal tax credit line for a 2026 install, ask the company to explain
+        heater installed in 2026 or later does not qualify. If a quote shows a
+        federal tax credit line for a 2026 or later install, ask the company to explain
         it in writing. <Cite {...src.irs} />
       </p>
       <p className="mt-3 text-base leading-7">
@@ -120,7 +120,7 @@ export function faqs(city: City, base: Faq[]): Faq[] {
   const credit: Faq = {
     question: "Is there still a federal tax credit for a new water heater?",
     answer:
-      "No, not for a 2026 install. The IRS Energy Efficient Home Improvement Credit only covers improvements made through December 31, 2025.",
+      "No, not for a 2026 or later install. The IRS Energy Efficient Home Improvement Credit only covers improvements made through December 31, 2025.",
   };
   const out: Faq[] = [];
   let placed = false;
