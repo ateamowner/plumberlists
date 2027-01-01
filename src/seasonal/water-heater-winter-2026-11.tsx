@@ -17,6 +17,14 @@ const src = {
     label: "IRS, Energy Efficient Home Improvement Credit",
     href: "https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit",
   },
+  aesEfficiency: {
+    label: "AES Ohio, end of mandated energy efficiency programs",
+    href: "https://www.aes-ohio.com/mandated-end-energy-efficiency-programs",
+  },
+  resolv: {
+    label: "Resolv, Ohio HVAC rebates in 2027 (sources reviewed Dec 8, 2026)",
+    href: "https://www.resolvrebates.com/blog/ohio-hvac-rebates-2027",
+  },
 } as const;
 
 function Cite({ label, href }: { label: string; href: string }) {
@@ -57,7 +65,7 @@ export function CostLines() {
   );
 }
 
-export function Section() {
+export function Section({ city }: { city: City }) {
   return (
     <div id="water-heater-winter" className="mt-6">
       <h3 className="font-heading text-[22px] tracking-[0.02em]">
@@ -72,6 +80,43 @@ export function Section() {
         heater installed in 2026 or later does not qualify. If a quote shows a
         federal tax credit line for a 2026 or later install, ask the company to explain
         it in writing. <Cite {...src.irs} />
+      </p>
+      <p id="water-heater-rebates-2027" className="mt-3 text-base leading-7">
+        <strong>Heat pump water heater rebates in {city.name}:</strong> the
+        federal 25C credit doesn&apos;t cover units placed in service after
+        2025, AES Ohio&apos;s efficiency programs ended December 31, 2020, and
+        Ohio&apos;s federally funded rebate program had not launched as of
+        December 2026. Budget for the full installed price.{" "}
+        <cite className="not-italic">
+          Sources:{" "}
+          <a
+            href={src.irs.href}
+            className="underline underline-offset-2"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            {src.irs.label}
+          </a>
+          {" · "}
+          <a
+            href={src.aesEfficiency.href}
+            className="underline underline-offset-2"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            {src.aesEfficiency.label}
+          </a>
+          {" · "}
+          <a
+            href={src.resolv.href}
+            className="underline underline-offset-2"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            {src.resolv.label}
+          </a>
+          .
+        </cite>
       </p>
       <p className="mt-3 text-base leading-7">
         PlumberLists is not a tax advisor. Ask a tax professional how any
